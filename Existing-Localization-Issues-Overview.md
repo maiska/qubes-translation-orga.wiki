@@ -1,6 +1,6 @@
-Tranlsation Guidelines Issue: 
-* [2824](https://github.com/QubesOS/qubes-issues/issues/2824)
-     
+Here is an overview over Qubes OS issues labeled localization
+
+* [Tranlsation Guidelines](https://github.com/QubesOS/qubes-issues/issues/2824)    
 * [Transifex use issue](https://github.com/QubesOS/qubes-issues/issues/3548)
 
 Qubes Site translation:
@@ -19,8 +19,6 @@ Qubes Site translation:
 * [404 page](https://github.com/QubesOS/qubes-issues/issues/4769)
 * [Doc Website Links](https://github.com/QubesOS/qubes-issues/issues/4770)
 * [Attachments etc](https://github.com/QubesOS/qubes-issues/issues/4771)
-		   
- 
 	 
 
 Qubes Manager translation:
@@ -34,11 +32,6 @@ Closed but relevant:
 * [QM translation](https://github.com/QubesOS/qubes-issues/issues/2599) 
 
 
-
 [All qubes issues labeled localization & open](https://github.com/QubesOS/qubes-issues/labels/localization)
-      
-	 
-
-	  ?  
-	  
+ 
 	 
