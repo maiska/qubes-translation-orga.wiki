@@ -1,0 +1,60 @@
+### Translation Conventions ###
+From tokidev's [proposal](https://github.com/tokideveloper/qubes-doc/blob/translation-workflow/basics_user/translation-workflow.md)
+
+Please pay attention to the following conventions when translating the website of Qubes OS:
+
+1.  Keep in mind that the documentation uses **Markdown** files as source files to translate.
+    Thus, any character string with special Markdown meaning has to be kept untranslated or to be adapted if necessary.
+    See [here][daringfireball Markdown] and [here][github Markdown] for general manuals how to write in Markdown.
+    Also see our [Markdown Conventions] followed in this documentation.
+2.  Do not split a single translation sentence over multiple lines. (This should not be possible when using the Transifex interface.)
+3.  If a source sentence is split over several lines then comment it or open a new issue via the Transifex interface.
+    You can do this by commenting that phrase or opening a new issue using the Transifex interface in both cases.
+4.  If there are multiple source sentences in a single line then comment it or open a new issue via the Transifex interface.
+5.  Translate a file line-by-line with respect to the context.
+    Do not translate random lines without regarding the context.
+6.  Address formally.
+7.  Don't forget final periods etc. if given in the source phrase.
+8.  Pay attention to the differences between diacritics, apostrophes, quotation marks, backticks and so on.
+9.  As Andrew David Wong mentioned in a Transifex comment:
+    > Comma placement relative to quotation marks is determined by regional convention. See, e.g.,
+    > http://blog.apastyle.org/apastyle/2011/08/punctuating-around-quotation-marks.html
+    > https://owl.english.purdue.edu/owl/resource/577/03/
+    > http://www.quickanddirtytips.com/education/grammar/how-to-use-quotation-marks
+    > (Edited to add: The above remark applies to English.)"
+10. Follow language-dependent guidelines you should work out in advance and write them down on a new page here.
+    (E.g. in German, a typical question is about which quotation marks to use: either `„“` or `»«`.)
+
+Also follow these conventions:
+
+| Type | Source string | Translated string (e.g. German (de))| Note |
+| ---- | ------------- | ----------------------------------- | ---- |
+| **an internal server path** | /doc/path/to/some/file | **/de**/doc/path/to/some/file | Adapt the prefix with regard to the target language (see the list below). |
+| **an external URL** | http://somewhere.on.the.internet/some/path/ | http://somewhere.on.the.internet/some/path/ | Keep it as is. |
+| **a local path** | /etc/passwd | /etc/passwd | Keep it as is. |
+| **a command** | cp /etc/passwd . | cp /etc/passwd . | Keep it as is. |
+| **YAML header** | \-\-\-<br>layout: doc<br>title: VM Tools<br>permalink: /doc/vm-tools/<br>redirect_from:<br>- /en/doc/vm-tools/<br>- /doc/VmTools/<br>- /wiki/VmTools/<br>\-\-\- | \-\-\-<br>layout: doc<br>title: **VM-Werkzeuge**<br>permalink: **/de**/doc/vm-tools/<br>redirect_from:<br>- <br>- **/de**/doc/VmTools/<br>- **/de**/wiki/VmTools/<br>\-\-\- | Remove the /en/&hellip; path as given in the example.|
+| **inline-style link**<br>*(no space between *`](`*)* | \[An internal file\](/doc/internal/link/to/file/) | \[**Eine interne Datei**\](**/de**/doc/internal/link/to/file/) | |
+| **inline-style link with title**<br>*(no space between *`](`*, but a space after the URL and before *`"`*)* | \[An internal file\](/doc/internal/link/to/file/ "Click here to get to the internal file!") | \[**Eine interne Datei**\](**/de**/doc/internal/link/to/file/ "**Klicken Sie hier, um zur internen Datei zu gelangen!**") | |
+| **reference-style link**<br>*(no space between *`][`* and between *`]:`*)* | \[An internal file\]\[any non-visible reference text\]<br>&hellip;<br>\[any non-visible reference text\]: /doc/internal/link/to/file/ | \[**Eine interne Datei**\]\[any non-visible reference text\]<br>&hellip;<br>\[any non-visible reference text\]: **/de**/doc/internal/link/to/file/ | |
+| **reference-style link without special link text** | \[An internal file\]<br>&hellip;<br>\[An internal file]: /doc/internal/link/to/file/ | \[**Eine interne Datei**\]<br>&hellip;<br>\[**Eine interne Datei**\]: **/de**/doc/internal/link/to/file/ | |
+| **quote** | A quote:<br>&nbsp;&nbsp;&nbsp;&nbsp;This is a quote example. | **Ein Zitat**:<br>&nbsp;&nbsp;&nbsp;&nbsp;**Dies ist ein Zitatbeispiel.** | Translate quotes. |
+| **leading and trailing spaces** | \* AAA<br>&nbsp;&nbsp;\* BBB<br>\* CCC<br><br>A quote:<br>&nbsp;&nbsp;&nbsp;&nbsp;This is a quote example. | \* **AAA**<br>&nbsp;&nbsp;\* **BBB**<br>\* **CCC**<br><br>**Ein Zitat**:<br>&nbsp;&nbsp;&nbsp;&nbsp;**Dies ist ein Zitatbeispiel.** | Keep them as they are by **just copying them**. |
+| **[escape sequence][daringfireball backslash]** | A single backslash: \\\\ | Ein einzelner Backslash: \\\\ | Keep it as is. |
+| **terms from the [glossary]** | TemplateVM,<br>DVM | TemplateVM **(»VorlageVM«)**,<br>DVM | This way, it doesn't matter if the software has been translated or not since both cases are considered. |
+| **(button) labels** | Click on "Copy". | **Klicken Sie auf »**Copy**« (»Kopieren«).** | This way, it doesn't matter if the software has been translated or not since both cases are considered. |
+| **underlinings** | Section Title<br>&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;<br><br>Subsection Title<br>\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\- | **Abschnittstitel**<br>**&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;**<br><br>**Unterabschnittstitel**<br>**\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-** | The number of `=` and `-` characters for underlining (sub)sections shall match the number of characters in that (sub)section title. |
+| **screenshot** | \!\[edit-button-desktop\](/attachment/wiki/doc-edit/03-button2.png) | \!\[edit-button-desktop\](/attachment/wiki/doc-edit/03-button2.png) | Keep it as is. |
+
+### A rule of thumb for translating ###
+
+If &hellip; | Then &hellip;
+------ | --------
+A single character or a string of characters that looks weird or neither like an English sentence nor like an English phrase. | Do not translate it. Take it as is by just copying it.
+An English sentence looks wrong. | Write a comment or issue via the Transifex interface.
+There is a correct English sentence or phrase. | Translate it.
+(something else) | Write a comment or issue via the Transifex interface.
+
+### List of language-specific prefixes ###
+
+&hellip;, /de (German), &hellip;, /en or no prefix (American English), &hellip;, /fr (French), &hellip; (to be completed)
