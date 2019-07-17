@@ -1,5 +1,5 @@
 ## How to read this guide
-This is based on the [original proposal](https://github.com/tokideveloper/qubes-doc/blob/translation-workflow/basics_user/translation-workflow.md) by [tokidev](https://github.com/tokideveloper). Additional suggestions stemming from localization issues' comments & by maiska are all marked with ***bold italic***. Further on the meaning of different markers to be found in this text:
+This is based on the [original proposal](https://github.com/tokideveloper/qubes-doc/blob/translation-workflow/basics_user/translation-workflow.md) by [tokideveloper](https://github.com/tokideveloper). Additional suggestions stemming from localization issues' comments & by maiska are all marked with ***bold italic***. Further on the meaning of different markers to be found in this text:
 
 * **DECISION** means that regarding a point or a suggestion there awaits a decision to be made
 * **TASK** means that regarding a point or a suggestion it can be easily transformed in a single doable task by one person
