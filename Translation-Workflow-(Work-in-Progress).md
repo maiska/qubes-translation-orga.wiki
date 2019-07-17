@@ -1,5 +1,5 @@
 ## How to read this guide
-This is based on the [original proposal](https://github.com/tokideveloper/qubes-doc/blob/translation-workflow/basics_user/translation-workflow.md) by [tokidev](https://github.com/tokideveloper). Additional suggestions stemming from localization issues' comments & by maiska are all marked with <span style="color:red"> red </span>. Further on the meaning of different markers to be found in this text:
+This is based on the [original proposal](https://github.com/tokideveloper/qubes-doc/blob/translation-workflow/basics_user/translation-workflow.md) by [tokidev](https://github.com/tokideveloper). Additional suggestions stemming from localization issues' comments & by maiska are all marked with ***bold italic***. Further on the meaning of different markers to be found in this text:
 
 * **DECISION** means that regarding a point or a suggestion there awaits a decision to be made
 * **TASK** means that regarding a point or a suggestion it can be easily transformed in a single doable task by one person
@@ -17,7 +17,7 @@ If there are any questions you don't know whom to ask then also write to the [qu
 ### Roles: controller, lister, beautifier, uploader, translator, reviewer, downloader and tester
 
 
-| Type | [Original Proposal](https://github.com/tokideveloper/qubes-doc/blob/translation-workflow/basics_user/translation-workflow.md) | <span style="color:red"> New and Existing Suggestions/Questions/Discussion Topics/Tasks</span>| 
+| Type | [Original Proposal](https://github.com/tokideveloper/qubes-doc/blob/translation-workflow/basics_user/translation-workflow.md) | ***New and Existing Suggestions/Questions/Discussion Topics/Tasks***| 
 | ---- | ------------- | ----------------------------------- | 
 | Controller |  <ul><li>watch and improve this workflow and</li><li>be available for problems, questions etc.</li></ul> | after discussing and accepting the initial baseline of this workflow and there is a consensus regarding a process if the workflow needs to change: so this role becomes obsolete? **DECISION** |
 | Lister | <ul><li>update the ranking list of the most urgent webpages to translate</li><li>higher visitor access rate means higher priority</li><li>new files have to be added to the list</li><li>deleted files have no priority and thus, have to be listed below all other files</li><li>the lister has to decide which *order* seems appropriate.</li><li>has also to keep the columns `Source file path and name` and `Last commit` of the list up-to-date</li><li>needs access to information concerning visitor access rate.</li></ul> | **DECISION** This role could be omitted via scripts: <ol> <li> Sort the website files on highest rank according to visitors count -> **TASK**</li><li> Populate and keep up to date the table: [Translation Priority List]-> **TASK**</li><li> Upload to Transifex via REST -> **TASK** (new & old)</li><ol type="a"> <li> if file untranslated -> run through a translation API first and create first baseline translation</li> <li> assign priority/due date to files for transifex due to point 1. & 2. -> map from website ranking 2 transifex, perhaps [Transifex Client](https://docs.transifex.com/client/config) can be useful idk </li> <li> delete obsolete files from transifex or mark as such </li><li> upload files or a diff</li><li>update table (see 2)</li><li> How to deal with diffed files? -> updated and for which there are already translations in transifex -> higher priority? highlight the differences? -> **TASK**/**DECISION**</li></ol><li>Sort on Transifex by assigning a due date/priority to translations-> **TASK** [Transifex Prio](https://docs.transifex.com/api/resources)</li><li>Due to changing documenation there should be a possibility if the translation is outdated (sync with transifex to check if there is a reviewed version, here a workflow step is needed), then mark the translation as outdated on the website and highlight the official english version with a link -> **DECISION/TASK** the same as [2932](https://github.com/QubesOS/qubes-issues/issues/2932)(Kann man das mit transifex abschlagen? auf string ebene bei stichwort Parser) [Transifex Key/Value](https://docs.transifex.com/projects/updating-content)</li><li>How can we incorporate checks for uploaded and downloaded files apart from hashes? Separate todo while reviewing and testing? **TODO**</li></ol>|
@@ -39,7 +39,7 @@ Footnotes:
 
 #### See LINK todo
 
-### <span style="color:red">Translation Conventions Suggestions:</span>
+### ***Translation Conventions Suggestions:***
 
 * see if anything is missing and add -> **TASK**
 * port them into a Guideline as Documentation to website-> **TASK**
@@ -60,7 +60,7 @@ This list is also for keeping tracking of each single file at its current versio
 
 * Regarding priorization there was one [already](https://github.com/QubesOS/qubes-issues/issues/1452#issuecomment-282528290)
 
-### <span style="color:red">Bullet points to decide</span>
+### ***Decision?***
 
 * Should the translation go in pair (website & rollout a OS translation in a particular language)? not just website
 * IRC channel?
