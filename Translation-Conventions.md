@@ -1,5 +1,5 @@
 ### Translation Conventions ###
-This is based on the [original proposal](https://github.com/tokideveloper/qubes-doc/blob/translation-workflow/basics_user/translation-workflow.md) by [tokidev](https://github.com/tokideveloper).
+This is based on the [original proposal](https://github.com/tokideveloper/qubes-doc/blob/translation-workflow/basics_user/translation-workflow.md) by [tokideveloper](https://github.com/tokideveloper).
 
 Please pay attention to the following conventions when translating the website of Qubes OS:
 
