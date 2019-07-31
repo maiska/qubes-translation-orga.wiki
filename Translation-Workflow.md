@@ -35,6 +35,8 @@ Footnotes:
 * [2](https://github.com/QubesOS/qubes-issues/issues/2824#issuecomment-305138453)
 * [1452](https://github.com/QubesOS/qubes-issues/issues/1452)
 
+
+
 ### Translation Conventions
 
 #### See LINK todo
@@ -60,11 +62,15 @@ This list is also for keeping tracking of each single file at its current versio
 
 * Regarding priorization there was one [already](https://github.com/QubesOS/qubes-issues/issues/1452#issuecomment-282528290)
 
-### ***Decision?***
+### ***Questions?***
 
 * Should the translation go in pair (website & rollout a OS translation in a particular language)? not just website
 * IRC channel?
 
+
+### Decided?
+
+1. Create one separate untrusted submodule for translated files for all languages see [#2925](https://github.com/QubesOS/qubes-issues/issues/2925) 
 
 
 [mailing list qubes-translation]: https://groups.google.com/forum/#!forum/qubes-translation

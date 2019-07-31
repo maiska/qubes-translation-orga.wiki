@@ -1,0 +1,23 @@
+
+## Welcome to the qubes-translation-orga wiki!
+
+### How to navigate this wiki
+
+Currently this wiki contains issues regarding translation of the [official Qubes OS site](https://www.qubes-os.org/). If you want to contribute in any way, please let us know! All help is more than welcome!
+
+
+- [[Existing Localization Issues Overview]] - wiki page listing the currently existing localization github issues and providing a current working status
+
+- [[Translation Workflow (Work in Progress)]] based on the [original proposal](https://github.com/tokideveloper/qubes-doc/blob/translation-workflow/basics_user/translation-workflow.md) by [tokideveloper](https://github.com/tokideveloper). 
+
+- [[Translation Conventions]] - for markdown
+
+- [[Automation]] - wiki page about automating the translation workflow
+- [[Transifex]] 
+
+- [[Community Organization]] - wiki page for issues regarding community orga
+
+- [[Useful Resources]]
+
+
+And last but not least, this is an ongoing work in progress. Please, be patient :) 
