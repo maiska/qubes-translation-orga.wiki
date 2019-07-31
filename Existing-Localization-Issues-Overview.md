@@ -6,7 +6,7 @@ Here is an overview over Qubes OS issues labeled localization with some attempte
 * [group discussion](https://groups.google.com/forum/#!topic/qubes-devel/a4gg3g4UuJg/discussion)
 
 # Next
-* [#3548 Transifex use issue](https://github.com/QubesOS/qubes-issues/issues/3548)
+* [#1333 Decide how to handle doc/website language translations ](https://github.com/QubesOS/qubes-issues/issues/1333)
 
 ### Qubes site translation issues:
 
@@ -58,5 +58,6 @@ Here is an overview over Qubes OS issues labeled localization with some attempte
 
 1. [#2925 Create separate untrusted submodule for translated files](https://github.com/QubesOS/qubes-issues/issues/2925)
 2. [#1452 Automating, Qubes Manager Translation](https://github.com/QubesOS/qubes-issues/issues/1452)
+3. [#3548 Specifying the translation/localization workflow: How to use Transifex best?](https://github.com/QubesOS/qubes-issues/issues/3548)
  
 	 

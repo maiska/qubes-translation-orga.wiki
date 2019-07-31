@@ -32,10 +32,14 @@ Based on [comment](https://github.com/QubesOS/qubes-issues/issues/2925#issuecomm
  		+ then commit to repository with translated content.
 3. Existing scripts
 	- check for broken links
-	- check fro wrong camel links
+	- check for wrong camel links
 	- spellcheck
 	- fix old links
 	- fix zero width space
+4. Further possible requirements:
+	- [1](https://github.com/QubesOS/qubes-issues/issues/3548#issuecomment-364476268)
+	- [file structure check post translation](https://github.com/QubesOS/qubes-issues/issues/3548#issuecomment-375065847)
+	
 
 #### Markdown, HTML specifics useful when automating
 

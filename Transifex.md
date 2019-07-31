@@ -19,3 +19,14 @@ vm manager (os), intro, user faq, glossary and getting started
 
 #### Tasks
 - assign categories to resources for easy mapping in the repo dir?
+
+#### Workflow
+1. you can add an additional step after translation beyond Review: Proofread (under settings/workflow)
+2. Translation Checks could be useful according to [documentation](https://docs.transifex.com/setup/setting-translation-checks#section-custom-variables): you can define custom placeholders tied to a file format. The problem is I do not see any left sided menu in Transifex **TODO**
+
+### Problems
+
+1. Dealing with html files as described [in](https://github.com/QubesOS/qubes-issues/issues/3548#issuecomment-363554990). Partial solution: see [[Workflow]] point 2 above
+2. Dealing with yaml as described [in](https://github.com/QubesOS/qubes-issues/issues/3548#issuecomment-375058348)
+3. Renaming files before uploading, [see](https://github.com/QubesOS/qubes-issues/issues/3548#issuecomment-375884736) -> perhaps do not rename, but assign a predefined [category](https://docs.transifex.com/projects/categorizing-and-prioritizing-resources/), should be viewable/traversable also via [api](https://docs.transifex.com/api/resources).
+

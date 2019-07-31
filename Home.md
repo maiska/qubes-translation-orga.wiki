@@ -14,6 +14,7 @@ Currently this wiki contains issues regarding translation of the [official Qubes
 
 - [[Automation]] - wiki page about automating the translation workflow
 - [[Transifex]] 
+- [[Multilingual]] - contents about [official Qubes OS site](https://www.qubes-os.org/) going multilingual
 
 - [[Community Organization]] - wiki page for issues regarding community orga
 
