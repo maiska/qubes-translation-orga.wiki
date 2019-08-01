@@ -18,7 +18,7 @@
 
 ### Todos:
 
-1. create small clear tasks and assign priorities
+1. create small, clearly defined tasks and assign priorities
 
 
 ### Jekyll Plugins
