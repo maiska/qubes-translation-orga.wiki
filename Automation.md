@@ -49,7 +49,6 @@ Here you can find issues regarding automating the translation workflow.
 
 #### From [[Translation Workflow]]
 1. **TODO**
-2. r
 
 
 
