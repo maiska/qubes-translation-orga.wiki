@@ -58,9 +58,9 @@ Here you can find issues regarding automating the translation workflow.
 [comment 22-03-2018]: https://github.com/QubesOS/qubes-issues/issues/2925#issuecomment-375133829
 [utils dir]: https://github.com/QubesOS/qubesos.github.io/tree/master/_utils
 [1]: https://github.com/QubesOS/qubes-issues/issues/3548#issuecomment-364476268
-[comment 20-03-2018]: https://github.com/QubesOS/qubes-issues/issues/2925#issuecomment-374633815)
-[file structure check post translation]: https://github.com/QubesOS/qubes-issues/issues/3548#issuecomment-375065847)
-[unwrap docs for translation]: https://github.com/QubesOS/qubes-issues/issues/2639#issuecomment-478276492)
+[comment 20-03-2018]: https://github.com/QubesOS/qubes-issues/issues/2925#issuecomment-374633815
+[file structure check post translation]: https://github.com/QubesOS/qubes-issues/issues/3548#issuecomment-375065847
+[unwrap docs for translation]: https://github.com/QubesOS/qubes-issues/issues/2639#issuecomment-478276492
 [code blocks]: https://github.com/QubesOS/qubes-issues/issues/2639#issuecomment-478277618
 [proposed procesing of files]: https://github.com/QubesOS/qubes-issues/issues/2925#issuecomment-374692323
 [#2926 Give Transifex push access to the new submodule for uploading translated files]: https://github.com/QubesOS/qubes-issues/issues/2926
