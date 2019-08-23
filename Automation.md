@@ -49,6 +49,11 @@ Here you can find issues regarding automating the translation workflow.
 
 #### From [[Translation Workflow]]
 1. **TODO**
+2. r
+
+
+
+
 
 [comment 22-03-2018]: https://github.com/QubesOS/qubes-issues/issues/2925#issuecomment-375133829
 [utils dir]: https://github.com/QubesOS/qubesos.github.io/tree/master/_utils
