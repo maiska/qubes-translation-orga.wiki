@@ -48,8 +48,7 @@ Here you can find issues regarding automating the translation workflow.
 2. [comment 20-03-2018] - one repo with different branches perhaps?
 
 #### From [[Translation Workflow]]
- **TODO**
-
+1. **TODO**
 
 [comment 22-03-2018]:https://github.com/QubesOS/qubes-issues/issues/2925#issuecomment-375133829
 [utils dir]:https://github.com/QubesOS/qubesos.github.io/tree/master/_utils
