@@ -50,20 +50,20 @@ Here you can find issues regarding automating the translation workflow.
 #### From [[Translation Workflow]]
 1. **TODO**
 
-[comment 22-03-2018]:https://github.com/QubesOS/qubes-issues/issues/2925#issuecomment-375133829
-[utils dir]:https://github.com/QubesOS/qubesos.github.io/tree/master/_utils
-[1]:https://github.com/QubesOS/qubes-issues/issues/3548#issuecomment-364476268
-[comment 20-03-2018]:https://github.com/QubesOS/qubes-issues/issues/2925#issuecomment-374633815)
-[file structure check post translation]:https://github.com/QubesOS/qubes-issues/issues/3548#issuecomment-375065847)
-[unwrap docs for translation]:https://github.com/QubesOS/qubes-issues/issues/2639#issuecomment-478276492)
-[code blocks]:https://github.com/QubesOS/qubes-issues/issues/2639#issuecomment-478277618
-[proposed procesing of files]:https://github.com/QubesOS/qubes-issues/issues/2925#issuecomment-374692323
-[#2926 Give Transifex push access to the new submodule for uploading translated files]:https://github.com/QubesOS/qubes-issues/issues/2926
-[#2927 Extend update-submodules script to cover translated pages]:https://github.com/QubesOS/qubes-issues/issues/2927
-[update language switching mechanism]:https://github.com/QubesOS/qubes-issues/issues/2930#issuecomment-316965383
-[semi-automated]:https://github.com/QubesOS/qubes-issues/issues/2639#issuecomment-445507156
-[#2926 Give Transifex push access to the new submodule for uploading translated files]:https://github.com/QubesOS/qubes-issues/issues/2926
-[HTML Headings]:https://github.com/QubesOS/qubes-issues/issues/2925#issuecomment-375453122
-[translating fragments]:https://github.com/QubesOS/qubes-issues/issues/3547#issuecomment-374270155
-[comment 23-03-2018]:https://github.com/QubesOS/qubes-issues/issues/2925#issuecomment-375784928
-[comment 20-03-2018]:https://github.com/QubesOS/qubes-issues/issues/2925#issuecomment-374628321
+[comment 22-03-2018]: https://github.com/QubesOS/qubes-issues/issues/2925#issuecomment-375133829
+[utils dir]: https://github.com/QubesOS/qubesos.github.io/tree/master/_utils
+[1]: https://github.com/QubesOS/qubes-issues/issues/3548#issuecomment-364476268
+[comment 20-03-2018]: https://github.com/QubesOS/qubes-issues/issues/2925#issuecomment-374633815)
+[file structure check post translation]: https://github.com/QubesOS/qubes-issues/issues/3548#issuecomment-375065847)
+[unwrap docs for translation]: https://github.com/QubesOS/qubes-issues/issues/2639#issuecomment-478276492)
+[code blocks]: https://github.com/QubesOS/qubes-issues/issues/2639#issuecomment-478277618
+[proposed procesing of files]: https://github.com/QubesOS/qubes-issues/issues/2925#issuecomment-374692323
+[#2926 Give Transifex push access to the new submodule for uploading translated files]: https://github.com/QubesOS/qubes-issues/issues/2926
+[#2927 Extend update-submodules script to cover translated pages]: https://github.com/QubesOS/qubes-issues/issues/2927
+[update language switching mechanism]: https://github.com/QubesOS/qubes-issues/issues/2930#issuecomment-316965383
+[semi-automated]: https://github.com/QubesOS/qubes-issues/issues/2639#issuecomment-445507156
+[#2926 Give Transifex push access to the new submodule for uploading translated files]: https://github.com/QubesOS/qubes-issues/issues/2926
+[HTML Headings]: https://github.com/QubesOS/qubes-issues/issues/2925#issuecomment-375453122
+[translating fragments]: https://github.com/QubesOS/qubes-issues/issues/3547#issuecomment-374270155
+[comment 23-03-2018]: https://github.com/QubesOS/qubes-issues/issues/2925#issuecomment-375784928
+[comment 20-03-2018]: https://github.com/QubesOS/qubes-issues/issues/2925#issuecomment-374628321
