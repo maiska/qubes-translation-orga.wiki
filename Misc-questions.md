@@ -1,0 +1,1 @@
+1. Should news be just in plain english and not translated at first?
