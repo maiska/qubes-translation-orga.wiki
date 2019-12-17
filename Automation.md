@@ -53,43 +53,82 @@ Here you can find issues regarding automating the translation workflow.
 
 ### Suggested workflow and tested
 1. qubes-os repository: always checkout recursively a new branch
+
 2. switiching mechanism mergen
+
 3. create ref and lang for doc and pages for main language english in main repository: DONE
-	a. python _utils/_translation_utils/add_lang_and_ref.py en _doc/en/_doc/ /home/user/CURRENT/current-submodules-all/qubesos.github.io/_utils/_translation_utils/COUNTER.txt
+	
+a. python _utils/_translation_utils/add_lang_and_ref.py en _doc/en/_doc/ /home/user/CURRENT/current-submodules-all/qubesos.github.io/_utils/_translation_utils/COUNTER.txt
+
 	b. python _utils/_translation_utils/add_lang_and_ref.py en pages/ /home/user/CURRENT/current-submodules-all/qubesos.github.io/_utils/_translation_utils/COUNTER.txt
+
 4. copy the created files to the languages subdirectories
+
 	a. cp -r pages/ _qubes-translated/lang/
+
 	b. cp -r pages/ _qubes-translated/de/
+
 	c. cp -r _doc/en/_doc/ _qubes-translated/_doc_translated/lang/
+
 	d. cp -r _doc/en/_doc/ _qubes-translated/_doc_translated/de/
+
 5. upload to transifex
+
 	a. mkdir .tx
+
 	b. vim .tx/config with contents
+
 		1. [main]
+
 		host = https://www.transifex.com
+
 		2. log into transifex and under settings create an API token
+
 		3. when using tx client you will be prompted for it
-	c. tx config mapping-bulk -p qubes --source-language en --type GITHUBMARKDOWN -f '.md' -d --source-file-dir _doc/en --expression '_doc/<lang>/{filepath}/{filename}{extension}' --execute
+
+	c. tx config mapping-bulk -p qubes --source-language en --type GITHUBMARKDOWN -f '.md' -d --source-file-
+dir _doc/en --expression '_doc/<lang>/{filepath}/{filename}{extension}' --execute
+
 	d. tx config mapping-bulk -p qubes --source-language en --type GITHUBMARKDOWN -f '.md' -d --source-file-dir en/pages --expression '<lang>/pages/{filepath}/{filename}{extension}' --execute
+
 	e. sed -i 's/_doc_en__docg' .tx/config//
+
 	f. tx push -s
+
 7. Download from transifex
+
 	a. tx pull -l de --mode reviewed  --minimum-perc=80  
-		1. (The files will include reviewed strings in the translation language. All other strings will either be empty or in the source language depending on the file format.) see https://docs.transifex.com/client/pull/
+
+		1. (The files will include reviewed strings in the translation language. All other strings will 
+either be empty or in the source language depending on the file format.) see https://docs.transifex.com/clien/pull/
+
 		2. minimum_perc=80 #minimum percentage of translated strings
+
 		3. --disable-overwrite ? will not replace existing translation files with new ones
-		4. -> downloads only marked as reviewed strings and fills in with original content when untranslated
+
+		4. -> downloads only marked as reviewed strings and fills in with original content when 
+untranslated
+
 	b. traverse $lang & replace lang:en with lang: $lang and add $lang to relative urls
+
 		1. python _utils/_translation_utils/add_lang_to_relative_urls_and_permalink.py de de/pages/
+
 		2. python _utils/_translation_utils/add_lang_to_relative_urls_and_permalink.py de _doc/de/_doc/
-		3. use as a script only on downloads because of liquid shit: sed -i 's/href=\"/href=\"\/de\g' de/pages/downloads.md
+
+		3. use as a script only on downloads because of liquid shit: sed -i 's/href=\"/href=\"\/de\g' 
+de/pages/downloads.md
+
 			a. add_lang_to_relative_url_file.sh de de/pageds/downloads.md
+
 	c. add to _config.yml if not already added:
+
 		1. include:
 		   - _doc/lang/_doc
 		   - _doc
 		   - _doc/lang
+
 8. travis integration
+
 9. create pull request
 
 
