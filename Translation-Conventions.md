@@ -5,7 +5,19 @@ Please pay attention to the following conventions when translating the website o
 
 1.  Keep in mind that this list here may be updated in the future.
     So, you may have a look at it from time to time.
-2.  Prioritize translating the following resources over other resources: **TODO LIST**.
+2.  Prioritize translating the following resources over other resources (**TODO** Establish a process for updating the list regularily. **TODO** Make a complete list and put it to a separate page.):
+    - https://www.qubes-os.org/intro/
+    - https://www.qubes-os.org/downloads/
+    - https://www.qubes-os.org/doc/templates/
+    - https://www.qubes-os.org/doc/system-requirements/
+    - https://www.qubes-os.org/getting-started/
+    - https://www.qubes-os.org/support/
+    - https://www.qubes-os.org/faq/
+    - https://www.qubes-os.org/doc/contributing/
+    - https://www.qubes-os.org/doc/doc-guidelines/
+    - https://www.qubes-os.org/doc/glossary/
+    - page(s) concerning the translation workflow, translation guidelines etc. **TODO**
+2.  Prioritize translating upper strings over lower ones.
 3.  Look at the web page of the file you are going to translate.
     You can find the URL of the corresponding web page here: **TODO**
 4.  Currently, pictures are not to be translated.
@@ -13,6 +25,7 @@ Please pay attention to the following conventions when translating the website o
     Example: **TODO**
 5.  Try to translate a whole paragraph at once.
     This way a user can understand the whole matter of that paragraph better.
+5.  Make use of the Translation Memory feature where possible in order to save time. (Drawback: Bad translations would be repeated again and again, too.)
 6.  The translations will go life every (hour/day? **TODO**) after a successful review.
     You may have a look at the result in corner cases.
 7.  If you are not sure what a specific phrase in the English version means then feel encouraged to ask the trusted people via **TODO** or the Qubes OS team via **TODO**.
