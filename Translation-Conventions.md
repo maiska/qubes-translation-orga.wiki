@@ -20,6 +20,9 @@ Please pay attention to the following conventions when translating the website o
 2.  Prioritize translating upper strings over lower ones.
 3.  Look at the web page of the file you are going to translate.
     You can find the URL of the corresponding web page here: **TODO**
+3.  On the [documentation index page](https://www.qubes-os.org/doc/):
+    - Only translate an item of the doc index if and only if the related page has been translated fully or almost fully.
+    - Translate both the index item and the related page title the same way if they are equal.
 4.  Currently, pictures are not to be translated.
     In order to help understanding the words in these pictures, place those words into braces after their translations.
     Example: **TODO**
