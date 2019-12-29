@@ -9,6 +9,7 @@ title: Translation Guidelines
 
 Translation Guidelines 
 ========================
+*This Guide is under construction*
 
 If you notice a problem or some way it can be improved, please [edit the documentation][contribute]!
 
@@ -16,7 +17,7 @@ If you notice a problem or some way it can be improved, please [edit the documen
 Questions, problems, and improvements
 -------------------------------------
 
-If you have a question about something regarding the translation, please send it to the translation [mailing list][support] TODO.
+If you have a question about something regarding the translation, please send it to the translation [mailing list][support].
 If you see that something in the translation documentation or the process itself should be fixed or improved, please [contribute] the change yourself.
 To report an issue with the documentation, please follow our standard [issue reporting guidelines][issue].
 (If you report an issue with the documentation, you will likely be asked to address it, unless there is a clear indication in your report that you are not willing or able to do so.)
@@ -36,7 +37,7 @@ How to Translate
  * write an email to qubes-translation mailing list TODO with the desired role and language to be translated and a functioning Transifex account
  * somebody will assign you to the group and you will receive an email (we will do it as fast as possible, but it's a manual process, so it may take a day or so - in the meantime, you can read the resources below)
  * read this guide
- * read the translation conventions (TODO)
+ * read the translation conventions 
  * read the FAQ (TODO)
  * strive to follow the quality assurance guidelines (TODO)
  * please always create issues when encounter problems regarding the translation at the separate qubes translation repo (TODO)
