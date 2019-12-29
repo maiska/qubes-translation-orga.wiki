@@ -1,12 +1,3 @@
----
-lang: 
-layout: 
-permalink: 
-redirect_from:
-ref: 
-title: Translation Guidelines
----
-
 Translation Guidelines 
 ========================
 *This Guide is under construction*
