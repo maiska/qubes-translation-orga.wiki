@@ -7,7 +7,7 @@ ref:
 title: Translation Guidelines
 ---
 
-Translation Guidelines (COPY PASTE EDIT FROM DOC GUIDELINES) 
+Translation Guidelines 
 ========================
 
 If you notice a problem or some way it can be improved, please [edit the documentation][contribute]!
@@ -27,37 +27,42 @@ Requirements
 
 To be able to translate the Qubes OS website documentation in a specific language, there should be at least two volunteers for this language already ready to contribute: one translator and one reviewer. A person can have only one role at a time for a language. Several people can be assigned to different teams.
 
+Overview
+---------
+We use [Transifex](https://www.transifex.com/) to work on Qubes translations. You can make an account there to contribute to a variety of open source projects looking for translations - including us :)
+
 How to Translate
 -----------------
  * write an email to qubes-translation mailing list TODO with the desired role and language to be translated and a functioning Transifex account
- * somebody will assign you to the group and you will recieve an email 
+ * somebody will assign you to the group and you will receive an email (we will do it as fast as possible, but it's a manual process, so it may take a day or so - in the meantime, you can read the resources below)
  * read this guide
  * read the translation conventions (TODO)
  * read the FAQ (TODO)
- * quality assurance guidelines (TODO)
+ * strive to follow the quality assurance guidelines (TODO)
  * please always create issues when encounter problems regarding the translation at the separate qubes translation repo (TODO)
- * if the first to work on a language please start working on a language specific glosssary. For this purpose please familiarize yourself with the terms defined in the [glossary]. 
+ * if you are the first to work on a language, please start working on a language specific glosssary. For this purpose please familiarize yourself with the terms defined in the [glossary]. 
 
  
 
 Translation conventions
 -----------------
-Please pay attention to the following conventions when translating the website of Qubes OS:
+Please pay attention to the following conventions when translating the Qubes OS website:
 
- * Try to translate a whole paragraph at once. This way a user can understand the whole matter of that paragraph better.  
+ * Try to translate a whole paragraph at once. This way a reader can understand the whole subject matter of that paragraph better.  
  * Do NOT translate code blocks
  * Do NOT touch any weblinks or file paths. Leave them as-is.
  * Keep in mind that the documentation uses **Markdown** files as source files to translate. See Markdown Conventions in the contributing doc (TODO)
     Thus, any character string with special Markdown meaning has to be kept untranslated or to be adapted if necessary.
     See [here][daringfireball Markdown] and [here][github Markdown] for general manuals how to write in Markdown.
     Also see our [Markdown Conventions] followed in this documentation.
- * Keep in mind that our files are of very technical content. You should understand the general content of a file before translating it.
+    Markdown is a fairly simple language, so often it will be enough just to leave any special characters like asterisks or square brackets in place.
+ * Keep in mind that our files are often very technical. You should understand the general content of a file before translating it.
     If you need help then feel free to contact the trusted people of your target language via **TODO** or contact the Qubes OS team via **TODO**.
- * Address formally.
- * Don't forget final periods etc. if given in the source phrase.
+ * Use formal language.
+ * Don't forget final periods etc. if given in the source phrase (unless your language has a different convention)
  * Pay attention to the differences between diacritics, apostrophes, quotation marks, backticks and so on.
  * Know the "false friends" of your language.
- * Follow the language-dependent guidelines if there are already some. If not feel free to create, edit, contribute to already exisiting ones.
+ * Follow the language-dependent guidelines if there are already some. If not feel free to create, edit or contribute to already exisiting ones.
 
 Markdown specific guidelines regarding translation
 -----------------
@@ -97,16 +102,33 @@ There is a correct English sentence or phrase. | Translate it.
 Follow the [ISO-639 list of languages][standard-language-codes].
 
 
-Transifex specifics
+Transifex hints and tips
 -----------------
 
  * Only reviewed (translated strings marked as reviewed in Transfiex) will be used as translations
- * For convinenice and efficiency please use the automatic translation from transifex, to be used when translating, if not refer to in the future that a previously automatically translated file in tot the specific language will be uploaded to transifex 
- * since the untranslated strings will be plain english in the translated version, for a document to be marked sucessfully as translated, at least 80% of the content should translated _and_ marked as reviewed
- * Make use of the Translation Memory feature where possible in order to save time. (Drawback: Bad translations would be repeated again and again, too.)
- * Do not split a single translation sentence over multiple lines. (This should not be possible when using the Transifex interface.)
- * If a source sentence is split over several lines then comment it or open a new issue via the Transifex interface. You can do this by commenting that phrase or opening a new issue using the Transifex interface in both cases.
+ * For convenience and efficiency you can use the automatic translation from Transifex - automatic translation almost always requires some polishing, but it can significantly speed up the translation process
+ * any untranslated strings will be show in English in the translated version, thus for a document to be marked successfully as translated, at least 80% of the content should translated _and_ marked as reviewed
+ * Make use of the Translation Memory feature where possible in order to save time. (But if you find an incorrect translation used repeatedly, try to fix in those places - it will be removed from Translation Memory automatically once it can no longer be found in translated text)
+ * Do not split a single translation sentence over multiple lines.
+ * If a source sentence is split over several lines then comment on it or open a new issue via the Transifex interface. You can do this by commenting on that phrase or opening a new issue using the Transifex interface in both cases.
 
+ * When you login:
+![login](https://github.com/maiska/qubes-translation-orga/blob/master/transifex-pix/01-login.png)
+
+ * Select your language:
+![select lang](https://github.com/maiska/qubes-translation-orga/blob/master/transifex-pix/02-select-lang.png)
+
+ * Select resources to translate:
+![resources](https://github.com/maiska/qubes-translation-orga/blob/master/transifex-pix/03-select-res.png)
+ 
+ * Start translating:
+![start](https://github.com/maiska/qubes-translation-orga/blob/master/transifex-pix/04-translate.png)
+
+ * Start reviewing:
+![review](https://github.com/maiska/qubes-translation-orga/blob/master/transifex-pix/05-review.png)
+
+ * Misc features:
+![misc features](https://github.com/maiska/qubes-translation-orga/blob/master/transifex-pix/06-features.png)
 Translation Teams
 -----------------
 
