@@ -1,0 +1,134 @@
+---
+lang: 
+layout: 
+permalink: 
+redirect_from:
+ref: 
+title: Translation Guidelines
+---
+
+Translation Guidelines (COPY PASTE EDIT FROM DOC GUIDELINES) 
+========================
+
+If you notice a problem or some way it can be improved, please [edit the documentation][contribute]!
+
+
+Questions, problems, and improvements
+-------------------------------------
+
+If you have a question about something regarding the translation, please send it to the translation [mailing list][support] TODO.
+If you see that something in the translation documentation or the process itself should be fixed or improved, please [contribute] the change yourself.
+To report an issue with the documentation, please follow our standard [issue reporting guidelines][issue].
+(If you report an issue with the documentation, you will likely be asked to address it, unless there is a clear indication in your report that you are not willing or able to do so.)
+
+
+Requirements
+-----------------
+
+To be able to translate the Qubes OS website documentation in a specific language, there should be at least two volunteers for this language already ready to contribute: one translator and one reviewer. A person can have only one role at a time for a language. Several people can be assigned to different teams.
+
+How to Translate
+-----------------
+ * write an email to qubes-translation mailing list TODO with the desired role and language to be translated and a functioning Transifex account
+ * somebody will assign you to the group and you will recieve an email 
+ * read this guide
+ * read the translation conventions (TODO)
+ * read the FAQ (TODO)
+ * quality assurance guidelines (TODO)
+ * please always create issues when encounter problems regarding the translation at the separate qubes translation repo (TODO)
+ * if the first to work on a language please start working on a language specific glosssary. For this purpose please familiarize yourself with the terms defined in the [glossary]. 
+
+ 
+
+Translation conventions
+-----------------
+Please pay attention to the following conventions when translating the website of Qubes OS:
+
+ * Try to translate a whole paragraph at once. This way a user can understand the whole matter of that paragraph better.  
+ * Do NOT translate code blocks
+ * Do NOT touch any weblinks or file paths. Leave them as-is.
+ * Keep in mind that the documentation uses **Markdown** files as source files to translate. See Markdown Conventions in the contributing doc (TODO)
+    Thus, any character string with special Markdown meaning has to be kept untranslated or to be adapted if necessary.
+    See [here][daringfireball Markdown] and [here][github Markdown] for general manuals how to write in Markdown.
+    Also see our [Markdown Conventions] followed in this documentation.
+ * Keep in mind that our files are of very technical content. You should understand the general content of a file before translating it.
+    If you need help then feel free to contact the trusted people of your target language via **TODO** or contact the Qubes OS team via **TODO**.
+ * Address formally.
+ * Don't forget final periods etc. if given in the source phrase.
+ * Pay attention to the differences between diacritics, apostrophes, quotation marks, backticks and so on.
+ * Know the "false friends" of your language.
+ * Follow the language-dependent guidelines if there are already some. If not feel free to create, edit, contribute to already exisiting ones.
+
+Markdown specific guidelines regarding translation
+-----------------
+
+| Type | Source string | Translated string (e.g. German (de))| Note |
+| ---- | ------------- | ----------------------------------- | ---- |
+| **an internal server path** | /doc/path/to/some/file | /doc/path/to/some/file | Do NOT alter |
+| **an external URL** | http://somewhere.on.the.internet/some/path/ | http://somewhere.on.the.internet/some/path/ |  Do NOT alter |
+| **a local path** | /etc/passwd | /etc/passwd |  do NOT alter |
+| **a command** | cp /etc/passwd . | cp /etc/passwd . |  do NOT alter |
+| **a file excerpt** | # This is an example of<br># how to use the command<br># echo in order to print<br># "Hello!" and $hello.<br><br>echo "Hello!" $hello | **# Dies ist ein Beispiel,**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#[This is an example of]<br>**# wie man den Befehl echo**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#[how to use the command]<br>**# verwendet, um "Hello!"**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#[echo in order to print]<br>**# und $hello auszugeben.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#["Hello!" and $hello.]<br><br>echo "Hello!" $hello | Keep commands as is. Translate comment lines by keeping the comment markers, writing the translated comment line first and appending the *un*translated comment line whereas the untranslated comment line is to be written in square brackets `[]` and there are at least five space characters between the translated comment line and the untranslated one. Do not translate identifiers and proper names. |
+| **YAML header** | \-\-\-<br>layout: doc<br>title: VM Tools<br>permalink: /doc/vm-tools/<br>redirect_from:<br>- /en/doc/vm-tools/<br>- /doc/VmTools/<br>- /wiki/VmTools/<br>\-\-\- | \-\-\-<br>layout: doc<br>title: **VM-Werkzeuge**<br>permalink: /doc/vm-tools/<br>redirect_from:<br>- <br>- /doc/VmTools/<br>- /wiki/VmTools/<br>\-\-\- | From markdown header translate only the title. Do NOT alter anything else|
+| **inline-style link**<br>*(no space between *`](`*)* | \[An internal file\](/doc/internal/link/to/file/) | \[**Eine interne Datei**\](/doc/internal/link/to/file/) | Do NOT alter|
+| **inline-style link with title**<br>*(no space between *`](`*, but a space after the URL and before *`"`*)* | \[An internal file\](/doc/internal/link/to/file/ "Click here to get to the internal file!") | \[**Eine interne Datei**\](/doc/internal/link/to/file/ "**Klicken Sie hier, um zur internen Datei zu gelangen!**") | Do NOT alter |
+| **reference-style link**<br>*(no space between *`][`* and between *`]:`*)* | \[An internal file\]\[any non-visible reference text\]<br>&hellip;<br>\[any non-visible reference text\]: /doc/internal/link/to/file/ | \[**Eine interne Datei**\]\[any non-visible reference text\]<br>&hellip;<br>\[any non-visible reference text\]: **/de**/doc/internal/link/to/file/ | |
+| **reference-style link without special link text** | \[An internal file\]<br>&hellip;<br>\[An internal file]: /doc/internal/link/to/file/ | \[**Eine interne Datei**\]<br>&hellip;<br>\[**Eine interne Datei**\]: /doc/internal/link/to/file/ | Do NOT alter|
+| **quote** | A quote:<br>&nbsp;&nbsp;&nbsp;&nbsp;This is an "enormous"<br>&nbsp;&nbsp;&nbsp;&nbsp;quote example. | **Ein Zitat**:<br>&nbsp;&nbsp;&nbsp;&nbsp;**Dies ist ein „enormes“<br>&nbsp;&nbsp;&nbsp;&nbsp;Zitatbeispiel. (Übersetzung)** | Translate quotes, use target quotation marks if needed and append `(translation)` (with "translated" translated) to the quote in order to mark it as an translated one. |
+| **leading and trailing spaces** | \* AAA<br>&nbsp;&nbsp;\* BBB<br>\* CCC<br><br>A quote:<br>&nbsp;&nbsp;&nbsp;&nbsp;This is a quote example. | \* **AAA**<br>&nbsp;&nbsp;\* **BBB**<br>\* **CCC**<br><br>**Ein Zitat**:<br>&nbsp;&nbsp;&nbsp;&nbsp;**Dies ist ein Zitatbeispiel.** | Keep them as they are by **just copying them**. |
+| **[escape sequence][daringfireball backslash]** | A single backslash: \\\\ | Ein einzelner Backslash: \\\\ | Keep it as is. |
+| **terms from the [glossary]** | TemplateVM,<br>DVM | TemplateVM **(»VorlageVM«)**,<br>DVM | This way, it doesn't matter if the software has been translated or not since both cases are considered. |
+| **(button) labels** | Click on "Copy". | **Klicken Sie auf »**Copy**« (»Kopieren«).** | This way, it doesn't matter if the software has been translated or not since both cases are considered. |
+| **underlinings** | Section Title<br>&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;<br><br>Subsection Title<br>\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\- | **Abschnittstitel**<br>**&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;**<br><br>**Unterabschnittstitel**<br>**\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-** | The number of `=` and `-` characters for underlining (sub)sections shall match the number of characters in that (sub)section title. |
+| **screenshot** | \!\[edit-button-desktop\](/attachment/wiki/doc-edit/03-button2.png) | \!\[edit-button-desktop\](/attachment/wiki/doc-edit/03-button2.png) | Keep it as is. |
+
+### A rule of thumb for translating ###
+
+If &hellip; | Then &hellip;
+------ | --------
+A single character or a string of characters that looks weird or neither like an English sentence nor like an English phrase. | Do not translate it. Take it as is by just copying it.
+An English sentence looks wrong. | Write a comment or issue via the Transifex interface.
+There is a correct English sentence or phrase. | Translate it.
+(something else) | Write a comment or issue via the Transifex interface.
+
+### List of language-specific prefixes ###
+
+
+Follow the [ISO-639 list of languages][standard-language-codes].
+
+
+Transifex specifics
+-----------------
+
+ * Only reviewed (translated strings marked as reviewed in Transfiex) will be used as translations
+ * For convinenice and efficiency please use the automatic translation from transifex, to be used when translating, if not refer to in the future that a previously automatically translated file in tot the specific language will be uploaded to transifex 
+ * since the untranslated strings will be plain english in the translated version, for a document to be marked sucessfully as translated, at least 80% of the content should translated _and_ marked as reviewed
+ * Make use of the Translation Memory feature where possible in order to save time. (Drawback: Bad translations would be repeated again and again, too.)
+ * Do not split a single translation sentence over multiple lines. (This should not be possible when using the Transifex interface.)
+ * If a source sentence is split over several lines then comment it or open a new issue via the Transifex interface. You can do this by commenting that phrase or opening a new issue using the Transifex interface in both cases.
+
+Translation Teams
+-----------------
+
+Current status of the volunteers so far. Contacts (TODO)
+
+hungarian: 1 
+bulgarian: 1
+polish: 1 
+german: 1
+
+
+
+FAQ
+-----------------
+
+
+
+
+
+[glossary]: /doc/glossary/
+[issue]: /doc/reporting-bugs/
+[contribute]: #how-to-contribute
+[support]: /support/
+[version-example]: /doc/template/fedora/upgrade-25-to-26/
+[standard-language-codes]: https://www.loc.gov/standards/iso639-2/php/code_list.php
