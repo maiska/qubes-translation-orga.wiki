@@ -7,7 +7,7 @@ ref:
 title: Translation Guidelines
 ---
 
-Translation Guidelines (COPY PASTE EDIT FROM DOC GUIDELINES) 
+Translation Guidelines 
 ========================
 
 If you notice a problem or some way it can be improved, please [edit the documentation][contribute]!
