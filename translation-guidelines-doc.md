@@ -137,6 +137,43 @@ FAQ
 -----------------
 
 
+Implementation switching mechanism
+-----------------
+Current repo:
+
+https://github.com/dysfuncia/qubesos.github.io
+
+Two branches:
+
+1. qubes-translation: there is just the prepared changes to the current
+version of the website so that translations can be incorporated
+
+2. qubes-translation-fake-german:
+`If you want to create and test fake translation for the switching mechanism:
+
+  cp -r news/ _qubes-translation/de/
+  cp -r pages/ _qubes-translation/de/
+  cp -r _doc/en/_doc/ _qubes-translation/_doc_translated/de/
+  python _utils/_translation_utils/postprocess_translation.py de
+_qubes-translation/_doc_translated/de/
+  python _utils/_translation_utils/postprocess_translation.py de
+_qubes-translation/de/news/
+  python _utils/_translation_utils/postprocess_translation.py de
+_qubes-translation/de/pages/
+  bash _utils/_translation_utils/postprocess_translation.sh de
+_qubes-translation/de/pages/
+  bash _utils/_translation_utils/postprocess_translation.sh de
+_qubes-translation/de/news/
+  bash _utils/_translation_utils/postprocess_translation.sh de
+_qubes-translation/_doc_translated/de/_doc/
+ + add the new language section into architecture.yml, doc.yml and
+research.yml fromt the _data directory with lang attribute accordingly
+check:
+
+htmlproofer ./_site   --disable-external   --checks-to-ignore
+ImageCheck   --file-ignore
+./_site/video-tours/index.html,./_site/de/video-tours/index.html
+--url-ignore "/qubes-issues/" --log-level debug || all_ok=false`
 
 
 
