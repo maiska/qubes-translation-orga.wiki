@@ -112,6 +112,23 @@ Transifex hints and tips
  * Do not split a single translation sentence over multiple lines.
  * If a source sentence is split over several lines then comment on it or open a new issue via the Transifex interface. You can do this by commenting on that phrase or opening a new issue using the Transifex interface in both cases.
 
+ * When you login:
+![login](https://github.com/maiska/qubes-translation-orga/blob/master/transifex-pix/01-login.png)
+
+ * Select your language:
+![select lang](https://github.com/maiska/qubes-translation-orga/blob/master/transifex-pix/02-select-lang.png)
+
+ * Select resources to translate:
+![resources](https://github.com/maiska/qubes-translation-orga/blob/master/transifex-pix/03-select-res.png)
+ 
+ * Start translating:
+![start](https://github.com/maiska/qubes-translation-orga/blob/master/transifex-pix/04-translate.png)
+
+ * Start reviewing:
+![review](https://github.com/maiska/qubes-translation-orga/blob/master/transifex-pix/05-review.png)
+
+ * Misc features:
+![misc features](https://github.com/maiska/qubes-translation-orga/blob/master/transifex-pix/06-features.png)
 Translation Teams
 -----------------
 
