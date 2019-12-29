@@ -112,10 +112,10 @@ Translation Teams
 
 Current status of the volunteers so far. Contacts (TODO)
 
-hungarian: 1 
-bulgarian: 1
-polish: 1 
-german: 1
+ * hungarian: 1 
+ * bulgarian: 1
+ * polish: 1 
+ * german: 1
 
 
 
@@ -129,6 +129,6 @@ FAQ
 [glossary]: /doc/glossary/
 [issue]: /doc/reporting-bugs/
 [contribute]: #how-to-contribute
-[support]: /support/
+[support]: qubes-translation@googlegroups.com
 [version-example]: /doc/template/fedora/upgrade-25-to-26/
 [standard-language-codes]: https://www.loc.gov/standards/iso639-2/php/code_list.php
