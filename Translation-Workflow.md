@@ -10,6 +10,13 @@ If there are any questions you don't know whom to ask then also write to the [qu
 
 And please be patient - this guide is always a work in progress, and suggestions on improving it are always welcome!
 
+### General workflow
+
+1. Website maintainers and code maintainers update/upload untranslated strings to Transifex whenever they make changes (website) or a new version of a package is released (code)
+2. Translators translate on Transifex, consulting the [Translation Guidelines](https://github.com/maiska/qubes-translation-orga/wiki/Translation-Guidelines), [Translation Conventions](https://github.com/maiska/qubes-translation-orga/wiki/Translation-Conventions) and [Translation Priority List](https://github.com/maiska/qubes-translation-orga/wiki/Translation-Priority-List).
+3. Reviewers (important: a reviewer should never review their own translation!) review the translations, correct any problems and mark files as translated.
+4. Translated files are automatically uploaded to the correct github repository via Transifex webhooks and GitHub API integration.
+
 ### Translation project roles
 
 
@@ -26,14 +33,6 @@ Footnotes:
 * [1](https://github.com/QubesOS/qubes-issues/issues/2824#issuecomment-305075823)
 * [2](https://github.com/QubesOS/qubes-issues/issues/2824#issuecomment-305138453)
 * [1452](https://github.com/QubesOS/qubes-issues/issues/1452)
-
-### Translation Conventions
-
-See [Translation Conventions](https://github.com/maiska/qubes-translation-orga/wiki/Translation-Conventions)
-
-### Translation Priority List
-
-See [Translation Priority List](https://github.com/maiska/qubes-translation-orga/wiki/Translation-Priority-List)
 
 ### Credits
 
