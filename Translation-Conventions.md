@@ -5,69 +5,40 @@ Please pay attention to the following conventions when translating the website o
 
 1.  Keep in mind that this list here may be updated in the future.
     So, you may have a look at it from time to time.
-2.  Prioritize translating the following resources over other resources (**TODO** Establish a process for updating the list regularily. **TODO** Make a complete list and put it to a separate page.):
-    - https://www.qubes-os.org/intro/
-    - https://www.qubes-os.org/downloads/
-    - https://www.qubes-os.org/doc/templates/
-    - https://www.qubes-os.org/doc/system-requirements/
-    - https://www.qubes-os.org/getting-started/
-    - https://www.qubes-os.org/support/
-    - https://www.qubes-os.org/faq/
-    - https://www.qubes-os.org/doc/contributing/
-    - https://www.qubes-os.org/doc/doc-guidelines/
-    - https://www.qubes-os.org/doc/glossary/
-    - page(s) concerning the translation workflow, translation guidelines etc. **TODO**
-2.  Prioritize translating upper strings over lower ones.
-3.  Look at the web page of the file you are going to translate.
-    You can find the URL of the corresponding web page here: **TODO**
-3.  On the [documentation index page](https://www.qubes-os.org/doc/):
+2.  Check the [priority list](https://github.com/maiska/qubes-translation-orga/wiki/Translation-Priority-List) to see which resources are the most important to translate.
+3.  Prioritize translating upper strings over lower ones.
+4.  Look at the web page of the file you are going to translate.
+5.  On the [documentation index page](https://www.qubes-os.org/doc/):
     - Only translate an item of the doc index if and only if the related page has been translated fully or almost fully.
     - Translate both the index item and the related page title the same way if they are equal.
 4.  Currently, pictures are not to be translated.
-    In order to help understanding the words in these pictures, place those words into braces after their translations.
-    Example: **TODO**
-5.  Try to translate a whole paragraph at once.
-    This way a user can understand the whole matter of that paragraph better.
-5.  Make use of the Translation Memory feature where possible in order to save time. (Drawback: Bad translations would be repeated again and again, too.)
-6.  The translations will go life every (hour/day? **TODO**) after a successful review.
+    In order to help understanding the words in these pictures, place those words into braces after their translations like this:
+    ... an application VM (AppVM) connects to a firewall VM (FirewallVM)...
+5.  Try to translate a whole paragraph at once - it makes paragraphs more coherent and readable.
+5.  Make use of the Translation Memory feature where possible in order to save time.
+6.  The translations will go live as soon as possible (in most cases in an automated way, but corner cases may happen) after a successful review.
     You may have a look at the result in corner cases.
-7.  If you are not sure what a specific phrase in the English version means then feel encouraged to ask the trusted people via **TODO** or the Qubes OS team via **TODO**.
-8.  When translating code blocks then translate carefully since some words are not to be translated.
-    Also keep a special way of how to write the translated phrases.
-    Copying to your favorite text editor and copying back to Transifex could help.
+7.  Keep in mind that our files are very technical and often use a lot of technical jargon. It is best to read the whole file before starting a translation to make sure you understand its meaning. If you are not sure what a specific phrase in the English version means then feel encouraged to ask the [Qubes mailing list](https://www.qubes-os.org/support/) or the [Qubes translation mailing list](https://groups.google.com/forum/#!forum/qubes-translation).
+8.  When translating code blocks be careful: programming language commands, variable names and anything except comments should not be translated.
 9.  Do NOT touch any weblinks or file paths.
     Leave them as-is.
 10.  Keep in mind that the documentation uses **Markdown** files as source files to translate.
     Thus, any character string with special Markdown meaning has to be kept untranslated or to be adapted if necessary.
     See [here][daringfireball Markdown] and [here][github Markdown] for general manuals how to write in Markdown.
     Also see our [Markdown Conventions] followed in this documentation.
-11.  We try to have reviewers and trusted people for each target language.
-    You may ask them for help.
-    Here is the current list: *TODO*
-    Or: You may find them **WHERE? TODO!**
-12.  Keep in mind that our files are of very technical content.
-    You should understand the general content of a file before translating it.
-    If you need help then feel free to contact the trusted people of your target language via **TODO** or contact the Qubes OS team via **TODO**.
-13.  Do not split a single translation sentence over multiple lines. (This should not be possible when using the Transifex interface.)
-14.  If a source sentence is split over several lines then comment it or open a new issue via the Transifex interface.
-    You can do this by commenting that phrase or opening a new issue using the Transifex interface in both cases.
-15.  If there are multiple source sentences in a single line then comment it or open a new issue via the Transifex interface.
-16.  Translate a file line-by-line with respect to the context.
+11.  Do not split a single translation sentence over multiple lines. (This should not be possible when using the Transifex interface.)
+12.  If a source sentence is split over several lines then comment on it or open a new issue via the Transifex interface.
+13.  If there are multiple source sentences in a single line then comment on it or open a new issue via the Transifex interface.
+14.  Translate a file line-by-line with respect to the context.
     Do not translate random lines without regarding the context.
-17.  Address formally.
-18.  Don't forget final periods etc. if given in the source phrase.
-19.  Pay attention to the differences between diacritics, apostrophes, quotation marks, backticks and so on.
-20.  Know the "false friends" of your language.
-21.  As Andrew David Wong mentioned in a Transifex comment:
-     > Comma placement relative to quotation marks is determined by regional convention. See, e.g.,
-     > http://blog.apastyle.org/apastyle/2011/08/punctuating-around-quotation-marks.html
-     > https://owl.english.purdue.edu/owl/resource/577/03/
-     > http://www.quickanddirtytips.com/education/grammar/how-to-use-quotation-marks
-     > (Edited to add: The above remark applies to English.)"
-22. Follow language-dependent guidelines you should work out in advance and write them down on a new page here.
+15.  Use formal language.
+16.  Don't forget final periods etc. if given in the source phrase (unless it would be contrary to your language's punctuation rules).
+17.  Pay attention to the differences between diacritics, apostrophes, quotation marks, backticks and so on, especially in code.
+18.  Know the "false friends" of your language.
+19. Follow language-dependent guidelines you should work out in advance and write them down on a new page here.
     (E.g. in German, a typical question is about which quotation marks to use: either `„“` or `»«`.)
     Those guidelines should be specified in advance and written down on this page in the following lines in the *translated* versions of the page.
-23.  Follow the guidelines given in the following table.
+20.  Follow the guidelines given in the following table.
 
 | Type | Source string | Translated string (e.g. German (de))| Note |
 | ---- | ------------- | ----------------------------------- | ---- |
@@ -99,5 +70,7 @@ There is a correct English sentence or phrase. | Translate it.
 (something else) | Write a comment or issue via the Transifex interface.
 
 ### List of language-specific prefixes ###
-
-&hellip;, /de (German), &hellip;, /en or no prefix (American English), &hellip;, /fr (French), &hellip; (to be completed)
+-/de (German)
+-/en or no prefix (American English)
+-/fr (French)
+(to be extended)
