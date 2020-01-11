@@ -19,13 +19,14 @@ Please pay attention to the following conventions when translating the website o
 6.  The translations will go live as soon as possible (in most cases in an automated way, but corner cases may happen) after a successful review.
     You may have a look at the result in corner cases.
 7.  Keep in mind that our files are very technical and often use a lot of technical jargon. It is best to read the whole file before starting a translation to make sure you understand its meaning. If you are not sure what a specific phrase in the English version means then feel encouraged to ask the [Qubes mailing list](https://www.qubes-os.org/support/) or the [Qubes translation mailing list](https://groups.google.com/forum/#!forum/qubes-translation).
-8.  When translating code blocks be careful: programming language commands, variable names and anything except comments should not be translated.
+8.  Do not translate any code in code blocks - only comments should be translated. If in doubt which part of the code block is a comment, consult the mailing list.
 9.  Do NOT touch any weblinks or file paths.
     Leave them as-is.
 10.  Keep in mind that the documentation uses **Markdown** files as source files to translate.
     Thus, any character string with special Markdown meaning has to be kept untranslated or to be adapted if necessary.
     See [here][daringfireball Markdown] and [here][github Markdown] for general manuals how to write in Markdown.
     Also see our [Markdown Conventions] followed in this documentation.
+    Markdown is a fairly simple language, so often it will be enough just to leave any special characters like asterisks or square brackets in place.
 11.  Do not split a single translation sentence over multiple lines. (This should not be possible when using the Transifex interface.)
 12.  If a source sentence is split over several lines then comment on it or open a new issue via the Transifex interface.
 13.  If there are multiple source sentences in a single line then comment on it or open a new issue via the Transifex interface.
@@ -68,9 +69,3 @@ A single character or a string of characters that looks weird or neither like an
 An English sentence looks wrong. | Write a comment or issue via the Transifex interface.
 There is a correct English sentence or phrase. | Translate it.
 (something else) | Write a comment or issue via the Transifex interface.
-
-### List of language-specific prefixes ###
--/de (German)
--/en or no prefix (American English)
--/fr (French)
-(to be extended)
