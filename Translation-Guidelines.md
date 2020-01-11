@@ -25,59 +25,19 @@ We use [Transifex](https://www.transifex.com/) to work on Qubes translations. Yo
 
 How to Translate
 -----------------
- * write an email to qubes-translation mailing list TODO with the desired role and language to be translated and a functioning Transifex account
+* make a [Transifex](https://www.transifex.com/) account
+ * write an email to [qubes-translation mailing list](https://groups.google.com/forum/#!forum/qubes-translation) with the desired role and language to be translated and the name of your Transifex account
  * somebody will assign you to the group and you will receive an email (we will do it as fast as possible, but it's a manual process, so it may take a day or so - in the meantime, you can read the resources below)
  * read this guide
- * read the translation conventions 
- * read the FAQ (TODO)
- * strive to follow the quality assurance guidelines (TODO)
- * please always create issues when encounter problems regarding the translation at the separate qubes translation repo (TODO)
- * if you are the first to work on a language, please start working on a language specific glosssary. For this purpose please familiarize yourself with the terms defined in the [glossary]. 
+ * read the [Translation Conventions](https://github.com/maiska/qubes-translation-orga/wiki/Translation-Conventions) 
+ * when you encounter problems, please create Transifex issues/comments or github issues in the appropriate repository (for example, if documentation is unclear, the documentation repository is the correct one) 
+* if you are the first to work on a language, please start working on a language specific glosssary. For this purpose please familiarize yourself with the terms defined in the [glossary]. 
 
  
 
 Translation conventions
 -----------------
-Please pay attention to the following conventions when translating the Qubes OS website:
-
- * Try to translate a whole paragraph at once. This way a reader can understand the whole subject matter of that paragraph better.  
- * Do NOT translate code blocks
- * Do NOT touch any weblinks or file paths. Leave them as-is.
- * Keep in mind that the documentation uses **Markdown** files as source files to translate. See Markdown Conventions in the contributing doc (TODO)
-    Thus, any character string with special Markdown meaning has to be kept untranslated or to be adapted if necessary.
-    See [here][daringfireball Markdown] and [here][github Markdown] for general manuals how to write in Markdown.
-    Also see our [Markdown Conventions] followed in this documentation.
-    Markdown is a fairly simple language, so often it will be enough just to leave any special characters like asterisks or square brackets in place.
- * Keep in mind that our files are often very technical. You should understand the general content of a file before translating it.
-    If you need help then feel free to contact the trusted people of your target language via **TODO** or contact the Qubes OS team via **TODO**.
- * Use formal language.
- * Don't forget final periods etc. if given in the source phrase (unless your language has a different convention)
- * Pay attention to the differences between diacritics, apostrophes, quotation marks, backticks and so on.
- * Know the "false friends" of your language.
- * Follow the language-dependent guidelines if there are already some. If not feel free to create, edit or contribute to already exisiting ones.
-
-Markdown specific guidelines regarding translation
------------------
-
-| Type | Source string | Translated string (e.g. German (de))| Note |
-| ---- | ------------- | ----------------------------------- | ---- |
-| **an internal server path** | /doc/path/to/some/file | /doc/path/to/some/file | Do NOT alter |
-| **an external URL** | http://somewhere.on.the.internet/some/path/ | http://somewhere.on.the.internet/some/path/ |  Do NOT alter |
-| **a local path** | /etc/passwd | /etc/passwd |  do NOT alter |
-| **a command** | cp /etc/passwd . | cp /etc/passwd . |  do NOT alter |
-| **a file excerpt** | # This is an example of<br># how to use the command<br># echo in order to print<br># "Hello!" and $hello.<br><br>echo "Hello!" $hello | **# Dies ist ein Beispiel,**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#[This is an example of]<br>**# wie man den Befehl echo**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#[how to use the command]<br>**# verwendet, um "Hello!"**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#[echo in order to print]<br>**# und $hello auszugeben.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#["Hello!" and $hello.]<br><br>echo "Hello!" $hello | Keep commands as is. Translate comment lines by keeping the comment markers, writing the translated comment line first and appending the *un*translated comment line whereas the untranslated comment line is to be written in square brackets `[]` and there are at least five space characters between the translated comment line and the untranslated one. Do not translate identifiers and proper names. |
-| **YAML header** | \-\-\-<br>layout: doc<br>title: VM Tools<br>permalink: /doc/vm-tools/<br>redirect_from:<br>- /en/doc/vm-tools/<br>- /doc/VmTools/<br>- /wiki/VmTools/<br>\-\-\- | \-\-\-<br>layout: doc<br>title: **VM-Werkzeuge**<br>permalink: /doc/vm-tools/<br>redirect_from:<br>- <br>- /doc/VmTools/<br>- /wiki/VmTools/<br>\-\-\- | From markdown header translate only the title. Do NOT alter anything else|
-| **inline-style link**<br>*(no space between *`](`*)* | \[An internal file\](/doc/internal/link/to/file/) | \[**Eine interne Datei**\](/doc/internal/link/to/file/) | Do NOT alter|
-| **inline-style link with title**<br>*(no space between *`](`*, but a space after the URL and before *`"`*)* | \[An internal file\](/doc/internal/link/to/file/ "Click here to get to the internal file!") | \[**Eine interne Datei**\](/doc/internal/link/to/file/ "**Klicken Sie hier, um zur internen Datei zu gelangen!**") | Do NOT alter |
-| **reference-style link**<br>*(no space between *`][`* and between *`]:`*)* | \[An internal file\]\[any non-visible reference text\]<br>&hellip;<br>\[any non-visible reference text\]: /doc/internal/link/to/file/ | \[**Eine interne Datei**\]\[any non-visible reference text\]<br>&hellip;<br>\[any non-visible reference text\]: /doc/internal/link/to/file/ | Do NOT alter|
-| **reference-style link without special link text** | \[An internal file\]<br>&hellip;<br>\[An internal file]: /doc/internal/link/to/file/ | \[**Eine interne Datei**\]<br>&hellip;<br>\[**Eine interne Datei**\]: /doc/internal/link/to/file/ | Do NOT alter|
-| **quote** | A quote:<br>&nbsp;&nbsp;&nbsp;&nbsp;This is an "enormous"<br>&nbsp;&nbsp;&nbsp;&nbsp;quote example. | **Ein Zitat**:<br>&nbsp;&nbsp;&nbsp;&nbsp;**Dies ist ein „enormes“<br>&nbsp;&nbsp;&nbsp;&nbsp;Zitatbeispiel. (Übersetzung)** | Translate quotes, use target quotation marks if needed and append `(translation)` (with "translated" translated) to the quote in order to mark it as an translated one. |
-| **leading and trailing spaces** | \* AAA<br>&nbsp;&nbsp;\* BBB<br>\* CCC<br><br>A quote:<br>&nbsp;&nbsp;&nbsp;&nbsp;This is a quote example. | \* **AAA**<br>&nbsp;&nbsp;\* **BBB**<br>\* **CCC**<br><br>**Ein Zitat**:<br>&nbsp;&nbsp;&nbsp;&nbsp;**Dies ist ein Zitatbeispiel.** | Keep them as they are by **just copying them**. |
-| **[escape sequence][daringfireball backslash]** | A single backslash: \\\\ | Ein einzelner Backslash: \\\\ | Keep it as is. |
-| **terms from the [glossary]** | TemplateVM,<br>DVM | TemplateVM **(»VorlageVM«)**,<br>DVM | This way, it doesn't matter if the software has been translated or not since both cases are considered. |
-| **(button) labels** | Click on "Copy". | **Klicken Sie auf »**Copy**« (»Kopieren«).** | This way, it doesn't matter if the software has been translated or not since both cases are considered. |
-| **underlinings** | Section Title<br>&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;<br><br>Subsection Title<br>\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\- | **Abschnittstitel**<br>**&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;**<br><br>**Unterabschnittstitel**<br>**\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-** | The number of `=` and `-` characters for underlining (sub)sections shall match the number of characters in that (sub)section title. |
-| **screenshot** | \!\[edit-button-desktop\](/attachment/wiki/doc-edit/03-button2.png) | \!\[edit-button-desktop\](/attachment/wiki/doc-edit/03-button2.png) | Keep it as is. |
+See [Translation Conventions](https://github.com/maiska/qubes-translation-orga/wiki/Translation-Conventions)
 
 ### A rule of thumb for translating ###
 
