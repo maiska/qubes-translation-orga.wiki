@@ -3,7 +3,7 @@
 
 ### How to navigate this wiki
 
-Currently this wiki contains issues regarding translation of the [official Qubes OS site]. If you want to contribute in any way, please let us know! All help is more than welcome!
+Currently this wiki contains issues regarding translation of the [official Qubes OS site] and Qubes OS user interface. If you want to contribute in any way, please let us know! All help is more than welcome!
 
 
 - [[Existing Localization Issues Overview]] - wiki page listing the currently existing localization github issues and providing a current working status
