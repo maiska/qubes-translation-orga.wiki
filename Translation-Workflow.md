@@ -12,8 +12,6 @@ And please be patient - this guide is always a work in progress, and suggestions
 
 ### Translation project roles
 
- translator, reviewer, downloader and tester
-
 
 | Type | [Tasks] |
 | ---- | ------------- |
