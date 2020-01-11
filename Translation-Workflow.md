@@ -1,12 +1,3 @@
-## How to read this guide
-This is based on the [original proposal] by [tokideveloper]. Additional suggestions stemming from localization issues' comments & by maiska are all marked with ***bold italic***. Further on the meaning of different markers to be found in this text:
-
-* **DECISION** means that regarding a point or a suggestion there awaits a decision to be made
-* **TASK** means that regarding a point or a suggestion it can be easily transformed in a single doable task by one person
-* **TODO** means this is work/thought in progress
-
-And last but not least, this is an ongoing work in progress. Please, be patient. :)
-
 ## Guidelines: 
 ### Welcome message
 Hello and thank you for your interest in translating for Qubes OS!
@@ -16,6 +7,8 @@ Our translation process is handled through [Transifex](https://www.transifex.com
 If you want to join us as a translator or reviewer, make an account at Transifex (https://www.transifex.com/otf/qubes) and tell us at the [qubes-translation mailing list] your account name and language(s) you are interested in. If you would like to help in other roles (see below), tell us on the mailing list, too.
 
 If there are any questions you don't know whom to ask then also write to the [qubes-translation mailing list][mailing list qubes-translation].
+
+And please be patient - this guide is always a work in progress, and suggestions on improving it are always welcome!
 
 ### Translation project roles
 
@@ -42,14 +35,11 @@ See [Translation Conventions](https://github.com/maiska/qubes-translation-orga/w
 
 ### Translation Priority List
 
-**(TO BE EXTRACTED TO ITS OWN FILE)**  **TODO**
+See [Translation Priority List](https://github.com/maiska/qubes-translation-orga/wiki/Translation-Priority-List)
 
-The following list is sorted by priority of translation, highest proirity first.
-This list is also for keeping tracking of each single file at its current version(s) (old/new, (untranslated)/(translated into languages X, Y, Z), etc.)
+### Credits
 
-| Source file path and name | Last commit<br>(as a link or `(deleted)`) | Beautified<br>yes/no | Uploaded version to Transifex<br>(as a Git link) | Downloaded versions from Transifex<br>(link to original Git file with its languages of downloaded versions) | Tested<br>(languages whose translated files have been tested) |
-| ------------------------- | -------------------------------------- | ---------- | ----------------------------------------- | ---------------------------------- | ---------------- |
-
+This is based on the [original proposal] by [tokideveloper]. Additional improvements made by maiska & marmarta.
 
 ### Decided?
 
