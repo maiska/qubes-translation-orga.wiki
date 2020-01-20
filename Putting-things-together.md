@@ -12,6 +12,7 @@ The elements (on documentation pages) are:
 - There is a banner just over the page content stating that this is an unverified translation since the Qubes OS developers can't read it.
 - On the sidebar, there is a button labeled "Translate this Page" leading to the Transifex project where the Qubes OS website becomes translated.
 - (Attachments shall not be translated for now.)
+- Untranslated sentences and translated but not updated sentences are highlighted. The type of that highlighting and its meaning are described in a banner, too.
 
 
 
@@ -34,4 +35,10 @@ The steps are in general:
 
 When a contributor submits a PR on `qubesos.github.io` and the PR has been accepted by the Qubes OS project then
 
-1. (**TODO**: to be reviewed) the modified files will be automatically edited by a script (**TODO**: link) which inserts newline characters where heuristically appropriated (finished sentences). This way, each sentence will reside on its own line making the reuse of already translated sentences easier since Transifex can handle already translated lines.
+1. (**TODO**: to be reviewed) the modified files will be automatically edited by a script ([gsganden/sentence_separator](https://github.com/gsganden/sentence_separator)) which inserts newline characters where heuristically appropriated (finished sentences). This way, each sentence will reside on its own line making the reuse of already translated sentences easier since Transifex can handle already translated lines. **REMARK**: The script does not take care of the syntax of Markdown pages. Maybe we should write something on our own? Also, the script cannot handle all abbreviations properly. Maybe we should add a Markdown rule that each abbreviation should end with a period followed by *two* spaces?
+2. …
+3. Consistency checks after downloading a translated file from Transifex:
+   - In each paragraph, all internal and external links including their fragments remain as is.
+   - The structural context (enumerations, headlines, code blocks etc.) must remain as is for all lines.
+   - The underlining line of a headline should have the correct number of characters (warning).
+   - …
