@@ -99,16 +99,15 @@ FAQ
 
 Implementation switching mechanism
 -----------------
-Current repo:
 
-https://github.com/dysfuncia/qubesos.github.io
+~~Two branches:~~
 
-Two branches:
+~~1. qubes-translation: there is just the prepared changes to the current~~
+~~version of the website so that translations can be incorporated~~
 
-1. qubes-translation: there is just the prepared changes to the current
-version of the website so that translations can be incorporated
+~~2. qubes-translation-fake-german:~~
 
-2. qubes-translation-fake-german:
+
 If you want to create and test fake translation for the switching mechanism:
 ```
   cp -r news/ _qubes-translation/de/
