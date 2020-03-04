@@ -27,7 +27,7 @@ And please be patient - this guide is always a work in progress, and suggestions
 
 | Pattern [start] | Pattern [end] | Explanation | Example | 
 | ---- | ----- | ------------- | ---------| 
-| [ |  ]  | A markdown link | [I am a markdown link] or [denial-of-service (DoS) attacks][DoS] |
+| ][ |  ]  | A markdown link | [denial-of-service (DoS) attacks][DoS] |
 | \[ | ](/ | A markdown link | \[news post](/news/) |
 | \](/ | /) | A markdown link | \[news post](/news/) |
 | \[ | ](http  | A markdown link | \[email](https://groups.google.com/d/msg/qubes-devel/twkOEaMLtNI/lZyGx6_jFCEJ)|
