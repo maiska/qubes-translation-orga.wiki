@@ -26,22 +26,22 @@ And please be patient - this guide is always a work in progress, and suggestions
 2. Done by project Transifex project maintainers: define and maintain [Transifex custom variables]. If some of them are not managable via Transifex, copy them to the [Translation Guidelines]! Actually even if they are, the list should be added to the Guidelines **TODO**
 
 | Pattern [start] | Pattern [end] | Explanation | Example | 
-| ---- | ----- | ------------- | ---------| ------|
-| [ | ]  | A markdown link | [I am a markdown link] or [denial-of-service (DoS) attacks][DoS] |
-| \[ |](/ | A markdown link | \[news post](/news/) |
-| \](/ |/) | A markdown link | \[news post](/news/) |
-| \[ |](http  | A markdown link | \[email](https://groups.google.com/d/msg/qubes-devel/twkOEaMLtNI/lZyGx6_jFCEJ)|
-| \](http |) | A markdown link | \[email](https://groups.google.com/d/msg/qubes-devel/twkOEaMLtNI/lZyGx6_jFCEJ)|
-| \[ |](# | A markdown link | \[distrust the infrastructure](#what-does-it-mean-to-distrust-the-infrastructure)|
-| \](#|) | A markdown link | \[distrust the infrastructure](#what-does-it-mean-to-distrust-the-infrastructure)|
-| ![ |](/  | Image | !\[r2b2-kde-start-menu.png](/attachment/wiki/QubesScreenshots/r2b2-kde-start-menu.png)|
+| ---- | ----- | ------------- | ---------| 
+| [ |  ]  | A markdown link | [I am a markdown link] or [denial-of-service (DoS) attacks][DoS] |
+| \[ | ](/ | A markdown link | \[news post](/news/) |
+| \](/ | /) | A markdown link | \[news post](/news/) |
+| \[ | ](http  | A markdown link | \[email](https://groups.google.com/d/msg/qubes-devel/twkOEaMLtNI/lZyGx6_jFCEJ)|
+| \](http | ) | A markdown link | \[email](https://groups.google.com/d/msg/qubes-devel/twkOEaMLtNI/lZyGx6_jFCEJ)|
+| \[ | ](# | A markdown link | \[distrust the infrastructure](#what-does-it-mean-to-distrust-the-infrastructure)|
+| \](#| ) | A markdown link | \[distrust the infrastructure](#what-does-it-mean-to-distrust-the-infrastructure)|
+| ![ | ](/  | Image | !\[r2b2-kde-start-menu.png](/attachment/wiki/QubesScreenshots/r2b2-kde-start-menu.png)|
 | ](/ | )  | A markdown link | !\[r2b2-kde-start-menu.png](/attachment/wiki/QubesScreenshots/r2b2-kde-start-menu.png)|
-| \(http |) | A markdown link | \[email](https://groups.google.com/d/msg/qubes-devel/twkOEaMLtNI/lZyGx6_jFCEJ)|
+| \(http | ) | A markdown link | \[email](https://groups.google.com/d/msg/qubes-devel/twkOEaMLtNI/lZyGx6_jFCEJ)|
 | \[ | \]:  | internal links | \[disposable qube]: http |
 | https:// | / | external links | https://tails.boum.org/ | 
 | http:// | / | external links | http://example.com/ |
 | &#96; | &#96; | inline code | &#96;security-testing&#96; |
-| &#96;&#96;&#96; | &#96;&#96;&#96; | syntax highlightning | untar the downloaded file &#96;&#96;&#96;tar xf install\_flash\_player\_11\_linux.x86_64.tar.gz&#96;&#96;&#96;
+| &#96;&#96;&#96; | &#96;&#96;&#96; | syntax highlightning | untar the downloaded file &#96;&#96;&#96;tar xf install\_flash\_player\_11\_linux.x86_64.tar.gz&#96;&#96;&#96; |
 | &#126;&#126;&#126;| &#126;&#126;&#126;| code/commandline snippet |  &#126;&#126;&#126;\n# qubes-dom-update qubes-core-dom0 qubes-manager\n# yum reinstall qubes-core-dom0\n# yum reinstall qubes-manager\n&#126;&#126;&#126; |
 | &#126;&#126;| &#126;&#126;| strikethrough|  &#126;&#126;bla&#126;&#126;|
 | * | * | emphasis italic|  * bla *|
@@ -57,9 +57,9 @@ And please be patient - this guide is always a work in progress, and suggestions
 | $ git | > | git related | $ git verify-tag \<tag name> |
 | <a | \</a> | html specific |  | 
 | <a class | \</a> | html specific |  | 
-| <a href= | > | html specific | | 
+| \<a href= | > | html specific | | 
 | <i class | \</i> | html specific | | 
-| <img src= | > | html specific | | 
+| <img src= | > | html specific | |
 | &#92;&#92; | &#92;&#92; | | |
 
 3. Create language specific documentation file inside the qubes-translation submodule for the specific language to be maintained by translators as a README.md Refer to it from the general language specific guidelines**TODO **
