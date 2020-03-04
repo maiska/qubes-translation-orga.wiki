@@ -6,20 +6,13 @@
 Currently this wiki contains issues regarding translation of the [official Qubes OS site] and Qubes OS user interface. If you want to contribute in any way, please let us know! All help is more than welcome!
 
 
-- [[Existing Localization Issues Overview]] - wiki page listing the currently existing localization github issues and providing a current working status
-
 - [[Translation Workflow]] based on the [original proposal] by [tokideveloper]. 
 
-- [[Translation Conventions]] - for markdown
+- [[Translation Guidelines]] - for translators and reviewrs
 
-- [[Automation]] - wiki page about automating the translation workflow
-- [[Transifex]] 
-- [[Multilingual]] - contents about [official Qubes OS site] going multilingual
+- [[Old but Gold]] - history and not forgotten log with documenation, issues, resources, workflow
 
-- [[Community Organization]] - wiki page for issues regarding community orga
-
-- [[Useful Resources]]
-
+- [[Existing Localization Issues Overview]] - wiki page listing the currently existing localization github issues and providing a current working status
 
 And last but not least, this is an ongoing work in progress. Please, be patient :) 
 
