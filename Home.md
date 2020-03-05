@@ -8,7 +8,9 @@ Currently this wiki contains issues regarding translation of the [official Qubes
 
 - [[Translation Workflow]] based on the [original proposal] by [tokideveloper]. 
 
-- [[Translation Guidelines]] - for translators and reviewrs
+- [[Translation Guidelines]] - for translators and reviewers
+
+- [[Putting things together]] - requirements and remarks about translation and it's process
 
 - [[Old but Gold]] - history and not forgotten log with documenation, issues, resources, workflow
 
