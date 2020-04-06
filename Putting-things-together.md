@@ -28,9 +28,10 @@ The steps are in general:
 4. Let translators and reviewers do their work on Transifex.
 5. Download translated files regularily.
 6. Check the downloaded files for some rules of consistency.
-7. Put the checked files to the repo named like `qubes-translated`.
-8. Let Jekyll render the HTML files automatically.
-9. Proofread the rendered HTML files.
+7. Post-process the checked files.
+8. Put the checked files to the repo named like `qubes-translated`.
+9. Let Jekyll render the HTML files automatically.
+10. Proofread the rendered HTML files.
 
 
 When a contributor submits a PR on `qubesos.github.io` and the PR has been accepted by the Qubes OS project then
@@ -42,3 +43,24 @@ When a contributor submits a PR on `qubesos.github.io` and the PR has been accep
    - The structural context (enumerations, headlines, code blocks etc.) must remain as is for all lines.
    - The underlining line of a headline should have the correct number of characters (warning).
    - …
+4. Post-processing checked files:
+   - Merge and adapt YAML front matters.
+   - Annotate headings with HTML IDs from the original headings
+   - Amend underlinings if necessary. (to be implemented)
+   - …
+
+### Repository elements concerning translation
+
+- `.tx` directory
+- translated data files
+- list of supported languages
+- `qubes-translated` repository
+- `qubes-data-translated`(?) respository
+
+
+### How to add and enable a new language
+
+### How to disable a language
+
+### How to re-enable a language
+
