@@ -20,17 +20,17 @@ Step 1
  
 **Hint**: the language dropdown menu can be disabled, if there is yet no translated content
 
-**Commits**: 4dd2d317a1d1ba8949b698fb3b5f62d4d3e94b12 through to acd4ab6dc141f5e8d36c64ed962484f5fb6ca9f9
+**Commits**: *4dd2d317a1d1ba8949b698fb3b5f62d4d3e94b12* through to *acd4ab6dc141f5e8d36c64ed962484f5fb6ca9f9*
 
 ### Major changes
 
-*  the introduction table of contents is done via `_data/index.yml`, doc-index layout changed (commit: 2cb24bb7855a260c93dde6d6cd8a74ddbdae78c2)
-*  added new experts layout `_layouts/experts.html` (commit: 64773a26b55cc00134ff1cc6bfcdd202d101fda9)
-* ``_data/doc.yml` is now replaced with `_data/index.yml` (commit: 7eb0879e92302e6fab58049ccd1941398a32fbdf)
-* `pages/privacy.html` is converted to `pages/privacy.md`(commit: acd4ab6dc141f5e8d36c64ed962484f5fb6ca9f9)
+*  the introduction table of contents is done via `_data/index.yml`, doc-index layout changed (commit: *2cb24bb7855a260c93dde6d6cd8a74ddbdae78c2*)
+*  added new experts layout `_layouts/experts.html` (commit: *64773a26b55cc00134ff1cc6bfcdd202d101fda9*)
+* `_data/doc.yml` is now replaced with `_data/index.yml` (commit: *7eb0879e92302e6fab58049ccd1941398a32fbdf*)
+* `pages/privacy.html` is converted to `pages/privacy.md`(commit: *acd4ab6dc141f5e8d36c64ed962484f5fb6ca9f9*)
 * changed layout `_layouts/team.html`, `pages/team.md` does not have any html, new `_data/teamtexts.yml` 
-	(commit: cdc60f9fb052a675e1326fa70813288211b784b0)
-* new `_includes/home.html` , converted `_data/home.html` to markdown `pages/home.md`, new `_data/home.yml` (commit: 6d95beaedf402a2eeb8ea5151d534a9b3a85cad9)
+	(commit: *cdc60f9fb052a675e1326fa70813288211b784b0*)
+* new `_includes/home.html` , converted `_data/home.html` to markdown `pages/home.md`, new `_data/home.yml` (commit: *6d95beaedf402a2eeb8ea5151d534a9b3a85cad9*)
 
 Step 2
 -------
@@ -39,7 +39,7 @@ Step 2
 2. rename files with same name but different extension
 3. create aux directory to hold content extracted from html files not suitable for uploading, such as news `index.html`
 
-**Commits**: c6805508d82c748eb8b2544691656cf34b22df9a through to e351514f025e5944bf35f8fb2117d7d95a7ac890 
+**Commits**: *c6805508d82c748eb8b2544691656cf34b22df9a* through to *e351514f025e5944bf35f8fb2117d7d95a7ac890* 
 
 
 Step 3
@@ -50,8 +50,8 @@ Step 3
 ```
 bash _utils/_translation_utils/tx_config.sh
 ```
-**Commits**: beb451898633aef8a1281eaf0651283145e77bd8 through to 
-98ff0d65526aca77ef8785ee705d95ba2ccf9b21
+**Commits**: *beb451898633aef8a1281eaf0651283145e77bd8* through to 
+*98ff0d65526aca77ef8785ee705d95ba2ccf9b21*
 
 
 Step 4
@@ -144,7 +144,7 @@ Translation worflow stage
 Step 1
 -------
 
-**Goal**: prepare directory structure for translated content, here there is a symlink created, because collections cannot handle yml files so that one can access them as one does with _doc documents, see github issue (commit: b0d942064c71153074e7226bda74f314fe1331c9)
+**Goal**: prepare directory structure for translated content, here there is a symlink created, because collections cannot handle yml files so that one can access them as one does with _doc documents, see github issue (commit: *b0d942064c71153074e7226bda74f314fe1331c9*)
 
 
 Step 2
