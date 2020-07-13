@@ -6,7 +6,7 @@ Developer Notes
 
 **Repo** with the changes to be found at: https://github.com/maiska/qubesos.github.io.testrun & https://github.com/maiska/qubes-doc.testrun
 
-**Scripts** all the single small steps are located in __utils/_translation_utils_ @master in the main [repo](https://github.com/maiska/qubesos.github.io.testrun). 
+**Scripts** all the single small steps are located in **_utils/_translation_utils** @master in the main [repo](https://github.com/maiska/qubesos.github.io.testrun). 
 
 
 Here is an attempt to visualize the steps in a simpler manner. More detailed description is below the pic.
