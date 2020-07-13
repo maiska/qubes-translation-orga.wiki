@@ -4,7 +4,7 @@ Developer Notes
 
 # Overview
 
-**Repo** with the changes to be found at: 
+**Repo** with the changes to be found at: https://github.com/maiska/qubesos.github.io.testrun & https://github.com/maiska/qubes-doc.testrun
 
 Here is an attempt to visualize the steps in a simpler manner. More detailed description is below the pic.
 ![workflow](https://github.com/maiska/qubes-translation-orga/blob/master/transifex-pix/workflow.png)
