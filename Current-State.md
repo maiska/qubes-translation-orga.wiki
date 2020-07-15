@@ -6,11 +6,46 @@ Developer Notes
 
 **Repo** with the changes to be found at: https://github.com/maiska/qubesos.github.io.testrun & https://github.com/maiska/qubes-doc.testrun
 
-**Scripts** all the single small steps are located in **_utils/_translation_utils** @master in the main [repo](https://github.com/maiska/qubesos.github.io.testrun/tree/master/_utils/_translation_utils). 
+**Scripts** all the single small steps are located in **_utils/_translation_utils** @master in the main [repo](https://github.com/maiska/qubesos.github.io.testrun/tree/master/_utils/_translation_utils).
+**Post processing script**:  `bash _utils/_translation_utils/post_transifex_pull.sh <LANG> _qubes-translated/<LANG> `
 
 
 Here is an attempt to visualize the steps in a simpler manner. More detailed description is below the pic.
 ![workflow](https://github.com/maiska/qubes-translation-orga/blob/master/transifex-pix/workflow.png)
+
+TL;DR
+=====
+Step 1: Create tx configuration and push:
+--------------------------------
+
+```
+bash _utils/_translation_utils/tx_config.sh
+tx push -s
+bash _utils/_translation_utils/prepare_tx_config_for_notranslate_tags.sh .tx/config /tmp/tx-resources-names.txt /tmp/tx-sources-filenames.txt
+python -m venv /tmp/transenv
+source /tmp/transenv/bin/activate
+pip install -r _utils/_translation_utils/requirements_notranslate.txt
+python _utils/_translation_utils/tag_strings_as_notranslate.py /tmp/tx-resources-names.txt /tmp/tx-sources-filenames.txt XXXXXXXXXXXXXXXXX  --debug 
+deactivate
+```
+
+Step 1a: modify resources and push
+---------------------------------------
+
+```
+tx push -s
+```
+
+Step 2: Pull and post process translations
+----------------------------
+
+```
+tx pull -l de --mode developer --minimum-perc=80 -d --traceback > /tmp/tx_pull_developer_80_perc.log
+bash _utils/_translation_utils/post_transifex_pull.sh <LANG> _qubes-translated/<LANG> 
+```
+ 
+ 
+ Now a more detailed overview over the process so far:
  
 Preparation Stage
 --------------------
@@ -35,12 +70,16 @@ Step 1
 	(commit: *cdc60f9fb052a675e1326fa70813288211b784b0*)
 * new `_includes/home.html` , converted `_data/home.html` to markdown `pages/home.md`, new `_data/home.yml` (commit: *6d95beaedf402a2eeb8ea5151d534a9b3a85cad9*)
 
+* new `_includes/news.html` , converted `_news/index.html` to markdown `news/index.md`, new `_data/news.yml` (commit: *2d20b3145b1042505cc15f1d3962cd700d011b6f*)
+
+* new `_includes/catnews.html` , converted `news/categories/index.html` to markdown `news/categories/index.md`, new `_data/catnews.yml` (commit: *2d20b3145b1042505cc15f1d3962cd700d011b6f*)
+
 Step 2
 -------
 **Goal**: prepare website for translated content via suitable naming for transifex configuraiton:
 1. substitute dots in a dirs' or files' names with underscores (dots are not welcomed with transifex client, cuts the name)
 2. rename files with same name but different extension
-3. create aux directory to hold content extracted from html files not suitable for uploading, such as news `index.html`
+
 
 **Commits**: *c6805508d82c748eb8b2544691656cf34b22df9a* through to *e351514f025e5944bf35f8fb2117d7d95a7ac890* 
 
@@ -97,7 +136,8 @@ deactivate
 
 **Hint**: when an error occurs:
 
-```from pycurl import Curl, HTTP_CODE, error, WRITEFUNCTION
+```
+from pycurl import Curl, HTTP_CODE, error, WRITEFUNCTION
 ImportError: pycurl: libcurl link-time ssl backend (openssl) is different from compile-time ssl backend (none/other)
 ```
 the solution may be:
@@ -202,11 +242,6 @@ bash _utils/_translation_utils/prepare_tx_config_postprocess.sh .tx/config /tmp/
 ```
 **Summary**: a bash script that removes the not needed lines of *.tx/config* so that only a mapping original -> translated file is saved
 
-2. copy the original news index html files and replace the translated strings only if they are indeed translated, if the strings are not translated then do nothing
-
-```
-bash _utils/_translation_utils/postprocess_news.sh de /home/user/qubesos.github.io
-```
 
 #### Step 3.2
 
@@ -267,7 +302,7 @@ Step 4
 -------
 **Goal**: Perform check on the built site via:
 ```
-htmlproofer ./_site   --disable-external   --checks-to-ignore ImageCheck   --file-ignore ./_site/video-tours/index.html,./_site/de/video-tours/index.html --url-ignore "/qubes-issues/" --log-level debug 2&> /tmp/html.output || all_ok=false
+htmlproofer ./_site   --disable-external   --checks-to-ignore ImageCheck   --file-ignore ./_site/video-tours/index.html,./_site/de/video-tours/index.html --url-ignore "/qubes-issues/" --log-level debug 2&> /tmp/html.output 
 ```
 
 Step 5
@@ -327,8 +362,9 @@ en/_doc/project-security/security-bulletins.md
 
 7. **tag as no translate python script**: add the option of reviewing strings to be tagged as no translate and prompt the user for a decision if they would like to tag them also as locked (meaning the strings cannot be changed from a translator) This can be useful for interal urls that are not to be changed. **Improvement**: tag the *notranslate* tagged strings also as *reviewed*/*locked*: The locked tag upload option is prepared in the script and can be easily exchanged
 8. **tag as no translate python script**: add the option that the script can take a text file as input containing certain patterns that have to be tagged as notranslate/locked. Create an issue and link here. 
-9. **css**: fix responsiveness of lang dropdown menu 
-10. **[machine translation]**: [KANTAN MT]: based in Dublin, Ireland, are compliant with GDPR, not google, [supported by Transifex]
+9. think of some way to automatically test this workflow or whatever
+10. **css**: fix responsiveness of lang dropdown menu 
+11. **[machine translation]**: [KANTAN MT]: based in Dublin, Ireland, are compliant with GDPR, not google, [supported by Transifex]
 
 
 Before translation go live:
