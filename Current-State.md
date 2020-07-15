@@ -25,7 +25,7 @@ bash _utils/_translation_utils/prepare_tx_config_for_notranslate_tags.sh .tx/con
 python -m venv /tmp/transenv
 source /tmp/transenv/bin/activate
 pip install -r _utils/_translation_utils/requirements_notranslate.txt
-python _utils/_translation_utils/tag_strings_as_notranslate.py /tmp/tx-resources-names.txt /tmp/tx-sources-filenames.txt XXXXXXXXXXXXXXXXX  --debug 
+python _utils/_translation_utils/tag_strings_as_notranslate.py /tmp/tx-resources-names.txt /tmp/tx-sources-filenames.txt XXXX-transifex-api-key-XXXX  --debug 
 deactivate 
 ```
 * if there is a problem with pycurl see below for a quick solution
@@ -128,7 +128,7 @@ bash _utils/_translation_utils/prepare_tx_config_for_notranslate_tags.sh .tx/con
 python -m venv /tmp/transenv
 source /tmp/transenv/bin/activate
 pip install -r _utils/_translation_utils/requirements_notranslate.txt
-python _utils/_translation_utils/tag_strings_as_notranslate.py /tmp/tx-resources-names.txt /tmp/tx-sources-filenames.txt XXXXXXXXXXXXXXXXX  --debug --manual
+python _utils/_translation_utils/tag_strings_as_notranslate.py /tmp/tx-resources-names.txt /tmp/tx-sources-filenames.txt XXXX-transifex-api-key-XXXX  --debug --manual
 deactivate
 ```		
 		
