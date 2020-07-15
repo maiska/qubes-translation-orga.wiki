@@ -26,7 +26,7 @@ python -m venv /tmp/transenv
 source /tmp/transenv/bin/activate
 pip install -r _utils/_translation_utils/requirements_notranslate.txt
 python _utils/_translation_utils/tag_strings_as_notranslate.py /tmp/tx-resources-names.txt /tmp/tx-sources-filenames.txt XXXXXXXXXXXXXXXXX  --debug 
-deactivate *
+deactivate 
 ```
 * if there is a problem with pycurl see below for a quick solution
 
