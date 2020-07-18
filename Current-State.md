@@ -2,6 +2,7 @@ Developer Notes
 ========================
 *Overview of what is done so far*
 
+
 # Overview
 
 **Repo** with the changes to be found at: https://github.com/maiska/qubesos.github.io.testrun & https://github.com/maiska/qubes-doc.testrun
@@ -44,6 +45,14 @@ Step 2: Pull and post process translations
 tx pull -l de --mode developer --minimum-perc=80 -d --traceback > /tmp/tx_pull_developer_80_perc.log
 bash _utils/_translation_utils/post_transifex_pull.sh <LANG> _qubes-translated/<LANG> 
 ```
+
+
+Current Issues
+------
+1. get rid as far as possible of html in files and use include/layout
+2. curren tpost-processing htmloutput script: get also the yml files from data in the loop
+2. broken translated heading cross-ref fix script
+
  
  
 Now a more detailed overview over the process so far:
