@@ -275,6 +275,9 @@ bash _utils/_translation_utils/postprocess_translation.sh de _qubes-translated/d
 
 **Summary**: enhanced and the `postprocess_translation.sh` script to incorporate changes only for internal links belonging to files already translated/downloaded via tx client
 
+*((Remark by ToKi: IMHO, prepending the translation language code should be done **regardless** whether the respective page has been translated or not. Also, all pages of all provided translation languages should go online regardless whether they have been translated to X percent or not. This is (a lot?) easier to implement IMHO. Also, the visitor will not need to switch the language again and again but only once.))*
+
+
 Continuous translation stage (current)
 --------------------
 ----------------------------
@@ -308,6 +311,9 @@ Step 3
 bundle exec jekyll b
 ```
 
+*((Remark by ToKi: I guess (in contrast to the line above) GitHub Pages (re-)starts rendering MD files to HTML files automatically each time a file has been modified/created/deleted, right? Will this behavior disturb us?))*
+
+
 Step 4
 -------
 **Goal**: Perform check on the built site via:
@@ -333,6 +339,8 @@ python _utils/_translation_utils/postprocess_htmlproofer.py de /tmp/html.output 
 As a last resort if there are still errors, one could just erase the erroneous downloaded translated files or right away the errorenous `<a href>` in the generated page residing in `./_site` and substitute it with the main pege, but has to traverse yet again all the translated links to get rid of the language from the urls of the deleted translated files: yet another task I am working on in the background.
 
 If there are still errors, try erasing the translation directory and try again the whole procedure and see what happens.
+
+*((Remark by ToKi: [Here](https://github.com/QubesOS/qubes-issues/issues/3547#issuecomment-608995912) is a different solution for this problem.))*
 
 
 Further & ToDos
