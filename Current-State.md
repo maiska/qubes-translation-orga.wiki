@@ -208,6 +208,8 @@ Step 2
 
 **Requirements**: reviewed mode or developer mode?, see below for further information, minimum percentage of translated content should be 80% ?
 
+*((Remark by ToKi: Minimum percentage of translated content in general should be 0 (see my remark below). Instead, we want to wait for a minimum set of files translated fully or almost fully before we enable the corresponding language, right? See [here](https://github.com/QubesOS/qubes-issues/issues/2930#issuecomment-375045631).))*
+
 
 An example run would be:
 
