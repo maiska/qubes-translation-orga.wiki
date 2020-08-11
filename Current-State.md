@@ -210,6 +210,8 @@ Step 2
 
 *((Remark by ToKi: Minimum percentage of translated content in general should be 0 (see my remark below). Instead, we want to wait for a minimum set of files translated fully or almost fully before we enable the corresponding language, right? See [here](https://github.com/QubesOS/qubes-issues/issues/2930#issuecomment-375045631).))*
 
+Answer by maiska: I Suggest that we keep the translation rolling with some amount of traslated content, not waiting for the 'full' translation, because in continuous mode it will have some 'holes' and we have to deal with it, it's noisy data. But i do not have strong opinion about this issue either
+
 
 An example run would be:
 
@@ -277,10 +279,10 @@ bash _utils/_translation_utils/postprocess_translation.sh de _qubes-translated/d
 
 **Summary**: enhanced and the `postprocess_translation.sh` script to incorporate changes only for internal links belonging to files already translated/downloaded via tx client
 
-*((Remark by ToKi: IMHO, prepending the translation language code should be done **regardless** whether the respective page has been translated or not. Also, all pages of all provided translation languages should go online regardless whether they have been translated to X percent or not. This is (a lot?) easier to implement IMHO. Also, the visitor will not need to switch the language again and again but only once.*
-
+*((Remark by ToKi: IMHO, prepending the translation language code should be done **regardless** whether the respective page has been translated or not. Also, all pages of all provided translation languages should go online regardless whether they have been translated to X percent or not. This is (a lot?) easier to implement IMHO. Also, the visitor will not need to switch the language again and again but only once.* 
 *Let me explain it by the following example: Imagine three doc pages A, B and C and assume that only A and C are available on German. Now, imagine a user visiting page A on English. Now, the user switches to German. Still reading page A (this time in German), they click on a link leading to page B. Since B is only available on English, the link leads to the English version (as displayed at the lang switch. BTW: The user will be surprised at this moment!). Now, on page B, let us assume that the user finds a link to page C. Since the current language is English, the link leads to the English version of page C. Now, on page C, the user could switch back to German but (1) Does the user expect this possibility? (2) Will the user have the patience to look at/into the lang switch each time they click on a link? **The switch works like a stateful machine IMHO and that state should not change without the user's permission.** Concerning the problem that page B has not been translated at all: English contents on a "translated" page could irritate the user in general, so, a simple translated hint on the page could help: "This page may contain untranslated content".))*
 
+Answer by maiska: I see this issue differently, as in my opinion it should be clear for the user if the they are on an official, community or translated content. Thus enforcing the user to switch languages will make clear the difference and more so at the beginning of the translation workflow. 
 
 Continuous translation stage (current)
 --------------------
@@ -317,6 +319,7 @@ bundle exec jekyll b
 
 *((Remark by ToKi: I guess (in contrast to the line above) GitHub Pages (re-)starts rendering MD files to HTML files automatically each time a file has been modified/created/deleted, right? Will this behavior disturb us?))*
 
+Answer by maiska: IMO not, because the changes will be commited from the core qubes-os team (or by a routine workflow but still not permanently but in a cicle) and thus on purpose. 
 
 Step 4
 -------
@@ -345,6 +348,8 @@ As a last resort if there are still errors, one could just erase the erroneous d
 If there are still errors, try erasing the translation directory and try again the whole procedure and see what happens.
 
 *((Remark by ToKi: [Here](https://github.com/QubesOS/qubes-issues/issues/3547#issuecomment-608995912) is a different solution for this problem.))*
+
+Answer by maiska: I will have a look at it laterz. Thank you for the suggestion! 
 
 
 Further & ToDos
