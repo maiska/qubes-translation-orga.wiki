@@ -212,6 +212,8 @@ Step 2
 
 Answer by maiska: I Suggest that we keep the translation rolling with some amount of traslated content, not waiting for the 'full' translation, because in continuous mode it will have some 'holes' and we have to deal with it, it's noisy data. But i do not have strong opinion about this issue either
 
+*((Answer by ToKi: I prefer a minimum translated of 0% (which means that all pages should be online, regardless of their percentage translated) since there is the following problem: Assume a page X being translated to 80%, so you download it from Transifex and push it online. Now, a contributor adds a few sentences to the English version. The amount being translated will drop to 78% or so and as such, it will not be pushed online anymore (error 404 if a user opens the page from a bookmark). That's annoying IMHO.))*
+
 
 An example run would be:
 
@@ -284,6 +286,9 @@ bash _utils/_translation_utils/postprocess_translation.sh de _qubes-translated/d
 
 Answer by maiska: I see this issue differently, as in my opinion it should be clear for the user if the they are on an official, community or translated content. Thus enforcing the user to switch languages will make clear the difference and more so at the beginning of the translation workflow. 
 
+*((Answer by ToKi: Whether it is official or community content can be implemented via a YAML front matter switch and a layout that shows an appropriate line. I'm not sure if enforcing the user to switch languages will make clear the difference. The already existing banner saying "Warning! This is untranslated content etc." should do the work. Enforcing the user is just annoying IMHO.))*
+
+
 Continuous translation stage (current)
 --------------------
 ----------------------------
@@ -320,6 +325,9 @@ bundle exec jekyll b
 *((Remark by ToKi: I guess (in contrast to the line above) GitHub Pages (re-)starts rendering MD files to HTML files automatically each time a file has been modified/created/deleted, right? Will this behavior disturb us?))*
 
 Answer by maiska: IMO not, because the changes will be commited from the core qubes-os team (or by a routine workflow but still not permanently but in a cicle) and thus on purpose. 
+
+*((Answer by ToKi: Ah, okay, I thought it should [run via Travis](https://github.com/QubesOS/qubes-issues/issues/2925#issuecomment-375909239).))*
+
 
 Step 4
 -------
