@@ -10,7 +10,13 @@
 
 **Mode and style**: Address politely and formally.
 
-**Context:** Look at the web page that is based on the Markdown file your are currently translating. You can construct the URL of that web page by appending the `permalink` value in the YAML front matter to `https://www.qubes-os.org`. E.g. if the `permalink` value is `/doc/contributing/` then the resulting URL is `https://www.qubes-os.org/doc/contributing/`.
+**Context:** In order to find the web page that relates to the Markdown file you are currently translating, do the following steps:
+
+1. Go through the list of strings on the left side, beginning at the top, and keep an eye on the `Key` field at the bottom of the middle column.
+2. If the `Key` field shows `permalink` then you are on the right string.
+3. Copy the source value of that string (for example: `/doc/contributing`) to your clipboard.
+4. In your web browser, open a new tab, type `https://www.qubes-os.org` into the address bar and paste the content of your clipboard. Now, the address bar should show the URL of the web page we are looking for (in the example: `https://www.qubes-os.org/doc/contributing`).
+5. Hit the Enter key. You should now see the web page of the Markdown file you are currently translating.
 
 **Delivery date:** There is no delivery date. Translate whenever you can.
 
