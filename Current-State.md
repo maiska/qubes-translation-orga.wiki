@@ -26,7 +26,7 @@ bash _utils/_translation_utils/prepare_tx_config_for_notranslate_tags.sh .tx/con
 python -m venv /tmp/transenv
 source /tmp/transenv/bin/activate
 pip install -r _utils/_translation_utils/requirements_notranslate.txt
-python _utils/_translation_utils/tag_strings_as_notranslate.py /tmp/tx-resources-names.txt /tmp/tx-sources-filenames.txt XXXX-transifex-api-key-XXXX  --debug 
+python _utils/_translation_utils/tag_strings_as_locked.py /tmp/tx-resources-names.txt /tmp/tx-sources-filenames.txt XXXX-transifex-api-key-XXXX  --debug 
 deactivate 
 ```
 * if there is a problem with pycurl see below for a quick solution
@@ -42,16 +42,19 @@ Step 2: Pull and post process translations
 ----------------------------
 
 ```
-tx pull -l de --mode developer --minimum-perc=80 -d --traceback > /tmp/tx_pull_developer_80_perc.log
+bash _utils/_translation_utils/tx_pull.sh de
 bash _utils/_translation_utils/post_transifex_pull.sh <LANG> _qubes-translated/<LANG> 
 ```
 
 
 Current Issues
 ------
-1. get rid as far as possible of html in files and use include/layout
-2. curren tpost-processing htmloutput script: get also the yml files from data in the loop
-2. broken translated heading cross-ref fix script
+
+1. Incorporate changes to the current solution
+2. Incorporate new lang switch menu from @tokidev
+3. Incorporate markdown linter
+4. Finalize localization brief
+5. Create short simple introductory videos for translators and reviewers for transifex
 
  
  
@@ -68,30 +71,38 @@ Step 1
  
 **Hint**: the language dropdown menu can be disabled, if there is yet no translated content
 
-**Commits**: *4dd2d317a1d1ba8949b698fb3b5f62d4d3e94b12* through to *acd4ab6dc141f5e8d36c64ed962484f5fb6ca9f9*
 
 ### Major changes
 
-*  the introduction table of contents is done via `_data/index.yml`, doc-index layout changed (commit: *2cb24bb7855a260c93dde6d6cd8a74ddbdae78c2*)
-*  added new experts layout `_layouts/experts.html` (commit: *64773a26b55cc00134ff1cc6bfcdd202d101fda9*)
-* `_data/doc.yml` is now replaced with `_data/index.yml` (commit: *7eb0879e92302e6fab58049ccd1941398a32fbdf*)
-* `pages/privacy.html` is converted to `pages/privacy.md`(commit: *acd4ab6dc141f5e8d36c64ed962484f5fb6ca9f9*)
+*  the introduction table of contents is done via `_data/index.yml`, doc-index layout changed 
+*  added new experts layout `_layouts/experts.html` 
+* `_data/doc.yml` is now replaced with `_data/index.yml` 
+* `pages/privacy.html` is converted to `pages/privacy.md`
 * changed layout `_layouts/team.html`, `pages/team.md` does not have any html, new `_data/teamtexts.yml` 
-	(commit: *cdc60f9fb052a675e1326fa70813288211b784b0*)
-* new `_includes/home.html` , converted `_data/home.html` to markdown `pages/home.md`, new `_data/home.yml` (commit: *6d95beaedf402a2eeb8ea5151d534a9b3a85cad9*)
+* new `_includes/home.html` , converted `_data/home.html` to markdown `pages/home.md`, new `_data/home.yml` 
+* new `_includes/news.html` , converted `_news/index.html` to markdown `news/index.md`, new sections in `_data/includes.yml` 
+* new `_includes/catnews.html` , converted `news/categories/index.html` to markdown `news/categories/index.md`, sections in `_data/includes.yml`
+* translatable `_includes/doc-content.hmtl`, `_layouts/intro.html` , `_layouts/post.html` , ` _includes/doc-external-warning` , `_includes/doc-translated-warning` ,`_includes/footer.html` new strings in `_data/includes.yml`_ 
+* new `_include/downloads.html`, converted `pages/downloads.md` to markdown only
+* pages/partners.md evtl mit sections 67658149a823bb5276b288a0566474d74272df37
+* new include and yml data file for `video-tours.html`, converted to markdown only whenever possible
+* new include and yml data file for `intro.md`, converted to markdown only whenever possible
+* new include and yml data file for `general/style-guide.md`, converted to markdown only whenever possible
+* new include and yml data file for `research.md`, converted to markdown only whenever possible
+* new include and yml data file for `hcl.html`, converted to markdown only whenever possible
+* new include and yml data file for `getting-started.md`, converted to markdown only whenever possible
+* new include and yml data file for `canaries.md `, converted to markdown only whenever possible
+* new include and yml data file for `xsa.md`, converted to markdown only whenever possible
+* new include and yml data file for `security-bulletins.md`, converted to markdown only whenever possible
+* new include and yml data file for `team.md`, converted to markdown only whenever possible
 
-* new `_includes/news.html` , converted `_news/index.html` to markdown `news/index.md`, new `_data/news.yml` (commit: *2d20b3145b1042505cc15f1d3962cd700d011b6f*)
-
-* new `_includes/catnews.html` , converted `news/categories/index.html` to markdown `news/categories/index.md`, new `_data/catnews.yml` (commit: *2d20b3145b1042505cc15f1d3962cd700d011b6f*)
 
 Step 2
 -------
-**Goal**: prepare website for translated content via suitable naming for transifex configuraiton:
+**Goal**: prepare website for translated content via suitable naming for transifex configuration:
 1. substitute dots in a dirs' or files' names with underscores (dots are not welcomed with transifex client, cuts the name)
 2. rename files with same name but different extension
 
-
-**Commits**: *c6805508d82c748eb8b2544691656cf34b22df9a* through to *e351514f025e5944bf35f8fb2117d7d95a7ac890* 
 
 
 Step 3
@@ -102,8 +113,7 @@ Step 3
 ```
 bash _utils/_translation_utils/tx_config.sh
 ```
-**Commits**: *beb451898633aef8a1281eaf0651283145e77bd8* through to 
-*98ff0d65526aca77ef8785ee705d95ba2ccf9b21*
+
 
 
 Step 4
@@ -117,7 +127,7 @@ Step 4
 ```
 tx push -s
 ```
-2. prepare and upload notranslate tags for source files in order to restrict translating 
+2. prepare and upload locked tags for source files in order to restrict translating 
            markdown attributes or code in the source files which may result in unwanted errors
 
 **Requirement**: should be run from a sandboxed separate instance f.ex., 
@@ -125,23 +135,23 @@ tx push -s
            potentially contain malicous input
            
 
-3. prepare original transifex config for processing for the notranslate pyrthon script
+3. prepare original transifex config for processing for the locked pyrthon script
 
 ```
 bash _utils/_translation_utils/prepare_tx_config_for_notranslate_tags.sh .tx/config /tmp/tx-resources-names.txt /tmp/tx-sources-filenames.txt
 ```
 
-4. run notranslate tags python script from git root
+4. run locked tags python script from git root
 
 ```
 python -m venv /tmp/transenv
 source /tmp/transenv/bin/activate
 pip install -r _utils/_translation_utils/requirements_notranslate.txt
-python _utils/_translation_utils/tag_strings_as_notranslate.py /tmp/tx-resources-names.txt /tmp/tx-sources-filenames.txt XXXX-transifex-api-key-XXXX  --debug --manual
+python _utils/_translation_utils/tag_strings_as_locked.py /tmp/tx-resources-names.txt /tmp/tx-sources-filenames.txt XXXX-transifex-api-key-XXXX  --debug --manual
 deactivate
 ```		
 		
-**Hint**: a log file with the uploaded strings tagged as notranslate are logged in */tmp/tag_as_no_translate.log* 
+**Hint**: a log file with the uploaded strings tagged as locked are logged in */tmp/tag_as_no_translate.log* 
 **Hint**: takes as **input** the **output** from point 3: `/tmp/tx-resources-names.txt /tmp/tx-sources-filenames.txt`
 
 **Hint**: when an error occurs:
@@ -158,9 +168,9 @@ export PYCURL_SSL_LIBRARY=openssl
 pip install pycurl --no-cache-dir
 ```
 
-**Summary**: mark certain strings, such as urls as *notranslate* via rest and curl. See below for an example output in the log file
+**Summary**: mark certain strings, such as urls as *locked* via rest and curl. See below for an example output in the log file
 
-* string hashes marked tagged notranslate:
+* string hashes marked tagged locked:
 ![login](https://github.com/maiska/qubes-translation-orga/blob/master/transifex-pix/notranslate_log.png)
 
 ### What is a notranslate tag?
@@ -206,27 +216,24 @@ Step 2
 
 **Goal**: pull translated files from transifex
 
-**Requirements**: reviewed mode or developer mode?, see below for further information, minimum percentage of translated content should be 80% ?
+**Result**: pull *all* of the files regardless if translated or not
 
-*((Remark by ToKi: Minimum percentage of translated content in general should be 0 (see my remark below). Instead, we want to wait for a minimum set of files translated fully or almost fully before we enable the corresponding language, right? See [here](https://github.com/QubesOS/qubes-issues/issues/2930#issuecomment-375045631).))*
+~~**Requirements**: reviewed mode or developer mode?, see below for further information, minimum percentage of translated content should be 80% ?~~
 
-Answer by maiska: I Suggest that we keep the translation rolling with some amount of traslated content, not waiting for the 'full' translation, because in continuous mode it will have some 'holes' and we have to deal with it, it's noisy data. But i do not have strong opinion about this issue either
+~~*((Remark by ToKi: Minimum percentage of translated content in general should be 0 (see my remark below). Instead, we want to wait for a minimum set of files translated fully or almost fully before we enable the corresponding language, right? See [here](https://github.com/QubesOS/qubes-issues/issues/2930#issuecomment-375045631).))*~~
 
-*((Answer by ToKi: I prefer a minimum translated of 0% (which means that all pages should be online, regardless of their percentage translated) since there is the following problem: Assume a page X being translated to 80%, so you download it from Transifex and push it online. Now, a contributor adds a few sentences to the English version. The amount being translated will drop to 78% or so and as such, it will not be pushed online anymore (error 404 if a user opens the page from a bookmark). That's annoying IMHO.))*
+~~Answer by maiska: I Suggest that we keep the translation rolling with some amount of traslated content, not waiting for the 'full' translation, because in continuous mode it will have some 'holes' and we have to deal with it, it's noisy data. But i do not have strong opinion about this issue either~~
+
+~~*((Answer by ToKi: I prefer a minimum translated of 0% (which means that all pages should be online, regardless of their percentage translated) since there is the following problem: Assume a page X being translated to 80%, so you download it from Transifex and push it online. Now, a contributor adds a few sentences to the English version. The amount being translated will drop to 78% or so and as such, it will not be pushed online anymore (error 404 if a user opens the page from a bookmark). That's annoying IMHO.))*~~
 
 
 An example run would be:
 
 ```
-tx pull -l de --mode reviewed  --minimum-perc=80 -d --traceback > /tmp/tx_pull_reviewed_80_perc.log 
+tx pull -l de --mode reviewed -d --traceback -r qubes.*_doc* > /tmp/tx_pull_.log 
 ```
 
-or:
 
-```
-tx pull -l de --mode developer --minimum-perc=60 -d --traceback > /tmp/tx_pull_developer_60_perc.log
-```
-  
 #### Transifex documentation
 https://docs.transifex.com/client/pull
 
@@ -240,7 +247,7 @@ https://docs.transifex.com/client/pull
 * **yml **files:  did not understand which mode is which https://docs.transifex.com/formats/yaml
 * **markdown** file: The following table outlines what occurs to untranslated, unreviewed and un-proofread strings when using the API, CLI or UI to manipulate translation files:  
 ![login](https://cdn.transifex.com/docs-images/githubmarkdown.jpg)
-* `--mode developer`: The files downloaded will be compatible with the i18n support of the development framework you’re using. This is the default mode when you run tx pull. Use this mode when you intend to use the file e.g. in **production**. This mode **auto-fills empty translations with the source language text for most of the file formats we support**, which is critical in the case of file formats that require all translations to be non-empty. 
+~~* `--mode developer`: The files downloaded will be compatible with the i18n support of the development framework you’re using. This is the default mode when you run tx pull. Use this mode when you intend to use the file e.g. in **production**. This mode **auto-fills empty translations with the source language text for most of the file formats we support**, which is critical in the case of file formats that require all translations to be non-empty.~~ 
 
 
 
@@ -310,7 +317,7 @@ Step 2
 
 **Goal**: Perform postprocessing
  
-After translation perform Step 2 & 3 of the Translation worflow stage
+After translation perform Step 2 & 3 of the Translation worflow stage, including adding an id for every markdown header in the translated files, solution provided by @tokidev
 
 
 Step 3
@@ -338,12 +345,14 @@ htmlproofer ./_site   --disable-external   --checks-to-ignore ImageCheck   --fil
 
 Step 5
 -------
-**Goal**: Fix internal reference errors
+**Goal**: Fix internal reference errors as a last resort, if there are still errors with links to in page headers
 
 
 The **problem** that usually occurs right now is that whenever there is an internal link to a Heading in a translated file say like `/de/doc/something#some-heading` it will be marked as an error if the `#Some Heading` in the file with the permlink `/de/doc/something` is translated to `#Irgendein Header`. The link should thus be `/de/doc/something#irgendein-header`. I started a script that cross references the links and addresses this issue, substituting a the original link with the translated subsection if it finds it.
 
-Right now the solution is quick and dirty: whenever htmlproofer outputs an error, a script cuts from the dead link the part after **#**. If it is linking to the current page, the link is just substituted with the permalink of the current page. However this is currently done only for unprocessed original markdown files.
+The solution to this problem run in Step 2, this one is last resort.
+
+Last resort solution is quick and dirty: whenever htmlproofer outputs an error, a script cuts from the dead link the part after **#**. If it is linking to the current page, the link is just substituted with the permalink of the current page. However this is currently done only for unprocessed original markdown files.
  
 ```
 python _utils/_translation_utils/postprocess_htmlproofer.py de /tmp/html.output _qubes-translated/de/
@@ -351,13 +360,13 @@ python _utils/_translation_utils/postprocess_htmlproofer.py de /tmp/html.output 
 
 **Hint**: takes as **input** the **output** from Step 4: `/tmp/html.output `
 
-As a last resort if there are still errors, one could just erase the erroneous downloaded translated files or right away the errorenous `<a href>` in the generated page residing in `./_site` and substitute it with the main pege, but has to traverse yet again all the translated links to get rid of the language from the urls of the deleted translated files: yet another task I am working on in the background.
+~~As a last resort if there are still errors, one could just erase the erroneous downloaded translated files or right away the errorenous `<a href>` in the generated page residing in `./_site` and substitute it with the main pege, but has to traverse yet again all the translated links to get rid of the language from the urls of the deleted translated files: yet another task I am working on in the background.~~
 
-If there are still errors, try erasing the translation directory and try again the whole procedure and see what happens.
+~~If there are still errors, try erasing the translation directory and try again the whole procedure and see what happens.~~
 
-*((Remark by ToKi: [Here](https://github.com/QubesOS/qubes-issues/issues/3547#issuecomment-608995912) is a different solution for this problem.))*
+~~*((Remark by ToKi: [Here](https://github.com/QubesOS/qubes-issues/issues/3547#issuecomment-608995912) is a different solution for this problem.))*~~
 
-Answer by maiska: I will have a look at it laterz. Thank you for the suggestion! 
+~~Answer by maiska: I will have a look at it laterz. Thank you for the suggestion!~~ 
 
 
 Further & ToDos
@@ -377,8 +386,8 @@ My recommandations based on my experience with jekyll/markdown and liquid and po
 * check for links being links when downloading via transifex
 
 
-6. Get rid of html wherever it is possible and get it trough includes and layouts and turn to clean markdown.
-Problematic files are such as:
+6. ~~Get rid of html wherever it is possible and get it trough includes and layouts and turn to clean markdown.~~
+~~Problematic files are such as:~~
 ```
 en/_doc/user-documentation/hardware/hcl.html
 en/_doc/developer-documentation/general/style-guide.md
@@ -395,10 +404,9 @@ en/_doc/project-security/security-bulletins.md
 ```
 
 
-7. **tag as no translate python script**: add the option of reviewing strings to be tagged as no translate and prompt the user for a decision if they would like to tag them also as locked (meaning the strings cannot be changed from a translator) This can be useful for interal urls that are not to be changed. **Improvement**: tag the *notranslate* tagged strings also as *reviewed*/*locked*: The locked tag upload option is prepared in the script and can be easily exchanged
-8. **tag as no translate python script**: add the option that the script can take a text file as input containing certain patterns that have to be tagged as notranslate/locked. Create an issue and link here. 
+7. ~~**tag as locked python script**: add the option of reviewing strings to be tagged as no translate and prompt the user for a decision if they would like to tag them also as locked (meaning the strings cannot be changed from a translator) This can be useful for interal urls that are not to be changed.~~
+8. ~~**tag as no locked python script**: add the option that the script can take a text file as input containing certain patterns that have to be tagged as notranslate/locked. Create an issue and link here.~~ 
 9. think of some way to automatically test this workflow or whatever
-10. **css**: fix responsiveness of lang dropdown menu 
 11. **[machine translation]**: [KANTAN MT]: based in Dublin, Ireland, are compliant with GDPR, not google, [supported by Transifex]
 
 
@@ -415,6 +423,8 @@ Before translation go live:
 7. Create translation issue template 
 8. Create language specific documentation file inside the qubes-translation submodule for the specific language to be maintained by translators as a README.md Refer to it from the general language specific guidelines 
 9. Update the general contribution guidelines 
+10. Create a localization brief
+11. Create vids
 
 
 
