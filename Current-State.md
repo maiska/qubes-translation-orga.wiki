@@ -50,11 +50,10 @@ bash _utils/_translation_utils/post_transifex_pull.sh <LANG> _qubes-translated/<
 Current Issues
 ------
 
-1. Incorporate changes to the current solution
-2. Incorporate new lang switch menu from @tokidev
-3. Incorporate markdown linter
-4. Finalize localization brief
-5. Create short simple introductory videos for translators and reviewers for transifex
+1. Incorporate new lang switch menu from @tokidev
+2. Incorporate markdown linter
+3. Finalize localization brief
+4. Create short simple introductory videos for translators and reviewers for transifex
 
  
  
