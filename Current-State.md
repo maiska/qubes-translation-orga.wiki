@@ -23,7 +23,7 @@ Step 1: Prepare, create tx configuration and push:
 Step 1a:
 ---------------------------------------
 
-Prepare files to be translated, *repeat* for every directory with new files such as news, pages or single fiels as 404.html
+Prepare files to be translated (add lang & ref attribute to frontmatter), *repeat* for every directory with new files such as news, pages or single fiels as 404.html
 ```
 python _utils/_translation_utils/prepare_for_translation.py en /path/to/qubesos.github.io/_doc/en/ /path/to/qubesos.github.io/_utils/_translation_utils/COUNTER.txt
 ```
