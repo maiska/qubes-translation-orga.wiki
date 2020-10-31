@@ -16,8 +16,21 @@ Here is an attempt to visualize the steps in a simpler manner. More detailed des
 
 TL;DR
 =====
-Step 1: Create tx configuration and push:
+Step 1: Prepare, create tx configuration and push:
 --------------------------------
+
+
+Step 1a:
+---------------------------------------
+
+Prepare files to be translated, *repeat* for every directory with new files such as news, pages or single fiels as 404.html
+```
+python _utils/_translation_utils/prepare_for_translation.py en /path/to/qubesos.github.io/_doc/en/ /path/to/qubesos.github.io/_utils/_translation_utils/COUNTER.txt
+```
+
+Step 1b
+---------------------------------------
+Preapre transifex configuration & upload locked tags for certain strings, such as liquid expressions, urls in data yml files etc.
 
 ```
 bash _utils/_translation_utils/tx_config.sh
@@ -31,12 +44,6 @@ deactivate
 ```
 * if there is a problem with pycurl see below for a quick solution
 
-Step 1a: modify resources and push
----------------------------------------
-
-```
-tx push -s
-```
 
 Step 2: Pull and post process translations
 ----------------------------
