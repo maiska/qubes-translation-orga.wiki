@@ -58,10 +58,9 @@ Current Issues
 ------
 
 1. Incorporate new lang switch menu from @tokidev
-2. Incorporate markdown linter
-3. Finalize localization brief
-4. Create short simple introductory videos for translators and reviewers for transifex
-
+2. Finalize localization brief
+3. Create short simple introductory videos for translators and reviewers for transifex
+4. Customize markdown linter with own rules
  
  
 Now a more detailed overview over the process so far:
@@ -374,6 +373,24 @@ python _utils/_translation_utils/postprocess_htmlproofer.py de /tmp/html.output 
 
 ~~Answer by maiska: I will have a look at it laterz. Thank you for the suggestion!~~ 
 
+
+## Markdown Linter
+
+The idea behind usind a linter for mardown is to have a shot in a more structured documentation, that can be more reliably checked for faulty translation in code snippets.
+
+The current tool in use is a gem and can be installed with `gem insgtall mdl`.
+
+The current configuration used to lint the documentation is 
+
+```
+rules "MD003", "MD004", "MD005", "MD006", "MD007", "MD010", "MD011", "MD012", "MD018", "MD019", "MD020", "MD021", "MD022", "MD023", "MD030", "MD031", "MD033", "MD034", "MD035", "MD039", "MD040", "MD046" 
+ignore_front_matter true
+code_block_style indented
+```
+
+#### mdl ToDoS
+
+* see if there is a way to exclude certain files for certain errors ( inline HTML for example, where it is OK)
 
 Further & ToDos
 --------------------
