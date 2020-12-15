@@ -53,15 +53,20 @@ bash _utils/_translation_utils/tx_pull.sh de
 bash _utils/_translation_utils/post_transifex_pull.sh <LANG> _qubes-translated/<LANG> 
 ```
 
+**Question**: Should we delete the previous translated directory prior to pulling for a less buggy workflow, every time a clean state?
 
 Current Issues
 ------
 
-1. Incorporate new lang switch menu from @tokidev
-2. Finalize localization brief
-3. Create short simple introductory videos for translators and reviewers for transifex
-4. Customize markdown linter with own rules
+1. Finalize localization brief
+2. Create short simple introductory videos for translators and reviewers for transifex
+3. see if there is a way to exclude certain files for certain errors (inline HTML for example, where it is OK)
  
+Current Issues DONE
+----
+
+1. Incorporate new lang switch menu from @tokidev & @andrewdavidwong DONE - merged
+2. Customize markdown linter with own rules - DONE: see [section mdl linter](#markdown-linter)
  
 Now a more detailed overview over the process so far:
  
@@ -388,9 +393,9 @@ ignore_front_matter true
 code_block_style indented
 ```
 
-#### mdl ToDoS
+#### mdl TODOs
 
-* see if there is a way to exclude certain files for certain errors ( inline HTML for example, where it is OK)
+* see if there is a way to exclude certain files for certain errors (inline HTML for example, where it is OK)
 
 Further & ToDos
 --------------------
