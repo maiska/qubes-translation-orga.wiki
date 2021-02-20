@@ -20,17 +20,9 @@ Step 1: Prepare, create tx configuration and push:
 --------------------------------
 
 
-Step 1a:
+Step 1
 ---------------------------------------
-
-Prepare files to be translated (add lang & ref attribute to frontmatter), *repeat* for every directory with new files such as news, pages or single fiels as 404.html
-```
-python _utils/_translation_utils/prepare_for_translation.py en /path/to/qubesos.github.io/_doc/en/ /path/to/qubesos.github.io/_utils/_translation_utils/COUNTER.txt
-```
-
-Step 1b
----------------------------------------
-Preapre transifex configuration & upload locked tags for certain strings, such as liquid expressions, urls in data yml files etc.
+Prepare files to be translated (add lang & ref attribute to frontmatter), *repeat* for every directory with new files such as news, pages or single fiels as 404.html and prepare transifex configuration & upload locked tags for certain strings, such as liquid expressions, urls in data yml files etc.
 
 ```
 bash _utils/_translation_utils/tx_config.sh
