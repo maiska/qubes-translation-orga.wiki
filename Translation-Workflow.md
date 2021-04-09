@@ -93,21 +93,6 @@ And please be patient - this guide is always a work in progress, and suggestions
 | Reviewer | <ul><li>a [Transifex role][Transifex Reviewers] needs a [Transifex account]</li><li>correct translations if necessary</li><li>[Translation Priority List](#translation-priority-list) shows which file to review first</li><li>review fully translated files first</li><li>do not review own translations</li><li>consider all [Translation Guidelines] *carefully*</li><li> **Translator** and **Reviewer** for a given language should not be the same person</li></ul> |
 |Tester | <ul><li>check links if their names are correct (and the links work), mostly done automatically, you can also use a Browser Addon such as </li><li>check the translated files in the *Test branch* for correct formatting</li><li>move to or merge with the *Master branch* (i.e. getting online)</li><li>After all tests have succeeded, the tester uploads the file to the official online website. If a test fails, the tester has to comment the mistake or open an issue via the Transifex interface</li></ul>|
 
-## Translation Priority List
-
-The following pages of the Qubes OS website have the highest translation priority:
-- https://www.qubes-os.org/intro/
-- https://www.qubes-os.org/downloads/
-- https://www.qubes-os.org/doc/templates/
-- https://www.qubes-os.org/doc/system-requirements/
-- https://www.qubes-os.org/getting-started/
-- https://www.qubes-os.org/support/
-- https://www.qubes-os.org/faq/
-- https://www.qubes-os.org/doc/contributing/
-- https://www.qubes-os.org/doc/doc-guidelines/
-- https://www.qubes-os.org/doc/glossary/
-
-This list may (and likely) will change in the future.
 
 ## Translation issue template
 
