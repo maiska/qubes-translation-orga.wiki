@@ -51,47 +51,44 @@ Please pay attention to the following conventions when translating the website o
     So, you may have a look at it from time to time.
 2.  Check the [Translation Priority List] to see which resources are the most important to translate.
 3.  Prioritize translating upper strings over lower ones.
-4.  Have a look at the web page of the file you are going to translate. **TODO**: How to find the right page.
+4.  Have a look at the web page of the file you are going to translate.
+    See below in the section of the appropriate file type.
 5.  On the [documentation index page] (**TODO**: add the appropriate Transifex link here):
     - Only translate an item of the doc index if and only if the related page has been translated fully or almost fully.
     - Translate both the index item and the related page title the same way if they are equal.
 6.  Currently, pictures are not to be translated.
-    In order to help understanding the words in these pictures, place those words into braces after their translations like this:
-    ... an application VM (AppVM) connects to a firewall VM (FirewallVM)...
+    In order to help understanding the words in these pictures, place those words into brackets after their translations like this:
+    `... an application VM (AppVM) connects to a firewall VM (FirewallVM)...`
+    **TODO**: Better explanation.
 7.  Try to translate a whole paragraph at once - it makes paragraphs more coherent and readable.
 8.  Make use of the Translation Memory feature (see the suggestions on the right side of the Transifex Editor) where possible in order to save time.
 9.  The translations will go live as soon as possible (in most cases in an automated way, but corner cases may happen) after a successful review.
     You may have a look at the result in corner cases.
 10. Keep in mind that our files are very technical and often use a lot of technical jargon.
     It is best to read the whole file before starting a translation to make sure you understand its meaning.
-    If you are not sure what a specific phrase in the English version means then feel encouraged to ask ~~the qubes-users [mailing list][qubes-users] or~~ on the [`qubes-translation` mailing list][support].
-11. Do not translate any code in code blocks - only comments should be translated as shown below.
-    If in doubt which part of the code block is a comment, consult the [`qubes-translation` mailing list][support].
-12. Do NOT touch any weblinks or file paths.
-    Leave them as-is.
-13. Keep in mind that the Qubes OS documentation uses **Markdown** files (and a few YAML files) as source files to translate.
-    Thus, any character string with special Markdown meaning has to be kept untranslated or to be adapted if necessary.
-    See [daringfireball Markdown] and [github Markdown] for general manuals how to write in Markdown.
-    Also see our Translation Guidelines followed in this documentation.
-    Markdown is a fairly simple language, so often it will be enough just to leave any special characters like asterisks or square brackets in place.
-14. Do not split a single translation sentence over multiple lines. (This should not be possible when using the Transifex Editor.)
-15. If a source sentence is split over several lines in a Markdown file then comment on it or open a new issue via the Transifex Editor.
+    If you are not sure what a specific phrase in the English version means then feel encouraged to ask the qubes-users [mailing list][qubes-users] or the [`qubes-translation` mailing list][support].
+11. Keep in mind that the Qubes OS documentation uses **Markdown** files and **YAML** files as source files to translate.
+    Thus, any character string with special Markdown (resp. YAML) meaning has to be kept untranslated or to be adapted if necessary.
+    Also see our Markdown/YAML Translation Guidelines followed in this documentation.
+12. Use a formal and polite language.
+13. Do not split a single translation sentence over multiple lines.
+14. If a source sentence is split over several lines then comment on it or open a new issue via the Transifex Editor.
     Exceptions are code blocks.
-16. If there are multiple source sentences in a single line in a Markdown file then comment on it or open a new issue via the Transifex Editor.
+15. If there are multiple source sentences in a single line then comment on it or open a new issue via the Transifex Editor.
     Exceptions are code blocks.
-17. Translate a file line-by-line with respect to the context.
+16. Translate a file line-by-line with respect to the context.
     Do not translate random lines without regarding the context.
-18. Use formal and polite language.
-19. Do not forget final periods etc. if given in the source phrase (unless it would be contrary to your language's punctuation rules).
-20. Pay attention to the differences between diacritics, apostrophes, quotation marks, backticks and so on, especially in code.
-21. Know the "false friends" of your language.
-22. ~~Follow language-dependent guidelines you should work out in advance and write them down on a new page here.
-    (E.g. in German, a typical question is about which quotation marks to use: either `„“` or `»«`.)
-    Those guidelines should be specified in advance and written down on this page in the following lines in the *translated* versions of the page.~~
+17. Do not forget final periods etc. if given in the source phrase (unless it would be contrary to your language's punctuation rules).
+18. Pay attention to the differences between diacritics, apostrophes, quotation marks, backticks and so on, especially in code.
+19. Know the "false friends" of your language.
 
 
 
 ### Markdown Translation Guidelines
+
+Markdown is a fairly simple language, so often it will be enough just to leave any special characters like asterisks or square brackets in place.
+See [daringfireball Markdown] and [github Markdown] for general manuals how to write in Markdown.
+Follow the following rules.
 
 #### YAML front matter
 
@@ -200,6 +197,7 @@ echo "Hello!" $hello
 ```
 ~~~
 
+If in doubt which part of the code block is a comment, open a new issue on Transifex.
 
 #### Other code blocks
 
@@ -293,6 +291,28 @@ into this (e.g. German):
 Unprivileged Domain („Unprivilegierte Domäne“).
 Auch bekannt als Gast-Domänen, domUs sind die Gegenstücke zu dom0.
 ```
+
+
+
+### YAML Translation Guidelines
+
+YAML files contain essentially key-value pairs in the format `key: value`.
+Only the values are to be translated.
+In the Transifex editor, only the values appear and only the values can be translated.
+However, some values are tagged as "locked" (like those of key `url` and `icon`) which means that you cannot translate them manually and that they are translated automatically by copying the source value.
+So, you only have to translate the translatable values.
+
+
+#### Context
+
+Find the context of the text snippets in the YAML files here:
+
+* The file `data_architecture.yml` contains the lists of links in the footer of each page on [the Qubes OS website](https://www.qubes-os.org/).
+* The file `data_download.yml` contains the text snippets of the [downloads page](https://www.qubes-os.org/downloads/).
+
+...
+
+
 
 
 
