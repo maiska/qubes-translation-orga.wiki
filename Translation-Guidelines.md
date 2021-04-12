@@ -309,8 +309,18 @@ Find the context of the text snippets in the YAML files here:
 
 * The file `data_architecture.yml` contains the lists of links in the footer of each page on [the Qubes OS website](https://www.qubes-os.org/).
 * The file `data_download.yml` contains the text snippets of the [downloads page](https://www.qubes-os.org/downloads/).
+* The file `data_experts.yml` contains the text snippets of the [experts page](https://www.qubes-os.org/experts/).
+* The file `data_hcl.yml` contains the text snippets of the [HCL page](https://www.qubes-os.org/experts/).
+* The file `data_includes.yml` contains
+  * the labels of the widgets on the left side on every [documentation page](https://www.qubes-os.org/doc/),
+  * the texts of some banners,
+  * the texts of the search bar right above the footer,
+  * the texts of the bottom-most footer lines,
+  * snippets from [the XSA Tracker page](https://www.qubes-os.org/security/xsa/),
+  * snippets from [the Canaries page](https://www.qubes-os.org/security/canaries/),
+  * snippets from [the Security Bulletins page](https://www.qubes-os.org/security/bulletins/),
+  * **TODO**: Anything more?
 
-...
 
 
 
