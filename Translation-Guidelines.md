@@ -1,5 +1,5 @@
-Translation Guidelines 
-======================
+Website Translation Guidelines 
+==============================
 
 *This Guide is under construction*
 
@@ -9,7 +9,33 @@ If you notice a problem or some way it can be improved, please [edit the documen
 Overview
 --------
 
-We use [Transifex] to work on Qubes translations. You can make an account there to contribute to a variety of open source projects looking for translations - including us :)
+**About**:
+This page concerns localizing the [Qubes OS *website*](https://www.qubes-os.org/), not the Qubes OS software.
+
+**Platform**:
+We use [Transifex] to work on Qubes translations.
+You can make an account there to contribute to a variety of open source projects looking for translations - including us. :)
+
+**Target group**:
+The people reading the translations are (mostly security-aware) Qubes OS users and people interested in Qubes OS.
+
+**Precision of translation**:
+Qubes OS is an operating system that focuses on security.
+In order to achieve that goal, the user may have to follow certain instructions on the website precisely.
+Therefore, it is important that the translations are as accurate as the sources.
+If you are unsure how something is meant then don't hesitate to ask the localization team.
+See the [Contact section](#contact) below.
+
+**File formats**:
+The files to translate are essentially [Markdown files](https://en.wikipedia.org/wiki/Markdown) and [YAML files](https://en.wikipedia.org/wiki/YAML).
+
+**Mode and style**: Address politely and formally.
+
+**Delivery date**: There is no delivery date. Translate whenever you can.
+
+**Client approval process**: After translation and reviewing, the translated strings will be pushed online on an irregular basis.
+
+**Mistakes in source files**: Open an issue via the Transifex Editor on that particular string that seems to be incorrect.
 
 
 
@@ -69,7 +95,7 @@ Please pay attention to the following conventions when translating the website o
     If you are not sure what a specific phrase in the English version means then feel encouraged to ask the qubes-users [mailing list][qubes-users] or the [`qubes-translation` mailing list][support].
 11. Keep in mind that the Qubes OS documentation uses **Markdown** files and **YAML** files as source files to translate.
     Thus, any character string with special Markdown (resp. YAML) meaning has to be kept untranslated or to be adapted if necessary.
-    Also see our Markdown/YAML Translation Guidelines followed in this documentation.
+    Also see our Markdown/YAML Translation Guidelines below.
 12. Use a formal and polite language.
 13. Do not split a single translation sentence over multiple lines.
 14. If a source sentence is split over several lines then comment on it or open a new issue via the Transifex Editor.
@@ -86,9 +112,20 @@ Please pay attention to the following conventions when translating the website o
 
 ### Markdown Translation Guidelines
 
+You should be familiar with the Markdown syntax.
 Markdown is a fairly simple language, so often it will be enough just to leave any special characters like asterisks or square brackets in place.
-See [daringfireball Markdown] and [GitHub Markdown] for general manuals how to write in Markdown.
+See e.g. [here](https://www.markdownguide.org/basic-syntax), [daringfireball Markdown] and [GitHub Markdown] for the basics.
 Follow the following rules.
+
+#### Context
+
+In order to find the web page that relates to the Markdown file you are currently translating, do the following steps:
+
+1. Go through the list of strings on the left side, beginning at the top, and keep an eye on the `Key` field at the bottom of the middle column.
+2. If the `Key` field shows `permalink` then you are on the right string.
+3. Copy the source value of that string (for example: `/doc/contributing`) to your clipboard.
+4. In your web browser, open a new tab, enter `https://www.qubes-os.org` into the address bar and paste the content of your clipboard. Now, the address bar should show the URL of the web page we are looking for (in the example: `https://www.qubes-os.org/doc/contributing`).
+5. Hit the Enter key. You should now see the web page of the Markdown file you are currently translating.
 
 #### YAML front matter
 
