@@ -42,21 +42,36 @@ The files to translate are essentially [Markdown files](https://en.wikipedia.org
 Requirements
 ------------
 
-To be able to translate the Qubes OS website documentation in a specific language, there should be at least two volunteers for this language already ready to contribute: one translator and one reviewer. A person can have only one role at a time for a language. Several people can be assigned to different teams. But both reviewers and translators can be coordinators/maintainers/responsible for a certain language.
+To be able to translate the Qubes OS website documentation in a specific language, there should be at least two volunteers for this language already ready to contribute: one translator and one reviewer.
+A person can have only one role at a time for a language.
+Several people can be assigned to different teams.
+But both reviewers and translators can be coordinators/maintainers/responsible for a certain language.
+**Note**: Translator and Reviewer for a given language and string should not be the same person.
 
-### Roles
+### Translator
 
-| Role | Tasks |
-| ---- | ------------- |
-| Translator | <ul><li>a [Transifex translator role][Transifex Translators] needs a [Transifex account]</li><li>the [Translation Priority List] shows the files to translate first</li><li>translate the files using the Transifex interface and follow the [Translation Guidelines]</li><li>translate fully rather than partially</li><li>you may use machine translation carefully as a base to speed up work</li></ul> |
-| Reviewer | <ul><li>a [Transifex reviewer role][Transifex Reviewers] needs a [Transifex account]</li><li>correct translations if necessary</li><li>the [Translation Priority List] shows which files to review first</li><li>review fully translated files first</li><li>do not review own translations</li><li>consider all [Translation Guidelines] *carefully*</li><li>**Translator** and **Reviewer** for a given language and string should not be the same person</li></ul> |
+A [Transifex translator][Transifex Translators]
+
+* needs a [Transifex account],
+* translates the files using the Transifex interface and following the guidelines on this page.
+
+### Reviewer
+
+A [Transifex reviewer][Transifex Reviewers]
+
+* needs a [Transifex account],
+* corrects translations if necessary,
+* does not review own translations,
+* considers all [Translation Guidelines] *carefully*
+
+
 
 
 How to start
 ------------
 
 * Make a [Transifex] account.
-* Subscribe to the qubes-translation [mailing list][support] ~~and preferably also to the qubes-users [mailing list][qubes-users]~~.
+* Subscribe to the qubes-translation [mailing list][support] and preferably also to the qubes-users [mailing list][qubes-users]. **TODO**: Why qubes-users?
 * Write an email to the qubes-translation [mailing list][support], briefly introducing yourself and the the desired role and language(s) to be translated and the name of your Transifex account. **TODO**: Isn't this a step already in Transifex?
 * Somebody will assign you to the group and you will receive an email (we will do it as fast as possible, but it's a manual process, so it may take a day or so - in the meantime, you can read the resources below).
 * Read this guide.
@@ -77,36 +92,36 @@ Please pay attention to the following conventions when translating the website o
     So, you may have a look at it from time to time.
 2.  Check the [Translation Priority List] to see which resources are the most important to translate.
 3.  Prioritize translating upper strings over lower ones.
+    Translate fully rather than partially.
 4.  Have a look at the web page of the file you are going to translate.
     See below in the section of the appropriate file type.
-5.  On the [documentation index page] (**TODO**: add the appropriate Transifex link here):
-    - Only translate an item of the doc index if and only if the related page has been translated fully or almost fully.
-    - Translate both the index item and the related page title the same way if they are equal.
-6.  Currently, pictures are not to be translated.
+5.  Currently, pictures are not to be translated.
     In order to help understanding the words in these pictures, place those words into brackets after their translations like this:
     `... an application VM (AppVM) connects to a firewall VM (FirewallVM)...`
     **TODO**: Better explanation.
-7.  Try to translate a whole paragraph at once - it makes paragraphs more coherent and readable.
-8.  Make use of the Translation Memory feature (see the suggestions on the right side of the Transifex Editor) where possible in order to save time.
-9.  The translations will go live as soon as possible (in most cases in an automated way, but corner cases may happen) after a successful review.
+6.  Try to translate a whole paragraph at once - it makes paragraphs more coherent and readable.
+7.  Make use of the Translation Memory feature (see the suggestions on the right side of the Transifex Editor) where possible in order to save time.
+8.  The translations will go live as soon as possible (in most cases in an automated way, but corner cases may happen) after a successful review.
     You may have a look at the result in corner cases.
-10. Keep in mind that our files are very technical and often use a lot of technical jargon.
+9. Keep in mind that our files are very technical and often use a lot of technical jargon.
     It is best to read the whole file before starting a translation to make sure you understand its meaning.
     If you are not sure what a specific phrase in the English version means then feel encouraged to ask the qubes-users [mailing list][qubes-users] or the [`qubes-translation` mailing list][support].
-11. Keep in mind that the Qubes OS documentation uses **Markdown** files and **YAML** files as source files to translate.
+10. Keep in mind that the Qubes OS documentation uses **Markdown** files and **YAML** files as source files to translate.
     Thus, any character string with special Markdown (resp. YAML) meaning has to be kept untranslated or to be adapted if necessary.
     Also see our Markdown/YAML Translation Guidelines below.
-12. Use a formal and polite language.
-13. Do not split a single translation sentence over multiple lines.
-14. If a source sentence is split over several lines then comment on it or open a new issue via the Transifex Editor.
+11. Use a formal and polite language.
+12. Do not split a single translation sentence over multiple lines.
+13. If a source sentence is split over several lines then comment on it or open a new issue via the Transifex Editor.
     Exceptions are code blocks.
-15. If there are multiple source sentences in a single line then comment on it or open a new issue via the Transifex Editor.
+14. If there are multiple source sentences in a single line then comment on it or open a new issue via the Transifex Editor.
     Exceptions are code blocks.
-16. Translate a file line-by-line with respect to the context.
+15. Translate a file line-by-line with respect to the context.
     Do not translate random lines without regarding the context.
-17. Do not forget final periods etc. if given in the source phrase (unless it would be contrary to your language's punctuation rules).
-18. Pay attention to the differences between diacritics, apostrophes, quotation marks, backticks and so on, especially in code.
-19. Know the "false friends" of your language.
+16. Do not forget final periods etc. if given in the source phrase (unless it would be contrary to your language's punctuation rules).
+17. Pay attention to the differences between diacritics, apostrophes, quotation marks, backticks and so on, especially in code.
+18. Know the "false friends" of your language.
+19. You may use machine translation carefully as a base to speed up work.
+
 
 
 
@@ -130,7 +145,7 @@ In order to find the web page that relates to the Markdown file you are currentl
 #### YAML front matter
 
 At the beginning of a Markdown file, there is a [YAML front matter](https://jekyllrb.com/docs/front-matter/).
-Only translate the title of it.
+Only translate the title of it and copy the rest.
 
 For example, translate
 ```
@@ -358,8 +373,10 @@ Find the context of the text snippets in the YAML files here:
   * snippets from [the XSA Tracker page](https://www.qubes-os.org/security/xsa/),
   * snippets from [the Canaries page](https://www.qubes-os.org/security/canaries/),
   * snippets from [the Security Bulletins page](https://www.qubes-os.org/security/bulletins/),
-  * **TODO**: Anything more?
+  * **TODO**: Anything else?
 * The file `data_index.yml` contains the [Documentation Index page](https://www.qubes-os.org/doc/).
+  * Only translate an item of the doc index if and only if the related page has been translated fully or almost fully.
+  * Translate both the index item and the related page title the same way if they are equal.
 * The file `data_research.yml` contains the [Research page](https://www.qubes-os.org/research/).
 * The file `data_style_guide_content.yml` contains snippets from the [Style Guide page](https://www.qubes-os.org/doc/style-guide/).
 * The file `data_team.yml` contains the lists of the [Team page](https://www.qubes-os.org/team/).
@@ -413,10 +430,11 @@ Domain      | Domäne in German
 
 
 ### General Translation Terminology Conventions
+
 In general leave technical abbreviations as used.
 
 If &hellip; | Then &hellip; 
------- | -------- 
+----------- | -------------
 Xen | Xen 
 Qubes | Qubes
 Qubes OS| Qubes OS
@@ -443,12 +461,6 @@ GTK | GTK
 
 When in doubt please consult the Qubes [glossary]. 
 
-
-
-### List of language-specific prefixes ###
-
-
-Follow the [ISO-639 list of languages][standard-language-codes]. **TODO**: Where? When?
 
 
 ## Translation Priority List
@@ -521,7 +533,7 @@ No
 Write an email to the qubes-users [mailing list][qubes-users] and/or create an issue in [qubes-translated] repo and mark it with the label 'translation'. **TODO**: See the Contact section above.
 
 ### Can I organize a localization sprint?
-Of course! Write an email to the [`qubes-translation` mailing list][support] and when all is set to the [`qubes-users` mailing list][qubes-users]. **TODO**: Why to `qubes-users`?
+Of course! Write an email to the [`qubes-translation` mailing list][support] and when all is set to the [`qubes-users` mailing list][qubes-users]. **TODO**: Why to `qubes-users`? How is the workflow of a localization sprint?
 
 
 Questions, problems and improvements
