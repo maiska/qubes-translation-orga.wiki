@@ -222,7 +222,7 @@ hello
 
 #### Quotes
 
-Translate quotes and append `(translation)` (with "translated" being translated) to the quote in order to mark it as a translated one.
+Translate quotes and append `(translation)` (with "translation" being translated) to the quote in order to mark it as a translated one.
 
 For example, translate
 ```
@@ -296,14 +296,14 @@ Auch bekannt als Gast-Domänen, domUs sind die Gegenstücke zu dom0.
 
 
 
-### Rules of thumb for translators and reviewers ###
+### Rules of thumb for translators ###
 
-If &hellip; | Then &hellip; | Example | Explanation
------------ | ------------- | --------| -----------
-A single character or a string of characters that looks weird or neither like an English sentence  nor like an English phrase. | Do not translate it. Take it as is by just copying it. |
-An English sentence looks wrong. | Write a comment or issue via the Transifex interface. |
-There is a correct English sentence or phrase. | Translate it.  |
-(something else) | Write a comment or issue via the Transifex interface. |
+If &hellip; | Then &hellip;
+----------- | -------------
+A single character or a string of characters that looks weird or neither like an English sentence  nor like an English phrase. | Do not translate it. Take it as is by just copying it.
+An English sentence looks wrong. | Write a comment or issue via the Transifex interface.
+There is a correct English sentence or phrase. | Translate it.
+(something else) | Write a comment or issue via the Transifex interface.
 
 
 **TODO**: The following table should be merged with the guidelines above.
