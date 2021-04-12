@@ -91,26 +91,209 @@ Please pay attention to the following conventions when translating the website o
 
 
 
-### Guidelines
+### Markdown Translation Guidelines
 
-| Type | Source string | Translated string (e.g. German (de))| Note |
-| ---- | ------------- | ----------------------------------- | ---- |
-| **an external URL** | http://somewhere.on.the.internet/some/path/ | http://somewhere.on.the.internet/some/path/ | Keep it as is. |
-| **a local path** | /etc/passwd | /etc/passwd | Keep it as is. |
-| **a command** | cp /etc/passwd . | cp /etc/passwd . | Keep it as is. |
-| **a file excerpt** | # This is an example of<br># how to use the command<br># echo in order to print<br># "Hello!" and $hello.<br><br>echo "Hello!" $hello | **# Dies ist ein Beispiel,**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#[This is an example of]<br>**# wie man den Befehl echo**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#[how to use the command]<br>**# verwendet, um "Hello!"**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#[echo in order to print]<br>**# und $hello auszugeben.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#["Hello!" and $hello.]<br><br>echo "Hello!" $hello | Keep commands as is. Translate comment lines by keeping the comment markers, writing the translated comment line first and appending the *un*translated comment line whereas the untranslated comment line is to be written in square brackets `[]` and there are at least five space characters between the translated comment line and the untranslated one. Do not translate identifiers and proper names. |
-| **YAML front matter** | \-\-\-<br>layout: doc<br>title: VM Tools<br>permalink: /doc/vm-tools/<br>redirect_from:<br>- /en/doc/vm-tools/<br>- /doc/VmTools/<br>- /wiki/VmTools/<br>\-\-\- | \-\-\-<br>layout: doc<br>title: **VM-Werkzeuge**<br>permalink: /doc/vm-tools/<br>redirect_from:<br>- /en/doc/vm-tools/<br>- /doc/VmTools/<br>- /wiki/VmTools/<br>\-\-\- | Only translate the title. |
-| **inline-style link**<br>*(no space between *`](`*)* | \[An internal file\](/doc/internal/link/to/file/) | \[**Eine interne Datei**\](/doc/internal/link/to/file/) | |
-| **inline-style link with title**<br>*(no space between *`](`*, but a space after the URL and before *`"`*)* | \[An internal file\](/doc/internal/link/to/file/ "Click here to get to the internal file!") | \[**Eine interne Datei**\](/doc/internal/link/to/file/ "**Klicken Sie hier, um zur internen Datei zu gelangen!**") | |
-| **reference-style link**<br>*(no space between *`][`* and between *`]:`*)* | \[An internal file\]\[any non-visible reference text\]<br>&hellip;<br>\[any non-visible reference text\]: /doc/internal/link/to/file/ | \[**Eine interne Datei**\]\[any non-visible reference text\]<br>&hellip;<br>\[any non-visible reference text\]: /doc/internal/link/to/file/ | |
-| **reference-style link without special link text** | \[An internal file\]<br>&hellip;<br>\[An internal file]: /doc/internal/link/to/file/ | \[**Eine interne Datei**\]<br>&hellip;<br>\[**Eine interne Datei**\]: /doc/internal/link/to/file/ | |
-| **quote** | A quote:<br>&nbsp;&nbsp;&nbsp;&nbsp;This is an "enormous"<br>&nbsp;&nbsp;&nbsp;&nbsp;quote example. | **Ein Zitat**:<br>&nbsp;&nbsp;&nbsp;&nbsp;**Dies ist ein „enormes“<br>&nbsp;&nbsp;&nbsp;&nbsp;Zitatbeispiel. (Übersetzung)** | Translate quotes, use target quotation marks if needed and append `(translation)` (with "translated" translated) to the quote in order to mark it as an translated one. |
-| **leading and trailing spaces** | \* AAA<br>&nbsp;&nbsp;\* BBB<br>\* CCC<br><br>A quote:<br>&nbsp;&nbsp;&nbsp;&nbsp;This is a quote example. | \* **AAA**<br>&nbsp;&nbsp;\* **BBB**<br>\* **CCC**<br><br>**Ein Zitat**:<br>&nbsp;&nbsp;&nbsp;&nbsp;**Dies ist ein Zitatbeispiel.** | Keep them as they are by **just copying them**. |
-| **[escape sequence][daringfireball backslash]** | A single backslash: \\\\ | Ein einzelner Backslash: \\\\ | Keep it as is. |
-| **terms from the [glossary]** | TemplateVM,<br>DVM | TemplateVM **(„VorlageVM“)**,<br>DVM | This way, it doesn't matter if the software has been translated or not since both cases are considered. |
-| **(button) labels** | Click on "Copy". | **Klicken Sie auf „**Copy**“ („Kopieren“).** | This way, it doesn't matter if the software has been translated or not since both cases are considered. |
-| **underlinings** | Section Title<br>&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;<br><br>Subsection Title<br>\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\- | **Abschnittstitel**<br>**&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;**<br><br>**Unterabschnittstitel**<br>**\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-** | The number of `=` and `-` characters for underlining (sub)sections shall match the number of characters in that (sub)section title and must be at least 3. |
-| **screenshot** | \!\[edit-button-desktop\](/attachment/wiki/doc-edit/03-button2.png) | \!\[edit-button-desktop\](/attachment/wiki/doc-edit/03-button2.png) | Keep it as is. |
+#### YAML front matter
+
+At the beginning of a Markdown file, there is a [YAML front matter](https://jekyllrb.com/docs/front-matter/).
+Only translate the title of it.
+
+For example, translate
+```
+---
+layout: doc
+title: VM Tools
+permalink: /doc/vm-tools/
+redirect_from:
+- /en/doc/vm-tools/
+- /doc/VmTools/
+- /wiki/VmTools/
+---
+```
+into this (e.g. German):
+```
+---
+layout: doc
+title: VM-Werkzeuge
+permalink: /doc/vm-tools/
+redirect_from:
+- /en/doc/vm-tools/
+- /doc/VmTools/
+- /wiki/VmTools/
+---
+```
+
+#### Newline characters
+
+If you see newline characters (looks like an arrow like `↵`) in the Transifex Editor then copy them.
+**Do not delete or insert any newline characters!**
+
+For example, translate
+```
+This is the first line.↵This is the second line.
+```
+into this (e.g. German):
+```
+Dies ist die erste Zeile.↵Dies ist die zweite Zeile.
+```
+
+#### Underlined headings
+
+The number of `=` and `-` characters for underlining (sub)sections shall match the number of characters in that (sub)section title and must be at least 3.
+
+For example, translate
+```
+Section Title↵=============
+```
+into this (e.g. German):
+```
+Abschnittstitel↵===============
+```
+
+#### URLs and paths
+
+Translate them by just copying them.
+Do not add a space between `](`.
+If there is a title in `""` then translate it.
+
+For example, translate
+```
+[This](/doc/example) is an example for an internal path.
+
+And [this](https://en.wikipedia.org/ "To the Wikipedia") is an example for an external URL with title.
+```
+into this (e.g. German):
+```
+[Dies](/doc/example) ist ein Beispiel für einen internen Pfad.
+
+Und [dies](https://en.wikipedia.org/ "Zur Wikipedia") ist ein Beispiel für eine externe URL mit Titel.
+```
+
+#### File excerpts
+
+Within the file excerpts,
+
+* Keep commands as is.
+* Do not translate identifiers nor proper names.
+* Translate comment lines by keeping the comment markers, writing the translated comment line first and appending the untranslated comment line whereas the untranslated comment line is to be written in square brackets `[]` and there are at least five space characters between the translated comment line and the untranslated one.
+
+For example, translate
+~~~
+```sh
+# This is an example of
+# how to use the command
+# echo in order to print
+# "Hello!" and $hello.
+
+echo "Hello!" $hello
+```
+~~~
+into this (e.g. German):
+~~~
+```sh
+# Dies ist ein Beispiel,      #[This is an example of]
+# wie man den Befehl echo     #[how to use the command]
+# verwendet, um "Hello!"      #[echo in order to print]
+# und $hello auszugeben.      #["Hello!" and $hello.]
+
+echo "Hello!" $hello
+```
+~~~
+
+
+#### Other code blocks
+
+Translate them by just copying them.
+
+For example, translate
+~~~
+```shell_session
+$ echo hello
+hello
+```
+~~~
+into this (e.g. German):
+~~~
+```shell_session
+$ echo hello
+hello
+```
+~~~
+
+#### Quotes
+
+Translate quotes and append `(translation)` (with "translated" being translated) to the quote in order to mark it as a translated one.
+
+For example, translate
+```
+This is a quote example.
+```
+into this (e.g. German where "Übersetzung" means "translation"):
+```
+Dies ist ein Zitatbeispiel. (Übersetzung)
+```
+
+#### Escape sequences
+
+Just copy them.
+
+For example, translate
+```
+This is a single asterisk: \*
+This is a single backslash: \\
+This is a single underscore: \_
+```
+into this (e.g. German):
+```
+Dies ist ein einzelner Asterisk: \*
+Dies ist ein einzelner Backslash: \\
+Dies ist ein einzelner Unterstrich: \_
+```
+
+#### Button labels etc.
+
+Append a translation after the label in brackets.
+This way, it doesn't matter if the software has been translated or not since both cases are considered.
+
+For example, translate
+```
+Click on "Copy".
+```
+into this (e.g. German):
+```
+Klicken Sie auf „Copy“ („Kopieren“).
+```
+
+#### Screenshots
+
+Keep it as is.
+
+For example, translate
+```
+![edit-button-desktop](/attachment/wiki/doc-edit/03-button2.png)
+```
+into this (e.g. German):
+```
+![edit-button-desktop](/attachment/wiki/doc-edit/03-button2.png)
+```
+
+#### Glossary terms
+
+*This translation convention rule only applies to the [Qubes OS glossary](https://www.qubes-os.org/doc/glossary/).*
+
+Append a literal translation after its first use (or its first writing out in full) in brackets.
+
+For example, translate the beginning of the [`domU` entry](https://www.qubes-os.org/doc/glossary/#domu)
+```
+Unprivileged Domain.
+Also known as guest domains, domUs are the counterparts to dom0.
+```
+into this (e.g. German):
+```
+Unprivileged Domain („Unprivilegierte Domäne“).
+Auch bekannt als Gast-Domänen, domUs sind die Gegenstücke zu dom0.
+```
+
 
 
 ### Rules of thumb for translators and reviewers ###
