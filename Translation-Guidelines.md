@@ -87,7 +87,7 @@ Please pay attention to the following conventions when translating the website o
 ### Markdown Translation Guidelines
 
 Markdown is a fairly simple language, so often it will be enough just to leave any special characters like asterisks or square brackets in place.
-See [daringfireball Markdown] and [github Markdown] for general manuals how to write in Markdown.
+See [daringfireball Markdown] and [GitHub Markdown] for general manuals how to write in Markdown.
 Follow the following rules.
 
 #### YAML front matter
@@ -140,11 +140,13 @@ The number of `=` and `-` characters for underlining (sub)sections shall match t
 
 For example, translate
 ```
-Section Title↵=============
+Section Title
+=============
 ```
 into this (e.g. German):
 ```
-Abschnittstitel↵===============
+Abschnittstitel
+===============
 ```
 
 #### URLs and paths
@@ -320,9 +322,13 @@ Find the context of the text snippets in the YAML files here:
   * snippets from [the Canaries page](https://www.qubes-os.org/security/canaries/),
   * snippets from [the Security Bulletins page](https://www.qubes-os.org/security/bulletins/),
   * **TODO**: Anything more?
-
-
-
+* The file `data_index.yml` contains the [Documentation Index page](https://www.qubes-os.org/doc/).
+* The file `data_research.yml` contains the [Research page](https://www.qubes-os.org/research/).
+* The file `data_style_guide_content.yml` contains snippets from the [Style Guide page](https://www.qubes-os.org/doc/style-guide/).
+* The file `data_team.yml` contains the lists of the [Team page](https://www.qubes-os.org/team/).
+* The file `data_teamtexts.yml` contains the texts on the [Team page](https://www.qubes-os.org/team/).
+* The file `insomnia_data_catnews.yml` contains ??? **TODO**.
+* The file `insomnia_data_news.yml` contains ??? **TODO**.
 
 
 
