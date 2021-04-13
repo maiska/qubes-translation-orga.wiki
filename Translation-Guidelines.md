@@ -502,6 +502,7 @@ The following pages of the Qubes OS website have the highest translation priorit
 - https://www.qubes-os.org/doc/contributing/ **TODO**: Transifex link
 - https://www.qubes-os.org/doc/doc-guidelines/ **TODO**: Transifex link
 - https://www.qubes-os.org/doc/glossary/ **TODO**: Transifex link
+- **TODO**: This page.
 
 This list may (and likely) will change in the future.
 
@@ -512,7 +513,8 @@ Transifex hints and tips
  * Only reviewed (translated strings marked as reviewed in Transifex) will be used as translations
  * For convenience and efficiency you can use the automatic translation by Transifex - automatic translation almost always requires some polishing, but it can significantly speed up the translation process
  * any untranslated or unreviewed strings will be shown in English in the translated version, thus for a document to be marked successfully as translated, at least 80% of the content should translated _and_ marked as reviewed (**TODO**: ... before what?)
- * Make use of the Translation Memory feature where possible in order to save time. (But if you find an incorrect translation used repeatedly, try to fix it in those places - it will be removed from Translation Memory automatically once it can no longer be found in the translated text) **TODO** To be verified.
+ * Make use of the Translation Memory feature where possible in order to save time.
+   (But if you find an incorrect translation used repeatedly, try to fix it in those places - it will be removed from Translation Memory automatically once it can no longer be found in the translated text) **TODO** To be verified.
 
  * When you login:
 ![login](https://github.com/maiska/qubes-translation-orga/blob/master/transifex-pix/01-login.png)
