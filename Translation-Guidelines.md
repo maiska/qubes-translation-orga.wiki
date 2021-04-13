@@ -29,13 +29,17 @@ See the [Contact section](#contact) below.
 **File formats**:
 The files to translate are essentially [Markdown files](https://en.wikipedia.org/wiki/Markdown) and [YAML files](https://en.wikipedia.org/wiki/YAML).
 
-**Mode and style**: Address politely and formally.
+**Mode and style**:
+Address politely and formally.
 
-**Delivery date**: There is no delivery date. Translate whenever you can.
+**Delivery date**:
+There is no delivery date. Translate whenever you can.
 
-**Client approval process**: After translation and reviewing, the translated strings will be pushed online on an irregular basis.
+**Client approval process**:
+After translation and reviewing, the translated strings will be pushed online on an irregular basis.
 
-**Mistakes in source files**: Open an issue via the Transifex Editor on that particular string that seems to be incorrect.
+**Mistakes in source files**:
+Open an issue via the Transifex Editor on that particular string that seems to be incorrect.
 
 
 
@@ -81,12 +85,12 @@ How to start
 
 
 
-Translation conventions
------------------------
+Translation Guidelines
+----------------------
 
 This list is based on the [original proposal] by [tokideveloper].
 
-Please pay attention to the following conventions when translating the website of Qubes OS:
+Please pay attention to the following guidelines when translating the website of Qubes OS:
 
 1.  Keep in mind that this list here may be updated in the future.
     So, you may have a look at it from time to time.
@@ -142,7 +146,7 @@ In order to find the web page that relates to the Markdown file you are currentl
 4. In your web browser, open a new tab, enter `https://www.qubes-os.org` into the address bar and paste the content of your clipboard. Now, the address bar should show the URL of the web page we are looking for (in the example: `https://www.qubes-os.org/doc/contributing`).
 5. Hit the Enter key. You should now see the web page of the Markdown file you are currently translating.
 
-#### YAML front matter
+#### YAML Front Matter
 
 At the beginning of a Markdown file, there is a [YAML front matter](https://jekyllrb.com/docs/front-matter/).
 Only translate the title of it and copy the rest.
@@ -172,7 +176,7 @@ redirect_from:
 ---
 ```
 
-#### Newline characters
+#### Newline Characters
 
 If you see newline characters (looks like an arrow like `↵`) in the Transifex Editor then copy them.
 **Do not delete or insert any newline characters!**
@@ -186,9 +190,10 @@ into this (e.g. German):
 Dies ist die erste Zeile.↵Dies ist die zweite Zeile.
 ```
 
-#### Underlined headings
+#### Underlined Headings
 
 The number of `=` and `-` characters for underlining (sub)sections shall match the number of characters in that (sub)section title and must be at least 3.
+Translate the heading.
 
 For example, translate
 ```
@@ -201,7 +206,20 @@ Abschnittstitel
 ===============
 ```
 
-#### URLs and paths
+#### ATX-Style Headings
+
+Copy the number of `#` characters in front of the heading and translate the heading.
+
+For example, translate
+```
+### Subsubsection Title
+```
+into this (e.g. German):
+```
+### Unterunterabschnittstitel
+```
+
+#### URLs and Paths in Links
 
 Translate them by just copying them.
 Do not add a space between `](`.
@@ -272,6 +290,32 @@ hello
 ```
 ~~~
 
+#### Code Snippets
+
+Just copy them.
+
+For example, translate
+```
+Enter `echo hello` into the terminal.
+```
+into this (e.g. German):
+```
+Geben Sie `echo hello` ins Terminal ein.
+```
+
+#### HTML Tags
+
+Just copy [HTML](https://en.wikipedia.org/wiki/HTML) tags.
+
+For example, translate
+```
+<a href="https://en.wikipedia.org/">Wikipedia</a> knows a lot.
+```
+into this (e.g. German):
+```
+<a href="https://en.wikipedia.org/">Wikipedia</a> weiß eine Menge.
+```
+
 #### Quotes
 
 Translate quotes and append `(translation)` (with "translation" being translated) to the quote in order to mark it as a translated one.
@@ -285,7 +329,7 @@ into this (e.g. German where "Übersetzung" means "translation"):
 Dies ist ein Zitatbeispiel. (Übersetzung)
 ```
 
-#### Escape sequences
+#### Escape Sequences
 
 Just copy them.
 
@@ -302,7 +346,7 @@ Dies ist ein einzelner Backslash: \\
 Dies ist ein einzelner Unterstrich: \_
 ```
 
-#### Button labels etc.
+#### Button Labels etc.
 
 Append a translation after the label in brackets.
 This way, it doesn't matter if the software has been translated or not since both cases are considered.
@@ -314,6 +358,19 @@ Click on "Copy".
 into this (e.g. German):
 ```
 Klicken Sie auf „Copy“ („Kopieren“).
+```
+
+#### Keyboard Shortcuts
+
+Translate only keys like `Ctrl`, `Shift`, `Alt` etc. and copy the rest.
+
+For example, translate
+```
+Press Ctrl+Shift+C.
+```
+into this (e.g. German):
+```
+Drücken Sie Strg+Umschalt+C.
 ```
 
 #### Screenshots
@@ -329,9 +386,16 @@ into this (e.g. German):
 ![edit-button-desktop](/attachment/wiki/doc-edit/03-button2.png)
 ```
 
-#### Glossary terms
+#### Glossary Terms
 
-*This translation convention rule only applies to the [Qubes OS glossary](https://www.qubes-os.org/doc/glossary/).*
+##### Glossary Terms in Texts
+
+Do not translate terms from the [Qubes OS glossary](https://www.qubes-os.org/doc/glossary/) but copy them.
+In general, leave technical abbreviations as used.
+
+##### Glossary Terms Descriptions
+
+*This translation guideline rule only applies to the [Qubes OS glossary page](https://www.qubes-os.org/doc/glossary/).*
 
 Append a literal translation after its first use (or its first writing out in full) in brackets.
 
@@ -340,9 +404,9 @@ For example, translate the beginning of the [`domU` entry](https://www.qubes-os.
 Unprivileged Domain.
 Also known as guest domains, domUs are the counterparts to dom0.
 ```
-into this (e.g. German):
+into this (e.g. German where "wörtlich" means "literally"):
 ```
-Unprivileged Domain („Unprivilegierte Domäne“).
+Unprivileged Domain (wörtlich „Unprivilegierte Domäne“).
 Auch bekannt als Gast-Domänen, domUs sind die Gegenstücke zu dom0.
 ```
 
@@ -401,16 +465,12 @@ There is a correct English sentence or phrase. | Translate it.
 If &hellip; | Then &hellip; | Example | Explanation
 ----------- | ------------- | --------| -----------
 a text in double square brackets | Leave it as it is (for now) | [denial-of-service (DoS) attacks][DoS]
-a text in angle brackets | Leave it as it is (for now) | \<a> | html code
-\# (of different length)| Leave it as it is (for now) | Headline| Markdown format
 2 asterisks followed by another 2 | copy them | \** something \** | mark as bold 
 \n | copy it | this tracker.\nWhenever | new line character
 Citations of emails or other | Copy it |  |
-Code snippet | Copy it | \`echo hello\` |
 Command | Copy it | `git clone https://github.com/QubesOS/qubes-secpack.git` |
 Terminal output after a command | Copy it | `Cloning into 'qubes-secpack'...` |
 Weird-words-with-hyphens | Copy it | devel-master-key-msg |
-Keyboard Shortcut | Copy it | (Ctrl+O \<Enter> Ctrl+X) |
 special characters | Copy them | Download &amp; Install |
 caps | translate with caps | THIS IS A SCREAMING TEXT |
 Technical abbreviations | Leave as is | PCI
@@ -418,48 +478,6 @@ Technical abbreviations | Leave as is | PCI
 #### Files that need special attention
 
 * testt\_introduction_experts
-
-
-#### Define language specific glossary
-
-
-If &hellip; | Then &hellip; 
------------ | -------------
-Domain      | Domäne in German
-
-
-
-### General Translation Terminology Conventions
-
-In general leave technical abbreviations as used.
-
-If &hellip; | Then &hellip; 
------------ | -------------
-Xen | Xen 
-Qubes | Qubes
-Qubes OS| Qubes OS
-Qube | Qube
-VM | VM 
-TemplateVM | TemplateVM
-ProxyVM| ProxyVM
-AppVM | AppVM
-DisposableVM | DisposableVM
-CPU | CPU
-dom0 | dom0
-domU | domU
-HCL | HCL
-HVM | HVM
-ServiceVM | ServiceVM
-SystemVM | SystemVM
-PVHVM | PVHVM
-PV | PV
-HVM | HVM
-QWT | QWT
-Qt | Qt
-GTK | GTK
-
-
-When in doubt please consult the Qubes [glossary]. 
 
 
 
