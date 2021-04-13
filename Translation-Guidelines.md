@@ -338,12 +338,16 @@ For example, translate
 This is a single asterisk: \*
 This is a single backslash: \\
 This is a single underscore: \_
+This is a single newline: \n
+This is a single HTML ampersand: &amp;
 ```
 into this (e.g. German):
 ```
 Dies ist ein einzelner Asterisk: \*
 Dies ist ein einzelner Backslash: \\
 Dies ist ein einzelner Unterstrich: \_
+Dies ist ein einzelner Zeilenumbruch: \n
+Dies ist ein einzelnes HTML-Kaufmannsund: &amp;
 ```
 
 #### Button Labels etc.
@@ -466,12 +470,10 @@ If &hellip; | Then &hellip; | Example | Explanation
 ----------- | ------------- | --------| -----------
 a text in double square brackets | Leave it as it is (for now) | [denial-of-service (DoS) attacks][DoS]
 2 asterisks followed by another 2 | copy them | \** something \** | mark as bold 
-\n | copy it | this tracker.\nWhenever | new line character
 Citations of emails or other | Copy it |  |
 Command | Copy it | `git clone https://github.com/QubesOS/qubes-secpack.git` |
 Terminal output after a command | Copy it | `Cloning into 'qubes-secpack'...` |
 Weird-words-with-hyphens | Copy it | devel-master-key-msg |
-special characters | Copy them | Download &amp; Install |
 caps | translate with caps | THIS IS A SCREAMING TEXT |
 Technical abbreviations | Leave as is | PCI
 
