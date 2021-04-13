@@ -66,7 +66,7 @@ A [Transifex reviewer][Transifex Reviewers]
 * needs a [Transifex account],
 * corrects translations if necessary,
 * does not review own translations,
-* considers all [Translation Guidelines] *carefully*
+* considers all [Translation Guidelines] *carefully*.
 
 
 
@@ -80,7 +80,7 @@ How to start
 * Somebody will assign you to the group and you will receive an email (we will do it as fast as possible, but it's a manual process, so it may take a day or so - in the meantime, you can read the resources below).
 * Read this guide.
 * Read the [Code of Conduct].
-* If you are the first to work on a language, please start working on the language specific glossary.
+* If you are the first to work on a language, please start working on the language specific glossary. ( **TODO**: The language-specific glossary is just the translated glossary, isn't it?)
   For this purpose please familiarize yourself with the terms defined in the [glossary].
 
 
@@ -143,8 +143,10 @@ In order to find the web page that relates to the Markdown file you are currentl
 1. Go through the list of strings on the left side, beginning at the top, and keep an eye on the `Key` field at the bottom of the middle column.
 2. If the `Key` field shows `permalink` then you are on the right string.
 3. Copy the source value of that string (for example: `/doc/contributing`) to your clipboard.
-4. In your web browser, open a new tab, enter `https://www.qubes-os.org` into the address bar and paste the content of your clipboard. Now, the address bar should show the URL of the web page we are looking for (in the example: `https://www.qubes-os.org/doc/contributing`).
-5. Hit the Enter key. You should now see the web page of the Markdown file you are currently translating.
+4. In your web browser, open a new tab, enter `https://www.qubes-os.org` into the address bar and paste the content of your clipboard.
+   Now, the address bar should show the URL of the web page we are looking for (in the example: `https://www.qubes-os.org/doc/contributing`).
+5. Hit the Enter key.
+   You should now see the web page of the Markdown file you are currently translating.
 
 #### YAML Front Matter
 
@@ -189,6 +191,9 @@ into this (e.g. German):
 ```
 Dies ist die erste Zeile.↵Dies ist die zweite Zeile.
 ```
+
+Hint: Throughout the other guide examples, we will show a newline rather than a newline character.
+
 
 #### Underlined Headings
 
@@ -309,11 +314,11 @@ Just copy [HTML](https://en.wikipedia.org/wiki/HTML) tags.
 
 For example, translate
 ```
-<a href="https://en.wikipedia.org/">Wikipedia</a> knows a lot.
+<a href="https://en.wikipedia.org/">The English Wikipedia</a> knows a lot.
 ```
 into this (e.g. German):
 ```
-<a href="https://en.wikipedia.org/">Wikipedia</a> weiß eine Menge.
+<a href="https://en.wikipedia.org/">Die englische Wikipedia</a> weiß eine Menge.
 ```
 
 #### Quotes
@@ -332,6 +337,7 @@ Dies ist ein Zitatbeispiel. (Übersetzung)
 #### Escape Sequences
 
 Just copy them.
+There are [Markdown escape sequences](https://daringfireball.net/projects/markdown/syntax#backslash) and [HTML escape sequences](https://en.wikipedia.org/wiki/HTML#Character_and_entity_references), and others.
 
 For example, translate
 ```
@@ -418,7 +424,7 @@ Auch bekannt als Gast-Domänen, domUs sind die Gegenstücke zu dom0.
 
 ### YAML Translation Guidelines
 
-YAML files contain essentially key-value pairs in the format `key: value`.
+The [YAML](https://en.wikipedia.org/wiki/YAML) files to translate contain essentially key-value pairs of the format `key: value`.
 Only the values are to be translated.
 In the Transifex editor, only the values appear and only the values can be translated.
 However, some values are tagged as "locked" (like those of key `url` and `icon`) which means that you cannot translate them manually and that they are translated automatically by copying the source value.
@@ -565,6 +571,8 @@ Questions, problems and improvements
   (If you report an issue with the documentation then you will likely be asked to address it unless there is a clear indication in your report that you are not willing or able to do so.)
 * When you encounter problems, please create Transifex issues/comments or GitHub issues in the appropriate repository (for example, if documentation is unclear, the documentation repository is the correct one)
 
+
+Happy translating!
 
 
 [glossary]: https://www.qubes-os.org/doc/glossary/
