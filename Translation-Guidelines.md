@@ -109,7 +109,7 @@ Please pay attention to the following guidelines when translating the website of
     You may have a look at the result in corner cases.
 9. Keep in mind that our files are very technical and often use a lot of technical jargon.
     It is best to read the whole file before starting a translation to make sure you understand its meaning.
-    If you are not sure what a specific phrase in the English version means then feel encouraged to ask the qubes-users [mailing list][qubes-users] or the [`qubes-translation` mailing list][support].
+    If you are not sure what a specific phrase in the English version means then feel encouraged to ask the [`qubes-users` mailing list][qubes-users] or the [`qubes-translation` mailing list][support].
 10. Keep in mind that the Qubes OS documentation uses **Markdown** files and **YAML** files as source files to translate.
     Thus, any character string with special Markdown (resp. YAML) meaning has to be kept untranslated or to be adapted if necessary.
     Also see our Markdown/YAML Translation Guidelines below.
@@ -148,6 +148,22 @@ In order to find the web page that relates to the Markdown file you are currentl
 5. Hit the Enter key.
    You should now see the web page of the Markdown file you are currently translating.
 
+#### Newline Characters
+
+If you see newline characters (looks like an arrow like `↵`) in the Transifex Editor then copy them.
+**Do not delete or insert any newline characters!**
+
+For example, translate
+```
+This is the first line.↵This is the second line.
+```
+into this (e.g. German):
+```
+Dies ist die erste Zeile.↵Dies ist die zweite Zeile.
+```
+
+Hint: Throughout the other guide examples, we will show a newline rather than a newline character.
+
 #### YAML Front Matter
 
 At the beginning of a Markdown file, there is a [YAML front matter](https://jekyllrb.com/docs/front-matter/).
@@ -177,23 +193,6 @@ redirect_from:
 - /wiki/VmTools/
 ---
 ```
-
-#### Newline Characters
-
-If you see newline characters (looks like an arrow like `↵`) in the Transifex Editor then copy them.
-**Do not delete or insert any newline characters!**
-
-For example, translate
-```
-This is the first line.↵This is the second line.
-```
-into this (e.g. German):
-```
-Dies ist die erste Zeile.↵Dies ist die zweite Zeile.
-```
-
-Hint: Throughout the other guide examples, we will show a newline rather than a newline character.
-
 
 #### Underlined Headings
 
@@ -492,19 +491,20 @@ Technical abbreviations | Leave as is | PCI
 ## Translation Priority List
 
 The following pages of the Qubes OS website have the highest translation priority:
-- https://www.qubes-os.org/intro/ **TODO**: Transifex link
-- https://www.qubes-os.org/downloads/ **TODO**: Transifex link
-- https://www.qubes-os.org/doc/templates/ **TODO**: Transifex link
-- https://www.qubes-os.org/doc/system-requirements/ **TODO**: Transifex link
-- https://www.qubes-os.org/getting-started/ **TODO**: Transifex link
-- https://www.qubes-os.org/support/ **TODO**: Transifex link
-- https://www.qubes-os.org/faq/ **TODO**: Transifex link
-- https://www.qubes-os.org/doc/contributing/ **TODO**: Transifex link
-- https://www.qubes-os.org/doc/doc-guidelines/ **TODO**: Transifex link
-- https://www.qubes-os.org/doc/glossary/ **TODO**: Transifex link
 - **TODO**: This page.
+- [Glossary](https://www.qubes-os.org/doc/glossary/) **TODO**: Transifex link
+- [Intro](https://www.qubes-os.org/intro/) **TODO**: Transifex link
+- [System Requirements](https://www.qubes-os.org/doc/system-requirements/) **TODO**: Transifex link
+- [Downloads](https://www.qubes-os.org/downloads/) **TODO**: Transifex link
+- [Getting Started](https://www.qubes-os.org/getting-started/) **TODO**: Transifex link
+- [Templates](https://www.qubes-os.org/doc/templates/) **TODO**: Transifex link
+- [Support](https://www.qubes-os.org/support/) **TODO**: Transifex link
+- [FAQ](https://www.qubes-os.org/faq/) **TODO**: Transifex link
+- [Contributing](https://www.qubes-os.org/doc/contributing/) **TODO**: Transifex link
+- [Documentation Guidelines](https://www.qubes-os.org/doc/doc-guidelines/) **TODO**: Transifex link
 
 This list may (and likely) will change in the future.
+Once all pages in this list are translated into your language, we will show your language in the language switcher on the top bar of the website.
 
 
 Transifex hints and tips
@@ -558,7 +558,7 @@ FAQ
 No
 
 ### How to report an issue with translating content?
-Write an email to the qubes-users [mailing list][qubes-users] and/or create an issue in [qubes-translated] repo and mark it with the label 'translation'. **TODO**: See the Contact section above.
+Write an email to the [`qubes-users` mailing list][qubes-users] and/or create an issue in [qubes-translated] repository and mark it with the label `translation`. **TODO**: See the Contact section above. **TODO**: Add label `translation` to qubes-translation:Issues:Labels.
 
 ### Can I organize a localization sprint?
 Of course! Write an email to the [`qubes-translation` mailing list][support] and when all is set to the [`qubes-users` mailing list][qubes-users]. **TODO**: Why to `qubes-users`? How is the workflow of a localization sprint?
@@ -571,7 +571,7 @@ Questions, problems and improvements
 * If you see that something in the translation documentation or the process itself should be fixed or improved, please [contribute] the change yourself or write to the [`qubes-translation` mailing list][support].
 * To report an issue with the documentation, please follow our standard [issue reporting guidelines][issue].
   (If you report an issue with the documentation then you will likely be asked to address it unless there is a clear indication in your report that you are not willing or able to do so.)
-* When you encounter problems, please create Transifex issues/comments or GitHub issues in the appropriate repository (for example, if documentation is unclear, the documentation repository is the correct one)
+* When you encounter problems, please create Transifex issues/comments or GitHub issues in the appropriate repository (for example, if documentation is unclear, the documentation repository is the correct one).
 
 
 Happy translating!
@@ -582,7 +582,6 @@ Happy translating!
 [issue]: https://www.qubes-os.org/doc/reporting-bugs/
 [contribute]: https://www.qubes-os.org/doc/contributing/
 [support]: https://www.qubes-os.org/support/#qubes-translation
-[version-example]: /doc/template/fedora/upgrade-25-to-26/
 [standard-language-codes]: https://www.loc.gov/standards/iso639-2/php/code_list.php
 [Transifex]: https://www.transifex.com/
 [Transifex account]: https://www.transifex.com/signup/
@@ -591,12 +590,10 @@ Happy translating!
 [original proposal]: https://github.com/tokideveloper/qubes-doc/blob/translation-workflow/basics_user/translation-workflow.md
 [tokideveloper]: https://github.com/tokideveloper 
 [Translation Priority List]: #translation-priority-list
-[Translation Guidelines]:https://github.com/maiska/qubes-translation-orga/wiki/Translation-Guidelines
+[Translation Guidelines]: #translation-guidelines
 [documentation index page]: https://www.qubes-os.org/doc/
-[Qubes mailing list]: https://www.qubes-os.org/support/
 [Qubes translation mailing list]: https://groups.google.com/forum/#!forum/qubes-translation
 [daringfireball Markdown]: https://daringfireball.net/projects/markdown/
-[daringfireball backslash]: https://daringfireball.net/projects/markdown/syntax#backslash
 [github Markdown]:https://guides.github.com/features/mastering-markdown/
 [qubes-translated]: https://github.com/QubesOS/qubes-translated
 [qubes-issues]: https://github.com/QubesOS/qubes-issues
