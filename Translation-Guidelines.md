@@ -491,20 +491,20 @@ Technical abbreviations | Leave as is | PCI
 ## Translation Priority List
 
 The following pages of the Qubes OS website have the highest translation priority:
-- **TODO**: This page.
-- [Glossary](https://www.qubes-os.org/doc/glossary/) **TODO**: Transifex link
-- [Intro](https://www.qubes-os.org/intro/) **TODO**: Transifex link
-- [System Requirements](https://www.qubes-os.org/doc/system-requirements/) **TODO**: Transifex link
-- [Downloads](https://www.qubes-os.org/downloads/) **TODO**: Transifex link
-- [Getting Started](https://www.qubes-os.org/getting-started/) **TODO**: Transifex link
-- [Templates](https://www.qubes-os.org/doc/templates/) **TODO**: Transifex link
-- [Support](https://www.qubes-os.org/support/) **TODO**: Transifex link
-- [FAQ](https://www.qubes-os.org/faq/) **TODO**: Transifex link
-- [Contributing](https://www.qubes-os.org/doc/contributing/) **TODO**: Transifex link
-- [Documentation Guidelines](https://www.qubes-os.org/doc/doc-guidelines/) **TODO**: Transifex link
+- [This Page](#) (**TODO**: Add Transifex link)
+- [Glossary](https://www.qubes-os.org/doc/glossary/) (**TODO**: Add Transifex link)
+- [Intro](https://www.qubes-os.org/intro/) (**TODO**: Add Transifex link)
+- [System Requirements](https://www.qubes-os.org/doc/system-requirements/) (**TODO**: Add Transifex link)
+- [Downloads](https://www.qubes-os.org/downloads/) (**TODO**: Add Transifex link)
+- [Getting Started](https://www.qubes-os.org/getting-started/) (**TODO**: Add Transifex link)
+- [Templates](https://www.qubes-os.org/doc/templates/) (**TODO**: Add Transifex link)
+- [Support](https://www.qubes-os.org/support/) (**TODO**: Add Transifex link)
+- [FAQ](https://www.qubes-os.org/faq/) (**TODO**: Add Transifex link)
+- [Contributing](https://www.qubes-os.org/doc/contributing/) (**TODO**: Add Transifex link)
+- [Documentation Guidelines](https://www.qubes-os.org/doc/doc-guidelines/) (**TODO**: Add Transifex link)
 
 This list may (and likely) will change in the future.
-Once all pages in this list are translated into your language, we will show your language in the language switcher on the top bar of the website.
+Once all pages in this list are translated into your language and reviewed, we will show your language in the language switcher on the top bar of the website.
 
 
 Transifex hints and tips
