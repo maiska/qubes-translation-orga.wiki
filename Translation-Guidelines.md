@@ -95,9 +95,15 @@ Please pay attention to the following guidelines when translating the website of
 4.  Have a look at the web page of the file you are going to translate.
     See below in the section of the appropriate file type.
 5.  Currently, pictures are not to be translated.
-    In order to help understanding the words in these pictures, place those words into brackets after their translations like this:
-    `... an application VM (AppVM) connects to a firewall VM (FirewallVM)...`
-    **TODO**: Better explanation.
+    In order to help understanding the words in these pictures, place those words into brackets after their translations.
+    For example, translate
+    ```
+    Click on "Copy".
+    ```
+    into this (e.g. German):
+    ```
+    Klicken Sie auf „Kopieren“ („Copy“).
+    ```
 6.  Try to translate a whole paragraph at once - it makes paragraphs more coherent and readable.
 7.  Make use of the Translation Memory feature (see the suggestions on the right side of the Transifex Editor) where possible in order to save time.
 8.  The translations will go live as soon as possible (in most cases in an automated way, but corner cases may happen) after a successful review.
@@ -352,7 +358,7 @@ Dies ist ein einzelnes HTML-Kaufmannsund: &amp;
 
 #### Button Labels etc.
 
-Append a translation after the label in brackets.
+Put the original label in brackets after its translation.
 This way, it doesn't matter if the software has been translated or not since both cases are considered.
 
 For example, translate
@@ -361,7 +367,7 @@ Click on "Copy".
 ```
 into this (e.g. German):
 ```
-Klicken Sie auf „Copy“ („Kopieren“).
+Klicken Sie auf „Kopieren“ („Copy“).
 ```
 
 #### Keyboard Shortcuts
