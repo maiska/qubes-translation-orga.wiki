@@ -513,7 +513,6 @@ Transifex hints and tips
 
  * Only reviewed (translated strings marked as reviewed in Transifex) will be used as translations
  * For convenience and efficiency you can use the automatic translation by Transifex - automatic translation almost always requires some polishing, but it can significantly speed up the translation process
- * any untranslated or unreviewed strings will be shown in English in the translated version, thus for a document to be marked successfully as translated, at least 80% of the content should translated _and_ marked as reviewed (**TODO**: ... before what?)
  * Make use of the Translation Memory feature where possible in order to save time.
    (But if you find an incorrect translation used repeatedly, try to fix it in those places - it will be removed from Translation Memory automatically once it can no longer be found in the translated text) **TODO** To be verified.
 
@@ -547,7 +546,7 @@ Contact
 -------
 
 1. If there is a problem on how to translate a specific string then open an issue on that specific string via the Transifex Editor.
-2. If there is a general issue on Transifex then compose a message there to the project leaders: (**TODO** list of account names)
+2. If there is a general issue on Transifex then compose a message there to the project leaders of the Qubes OS team on Transifex: (**TODO** list of account names)
 3. In all other cases, contact us by writing to the [`qubes-translation` mailing list][support].
 
 
@@ -562,7 +561,7 @@ No
 Write an email to the [`qubes-users` mailing list][qubes-users] and/or create an issue in [qubes-translated] repository and mark it with the label `translation`. **TODO**: See the Contact section above. **TODO**: Add label `translation` to qubes-translation:Issues:Labels.
 
 ### Can I organize a localization sprint?
-Of course! Write an email to the [`qubes-translation` mailing list][support] and when all is set to the [`qubes-users` mailing list][qubes-users]. **TODO**: Why to `qubes-users`? How is the workflow of a localization sprint?
+Of course! Write an email to the [`qubes-translation` mailing list][support] and when all is set to the [`qubes-users` mailing list][qubes-users]. **TODO**: Why to `qubes-users`? What does a localization sprint look like in general?
 
 
 Questions, problems and improvements
