@@ -469,18 +469,6 @@ There is a correct English sentence or phrase. | Translate it.
 (something else) | Write a comment or issue via the Transifex interface.
 
 
-**TODO**: The following table should be merged with the guidelines above.
-
-If &hellip; | Then &hellip; | Example | Explanation
------------ | ------------- | --------| -----------
-a text in double square brackets | Leave it as it is (for now) | [denial-of-service (DoS) attacks][DoS]
-2 asterisks followed by another 2 | copy them | \** something \** | mark as bold 
-Citations of emails or other | Copy it |  |
-Command | Copy it | `git clone https://github.com/QubesOS/qubes-secpack.git` |
-Terminal output after a command | Copy it | `Cloning into 'qubes-secpack'...` |
-Weird-words-with-hyphens | Copy it | devel-master-key-msg |
-caps | translate with caps | THIS IS A SCREAMING TEXT |
-Technical abbreviations | Leave as is | PCI
 
 #### Files that need special attention
 
