@@ -107,7 +107,7 @@ Please pay attention to the following guidelines when translating the website of
 7.  Make use of the Translation Memory feature (see the suggestions on the right side of the Transifex Editor) where possible in order to save time.
 8.  The translations will go live as soon as possible (in most cases in an automated way, but corner cases may happen) after a successful review.
     You may have a look at the result in corner cases.
-9. Keep in mind that our files are very technical and often use a lot of technical jargon.
+9.  Keep in mind that our files are very technical and often use a lot of technical jargon.
     It is best to read the whole file before starting a translation to make sure you understand its meaning.
     If you are not sure what a specific phrase in the English version means then feel encouraged to ask the [`qubes-users` mailing list][qubes-users] or the [`qubes-translation` mailing list][support].
 10. Keep in mind that the Qubes OS documentation uses **Markdown** files and **YAML** files as source files to translate.
@@ -118,7 +118,7 @@ Please pay attention to the following guidelines when translating the website of
 13. If a source sentence is split over several lines then comment on it or open a new issue via the Transifex Editor.
     Exceptions are code blocks.
 14. If there are multiple source sentences in a single line then comment on it or open a new issue via the Transifex Editor.
-    Exceptions are code blocks.
+    Exceptions are code blocks and YAML files.
 15. Translate a file line-by-line with respect to the context.
     Do not translate random lines without regarding the context.
 16. Do not forget final periods etc. if given in the source phrase (unless it would be contrary to your language's punctuation rules).
@@ -439,14 +439,26 @@ Find the context of the text snippets in the YAML files here:
 * The file `data_experts.yml` contains the text snippets of the [experts page](https://www.qubes-os.org/experts/).
 * The file `data_hcl.yml` contains the text snippets of the [HCL page](https://www.qubes-os.org/experts/).
 * The file `data_includes.yml` contains
-  * the labels of the widgets on the left side on every [documentation page](https://www.qubes-os.org/doc/),
-  * the texts of some banners,
-  * the texts of the search bar right above the footer,
-  * the texts of the bottom-most footer lines,
+  * the labels of the widgets on the left side of every [documentation page](https://www.qubes-os.org/doc/),
+  * the labels of the widgets on the [Introduction page](https://www.qubes-os.org/intro/),
+  * the labels of the widgets on the [News page](https://www.qubes-os.org/news/),
+  * the texts of some banners:
+    * warning of third-party documentation,
+    * warning of translated documentation,
+  * the table of contents heading ("Contents") on every [documentation page](https://www.qubes-os.org/doc/),
+  * some snippets related to news on the [Home page](https://www.qubes-os.org/),
+  * the copyright holder mentioned in the footer of each page on [the Qubes OS website](https://www.qubes-os.org/),
+  * the labels of the search bar in the footer of each page on [the Qubes OS website](https://www.qubes-os.org/),
+  * the links below the copyright note in the footer of each page on [the Qubes OS website](https://www.qubes-os.org/),
+  * snippets on the [News by Category page](https://www.qubes-os.org/news/categories/),
+  * then
+    * the "Download" widget on the [News page](https://www.qubes-os.org/news/),
+    * some "News" and "News by Category" titles, **TODO**
   * snippets from [the XSA Tracker page](https://www.qubes-os.org/security/xsa/),
-  * snippets from [the Canaries page](https://www.qubes-os.org/security/canaries/),
-  * snippets from [the Security Bulletins page](https://www.qubes-os.org/security/bulletins/),
-  * **TODO**: Anything else?
+    * the [Statistics section](https://www.qubes-os.org/security/xsa/#statistics),
+    * the [Tracker section](https://www.qubes-os.org/security/xsa/#tracker),
+  * snippets from the [Canaries page](https://www.qubes-os.org/security/canaries/),
+  * snippets from the [Security Bulletins page](https://www.qubes-os.org/security/bulletins/).
 * The file `data_index.yml` contains the [Documentation Index page](https://www.qubes-os.org/doc/).
   * Only translate an item of the doc index if and only if the related page has been translated fully or almost fully.
   * Translate both the index item and the related page title the same way if they are equal.
@@ -481,7 +493,7 @@ There is a correct English sentence or phrase. | Translate it.
 The following pages of the Qubes OS website have the highest translation priority:
 - [This Page](#) (**TODO**: Add Transifex link)
 - [Glossary](https://www.qubes-os.org/doc/glossary/) (**TODO**: Add Transifex link)
-- [Intro](https://www.qubes-os.org/intro/) (**TODO**: Add Transifex link)
+- [Introduction](https://www.qubes-os.org/intro/) (**TODO**: Add Transifex link)
 - [System Requirements](https://www.qubes-os.org/doc/system-requirements/) (**TODO**: Add Transifex link)
 - [Downloads](https://www.qubes-os.org/downloads/) (**TODO**: Add Transifex link)
 - [Getting Started](https://www.qubes-os.org/getting-started/) (**TODO**: Add Transifex link)
@@ -490,6 +502,7 @@ The following pages of the Qubes OS website have the highest translation priorit
 - [FAQ](https://www.qubes-os.org/faq/) (**TODO**: Add Transifex link)
 - [Contributing](https://www.qubes-os.org/doc/contributing/) (**TODO**: Add Transifex link)
 - [Documentation Guidelines](https://www.qubes-os.org/doc/doc-guidelines/) (**TODO**: Add Transifex link)
+- all YAML files
 
 This list may (and likely) will change in the future.
 Once all pages in this list are translated into your language and reviewed, we will show your language in the language switcher on the top bar of the website.
