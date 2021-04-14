@@ -1,11 +1,6 @@
 Website Translation Guidelines 
 ==============================
 
-*This Guide is under construction*
-
-If you notice a problem or some way it can be improved, please [edit the documentation][contribute]!
-
-
 Overview
 --------
 
@@ -75,12 +70,12 @@ How to start
 ------------
 
 * Make a [Transifex] account.
-* Subscribe to the qubes-translation [mailing list][support] and preferably also to the qubes-users [mailing list][qubes-users]. **TODO**: Why qubes-users?
-* Write an email to the qubes-translation [mailing list][support], briefly introducing yourself and the the desired role and language(s) to be translated and the name of your Transifex account. **TODO**: Isn't this a step already in Transifex?
+* Subscribe to the [`qubes-translation` mailing list][support] and preferably also to the [`qubes-users` mailing list][qubes-users]. **TODO**: Why qubes-users?
+* Write an email to the [`qubes-translation` mailing list][support], briefly introducing yourself and the the desired role and language(s) to be translated and the name of your Transifex account. **TODO**: Isn't this a step already in Transifex?
 * Somebody will assign you to the group and you will receive an email (we will do it as fast as possible, but it's a manual process, so it may take a day or so - in the meantime, you can read the resources below).
 * Read this guide.
 * Read the [Code of Conduct].
-* If you are the first to work on a language, please start working on the language specific glossary. ( **TODO**: The language-specific glossary is just the translated glossary, isn't it?)
+* If you are the first to work on a language, please start working on the language specific glossary. (**TODO**: The language-specific glossary is just the translated glossary, isn't it?)
   For this purpose please familiarize yourself with the terms defined in the [glossary].
 
 
@@ -88,7 +83,7 @@ How to start
 Translation Guidelines
 ----------------------
 
-This list is based on the [original proposal] by [tokideveloper].
+This list is based on the [original proposal] by [tokideveloper]. **TODO** Delete this sentence?
 
 Please pay attention to the following guidelines when translating the website of Qubes OS:
 
@@ -404,7 +399,7 @@ In general, leave technical abbreviations as used.
 
 ##### Glossary Terms Descriptions
 
-*This translation guideline rule only applies to the [Qubes OS glossary page](https://www.qubes-os.org/doc/glossary/).*
+*This translation guideline only applies to the [Qubes OS glossary page](https://www.qubes-os.org/doc/glossary/).*
 
 Append a literal translation after its first use (or its first writing out in full) in brackets.
 
@@ -482,12 +477,6 @@ There is a correct English sentence or phrase. | Translate it.
 
 
 
-#### Files that need special attention
-
-* testt\_introduction_experts
-
-
-
 ## Translation Priority List
 
 The following pages of the Qubes OS website have the highest translation priority:
@@ -542,36 +531,36 @@ Transifex hints and tips
 
 
 
+FAQ
+---
+
+### Should legal notices be translated?
+No.
+
+### How to report an issue with translating content?
+Write an email to the [`qubes-users` mailing list][qubes-users] and/or create an issue in the [qubes-translated] repository and mark it with the label `translation`. **TODO**: See the [Contact](#contact) section. **TODO**: Add label `translation` to qubes-translation:Issues:Labels.
+
+### Can I organize a localization sprint?
+Of course! Write an email to the [`qubes-translation` mailing list][support] and when all is set to the [`qubes-users` mailing list][qubes-users]. **TODO**: Why to `qubes-users`? What does a localization sprint look like in general?
+
+
+
+Questions, problems and improvements
+------------------------------------
+
+* If you see that something in the translation documentation or the process itself should be fixed or improved, please [contribute] the change yourself or write to the [`qubes-translation` mailing list][support].
+  * To report an issue with the documentation, please follow our standard [issue reporting guidelines][issue].
+    (If you report an issue with the documentation then you will likely be asked to address it unless there is a clear indication in your report that you are not willing or able to do so.)
+* See the [Contact](#contact) section.
+
+
+
 Contact
 -------
 
 1. If there is a problem on how to translate a specific string then open an issue on that specific string via the Transifex Editor.
 2. If there is a general issue on Transifex then compose a message there to the project leaders of the Qubes OS team on Transifex: (**TODO** list of account names)
 3. In all other cases, contact us by writing to the [`qubes-translation` mailing list][support].
-
-
-
-FAQ
----
-
-### Should legal notices be translated?
-No
-
-### How to report an issue with translating content?
-Write an email to the [`qubes-users` mailing list][qubes-users] and/or create an issue in [qubes-translated] repository and mark it with the label `translation`. **TODO**: See the Contact section above. **TODO**: Add label `translation` to qubes-translation:Issues:Labels.
-
-### Can I organize a localization sprint?
-Of course! Write an email to the [`qubes-translation` mailing list][support] and when all is set to the [`qubes-users` mailing list][qubes-users]. **TODO**: Why to `qubes-users`? What does a localization sprint look like in general?
-
-
-Questions, problems and improvements
-------------------------------------
-
-* If you have a question about something regarding the translation, please send it to the [`qubes-translation` mailing list][support].
-* If you see that something in the translation documentation or the process itself should be fixed or improved, please [contribute] the change yourself or write to the [`qubes-translation` mailing list][support].
-* To report an issue with the documentation, please follow our standard [issue reporting guidelines][issue].
-  (If you report an issue with the documentation then you will likely be asked to address it unless there is a clear indication in your report that you are not willing or able to do so.)
-* When you encounter problems, please create Transifex issues/comments or GitHub issues in the appropriate repository (for example, if documentation is unclear, the documentation repository is the correct one).
 
 
 Happy translating!
