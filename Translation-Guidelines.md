@@ -435,17 +435,17 @@ So, you only have to translate the translatable values.
 
 Find the context of the text snippets in the YAML files here:
 
-* The file `data_architecture.yml` contains the lists of links in the footer of each page on [the Qubes OS website](https://www.qubes-os.org/).
-* The file `data_download.yml` contains the text snippets of the [downloads page](https://www.qubes-os.org/downloads/).
-* The file `data_experts.yml` contains the text snippets of the [experts page](https://www.qubes-os.org/experts/).
-* The file `data_hcl.yml` contains the text snippets of the [HCL page](https://www.qubes-os.org/experts/).
-* The file `data_includes.yml` contains
+* The file [`data_architecture.yml`](https://github.com/QubesOS/qubesos.github.io/blob/master/_data/architecture.yml) (**TODO**: Add Transifex link) contains the lists of links in the footer of each page on [the Qubes OS website](https://www.qubes-os.org/).
+* The file [`data_download.yml`](https://github.com/QubesOS/qubesos.github.io/blob/master/_data/download.yml) (**TODO**: Add Transifex link) contains the text snippets of the [downloads page](https://www.qubes-os.org/downloads/).
+* The file [`data_experts.yml`](https://github.com/QubesOS/qubesos.github.io/blob/master/_data/experts.yml) (**TODO**: Add Transifex link) contains the text snippets of the [experts page](https://www.qubes-os.org/experts/).
+* The file [`data_hcl.yml`](https://github.com/QubesOS/qubesos.github.io/blob/master/_data/hcl.yml) (**TODO**: Add Transifex link) contains the text snippets of the [HCL page](https://www.qubes-os.org/experts/).
+* The file [`data_includes.yml`](https://github.com/QubesOS/qubesos.github.io/blob/master/_data/includes.yml) (**TODO**: Add Transifex link) contains
   * the labels of the widgets on the left side of every [documentation page](https://www.qubes-os.org/doc/),
   * the labels of the widgets on the [Introduction page](https://www.qubes-os.org/intro/),
   * the labels of the widgets on the [News page](https://www.qubes-os.org/news/),
   * the texts of some banners:
-    * warning of third-party documentation,
-    * warning of translated documentation,
+    * a warning of third-party documentation,
+    * a warning of translated documentation,
   * the table of contents heading ("Contents") on every [documentation page](https://www.qubes-os.org/doc/),
   * some snippets related to news on the [Home page](https://www.qubes-os.org/),
   * the copyright holder mentioned in the footer of each page on [the Qubes OS website](https://www.qubes-os.org/),
@@ -460,15 +460,15 @@ Find the context of the text snippets in the YAML files here:
     * the [Tracker section](https://www.qubes-os.org/security/xsa/#tracker),
   * snippets from the [Canaries page](https://www.qubes-os.org/security/canaries/),
   * snippets from the [Security Bulletins page](https://www.qubes-os.org/security/bulletins/).
-* The file `data_index.yml` contains the [Documentation Index page](https://www.qubes-os.org/doc/).
+* The file [`data_index.yml`](https://github.com/QubesOS/qubesos.github.io/blob/master/_data/index.yml) (**TODO**: Add Transifex link) contains the [Documentation Index page](https://www.qubes-os.org/doc/).
   * Only translate an item of the doc index if and only if the related page has been translated fully or almost fully.
   * Translate both the index item and the related page title the same way if they are equal.
-* The file `data_research.yml` contains the [Research page](https://www.qubes-os.org/research/).
-* The file `data_style_guide_content.yml` contains snippets from the [Style Guide page](https://www.qubes-os.org/doc/style-guide/).
-* The file `data_team.yml` contains the lists of the [Team page](https://www.qubes-os.org/team/).
-* The file `data_teamtexts.yml` contains the texts on the [Team page](https://www.qubes-os.org/team/).
-* The file `insomnia_data_catnews.yml` contains ??? **TODO**.
-* The file `insomnia_data_news.yml` contains ??? **TODO**.
+* The file [`data_research.yml`](https://github.com/QubesOS/qubesos.github.io/blob/master/_data/research.yml) (**TODO**: Add Transifex link) contains the [Research page](https://www.qubes-os.org/research/).
+* The file [`data_style_guide_content.yml`](https://github.com/QubesOS/qubesos.github.io/blob/master/_data/style_guide_content.yml) (**TODO**: Add Transifex link) contains snippets from the [Style Guide page](https://www.qubes-os.org/doc/style-guide/).
+* The file [`data_team.yml`](https://github.com/QubesOS/qubesos.github.io/blob/master/_data/team.yml) (**TODO**: Add Transifex link) contains the lists of the [Team page](https://www.qubes-os.org/team/).
+* The file [`data_teamtexts.yml`](https://github.com/QubesOS/qubesos.github.io/blob/master/_data/teamtexts.yml) (**TODO**: Add Transifex link) contains the texts on the [Team page](https://www.qubes-os.org/team/).
+* The file [`insomnia_data_catnews.yml`](???) (**TODO**: Add Transifex link) contains ??? **TODO**.
+* The file [`insomnia_data_news.yml`](???) (**TODO**: Add Transifex link) contains ??? **TODO**.
 
 
 
