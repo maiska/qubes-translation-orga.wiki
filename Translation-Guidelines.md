@@ -441,25 +441,27 @@ Find the context of the text snippets in the YAML files here:
 * The file [`data_hcl.yml`](https://github.com/QubesOS/qubesos.github.io/blob/master/_data/hcl.yml) (**TODO**: Add Transifex link) contains the text snippets of the [HCL page](https://www.qubes-os.org/experts/).
 * The file [`data_includes.yml`](https://github.com/QubesOS/qubesos.github.io/blob/master/_data/includes.yml) (**TODO**: Add Transifex link) contains
   * the labels of the widgets on the left side of every [documentation page](https://www.qubes-os.org/doc/),
-  * the labels of the widgets on the [Introduction page](https://www.qubes-os.org/intro/),
-  * the labels of the widgets on the [News page](https://www.qubes-os.org/news/),
+  * the labels of the widgets on the [Introduction page](https://www.qubes-os.org/intro/)**???** (**TODO**: This seems to be outdated since it's used in `_includes/intro.html` but there is no `{{ include intro.html }}` or such anywhere. So, maybe it can be removed?) ,
+  * the labels of the widgets and the title on the [News page](https://www.qubes-os.org/news/),
   * the texts of some banners:
     * a warning of third-party documentation,
     * a warning of translated documentation,
   * the table of contents heading ("Contents") on every [documentation page](https://www.qubes-os.org/doc/),
   * some snippets related to news on the [Home page](https://www.qubes-os.org/),
-  * the copyright holder mentioned in the footer of each page on [the Qubes OS website](https://www.qubes-os.org/),
-  * the labels of the search bar in the footer of each page on [the Qubes OS website](https://www.qubes-os.org/),
-  * the links below the copyright note in the footer of each page on [the Qubes OS website](https://www.qubes-os.org/),
+  * some snippets of the footer:
+    * the copyright holder mentioned in the footer of each page on [the Qubes OS website](https://www.qubes-os.org/),
+    * the labels of the search bar in the footer of each page on [the Qubes OS website](https://www.qubes-os.org/),
+    * the links below the copyright note in the footer of each page on [the Qubes OS website](https://www.qubes-os.org/),
   * snippets on the [News by Category page](https://www.qubes-os.org/news/categories/),
   * then
     * the "Download" widget on the [News page](https://www.qubes-os.org/news/),
-    * some "News" and "News by Category" titles, **TODO**
+    * some "News" and "News by Category" titles, (**TODO**: This seems to be unused. To be removed?)
   * snippets from [the XSA Tracker page](https://www.qubes-os.org/security/xsa/),
     * the [Statistics section](https://www.qubes-os.org/security/xsa/#statistics),
     * the [Tracker section](https://www.qubes-os.org/security/xsa/#tracker),
-  * snippets from the [Canaries page](https://www.qubes-os.org/security/canaries/),
+    * (**TODO**: There are some more strings in `_includes/xsa.html` untranslated. To be extracted to `data_includes.yml`.)
   * snippets from the [Security Bulletins page](https://www.qubes-os.org/security/bulletins/).
+  * snippets from the [Canaries page](https://www.qubes-os.org/security/canaries/),
 * The file [`data_index.yml`](https://github.com/QubesOS/qubesos.github.io/blob/master/_data/index.yml) (**TODO**: Add Transifex link) contains the [Documentation Index page](https://www.qubes-os.org/doc/).
   * Only translate an item of the doc index if and only if the related page has been translated fully or almost fully.
   * Translate both the index item and the related page title the same way if they are equal.
