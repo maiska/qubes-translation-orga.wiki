@@ -422,6 +422,37 @@ Auch bekannt als Gast-Domänen, domUs sind die Gegenstücke zu dom0.
 
 
 
+### HTML Translation Guidelines
+
+#### HTML Tags
+
+Do not translate [HTML](https://en.wikipedia.org/wiki/HTML) tags but copy them.
+
+For example, translate
+```
+<a href="https://en.wikipedia.org/">The English Wikipedia</a> knows a lot.
+```
+into this (e.g. German):
+```
+<a href="https://en.wikipedia.org/">Die englische Wikipedia</a> weiß eine Menge.
+```
+
+
+#### HTML Escape Sequences
+
+Just copy them.
+
+For example, translate
+```
+This is a single HTML ampersand: &amp;
+```
+into this (e.g. German):
+```
+Dies ist ein einzelnes HTML-Kaufmannsund: &amp;
+```
+
+
+
 ### YAML Translation Guidelines
 
 The [YAML](https://en.wikipedia.org/wiki/YAML) files to translate contain essentially key-value pairs of the format `key: value`.
@@ -488,8 +519,9 @@ There is a correct English sentence or phrase. | Translate it.
 ## Translation Priority List
 
 The following pages of the Qubes OS website have the highest translation priority:
-- [This Page](#) (**TODO**: Add Transifex link)
+- [this page](#) (**TODO**: Add Transifex link)
 - [Glossary](https://www.qubes-os.org/doc/glossary/) (**TODO**: Add Transifex link)
+- [the home page](https://www.qubes-os.org/) (**TODO**: Add Transifex link)
 - [Introduction](https://www.qubes-os.org/intro/) (**TODO**: Add Transifex link)
 - [System Requirements](https://www.qubes-os.org/doc/system-requirements/) (**TODO**: Add Transifex link)
 - [Downloads](https://www.qubes-os.org/downloads/) (**TODO**: Add Transifex link)
