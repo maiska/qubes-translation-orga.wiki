@@ -441,7 +441,7 @@ Find the context of the text snippets in the YAML files here:
 * The file [`data_hcl.yml`](https://github.com/QubesOS/qubesos.github.io/blob/master/_data/hcl.yml) (**TODO**: Add Transifex link) contains the text snippets of the [HCL page](https://www.qubes-os.org/experts/).
 * The file [`data_includes.yml`](https://github.com/QubesOS/qubesos.github.io/blob/master/_data/includes.yml) (**TODO**: Add Transifex link) contains
   * the labels of the widgets on the left side of every [documentation page](https://www.qubes-os.org/doc/),
-  * the labels of the widgets on the [Introduction page](https://www.qubes-os.org/intro/)**???** (**TODO**: This seems to be outdated since it's used in `_includes/intro.html` but there is no `{{ include intro.html }}` or such anywhere. So, maybe it can be removed?) ,
+  * the labels of the widgets on the [Introduction page](https://www.qubes-os.org/intro/)**???** (**TODO**: This seems to be outdated since it's used in `_includes/intro.html` but there is no `{% include intro.html %}` or such anywhere. So, maybe it can be removed?) ,
   * the labels of the widgets and the title on the [News page](https://www.qubes-os.org/news/),
   * the texts of some banners:
     * a warning of third-party documentation,
