@@ -1,4 +1,5 @@
-Here is an overview over Qubes OS issues labeled localization 
+Here is an overview over Qubes OS issues labeled localization.
+Below is a list of other issues.
 
 # Current 
 
@@ -67,6 +68,11 @@ Here is an overview over Qubes OS issues labeled localization
 * [#4771 Website: How to translate attachments/images/screenshots?](https://github.com/QubesOS/qubes-issues/issues/4771)
 
 
+
+
+### Other issues
+
+* Read the Docs currently does support translation into right-to-left languages but a centric right-to-left design is missing. See [this issue](https://github.com/readthedocs/readthedocs.org/issues/2463).
 
  
  
